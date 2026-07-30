@@ -37,6 +37,44 @@ done in your head has already been wrong here: the first draft of
 blader's share as 46% (actual: 58.9%), and the abandoned-star share as "over a
 third" (actual: 67%). All three had to be corrected against the data.
 
+## Provenance: this is the published export, not the working repo
+
+**You are in the published repo. It has one commit, and that is deliberate —
+not a mistake to be repaired casually.** Read this before touching history or
+adding data files.
+
+| | Path | History |
+|---|---|---|
+| Working repo | `~/ai-writing-skill-field-guide` | 18 commits, the real reasoning, **never pushed** |
+| Published repo (here) | `~/ai-writing-skill-field-guide-public` | squashed export → [Daguilar0123/ai-writing-skill-field-guide](https://github.com/Daguilar0123/ai-writing-skill-field-guide) |
+
+This repo was created on 2026-07-30 by `git archive HEAD | tar -x` out of the
+working repo — a content snapshot with no ancestry — then `git init` and one
+commit. It was **not** a rename or a clone. The reason is the whole point: the
+working repo's history contains the author's unpublished writing (held-out
+paragraphs from unpublished seminary papers, a withdrawn 2013 post, and a named
+third party). Publishing that history would have published the very material the
+redaction removed from the files.
+
+So the two repos diverge in what they are for: the working repo is the audit
+trail, this one is the artifact. Findings and corrections are worked out there
+and arrive here redacted.
+
+**The rules that follow from that:**
+
+- **Never `git push` the working repo, and never add it as a remote here.**
+- Redaction is enforced by `scripts/redact_for_publication.py --check`, which
+  fails on any denylisted term in a tracked file. Run it before any commit that
+  touches `data/`. It exits 0 clean at both HEADs as of 2026-07-30.
+- The denylist lives in `.redaction-denylist.local`, is gitignored, and **is
+  absent from this repo by design** — it names what it removes, so publishing it
+  would defeat it. `--check` cannot run here until it is copied in from the
+  working repo; copy it in, run, delete it. Never commit it.
+- The checker is content-based, not schema-based, so it catches leaks in file
+  shapes it was not written for. Trust the exit code over your reading of the diff.
+- Danny confirms (July 2026) that publishing his unpublished text is his call
+  alone. Do not widen what is published on your own judgment.
+
 ## Commands
 
 ```bash
