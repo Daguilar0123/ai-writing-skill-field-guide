@@ -1,0 +1,85 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e3:pipeline:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"I understand this to mean\", \"Here is where, I believe, that Marx adopts\" — hedged first-person reading-response voice matches R4-R6",
+        "loose repetition (\"Human beings do not merely... Human beings create...\") and a stray comma in the quoted line, versus B's polished aphorism \"Historical materialism begins in stomachs\"",
+        "B imports \"Gattungswesen\" and a superstructure summary the author never reaches for; B also injects autobiography (\"my own life already taught me\") that R4-R6 never do"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:180a8ee138",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"According to Manning Marable's seminal biography... it is important to understand\" — the author's habit of naming the source and framing the problem (cf. R6 \"Du Bois' analysis of what he called\")",
+        "list-of-three abstractions \"his commitment to truth and justice\", \"maintained a healthy skepticism\" matches R3/R5 diction",
+        "A is antithesis-driven ad copy: \"Mecca didn't soften Malcolm; it specified him\", \"not melanin\", \"Call it what it actually was\""
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:387b6c7fda",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "explicit roadmap \"first, I will describe... Then... Finally... The goal of this essay is to\" — same signposting as R7/e49a8d7e86 A and R1's chapter-by-chapter walk",
+        "\"the aforementioned elements\" is exactly this author's formal register",
+        "A substitutes a personal cell anecdote and slogans (\"not the same sermon\", \"making a way out of no way one commissary day at a time\", \"refuses to let those truths compete\")"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote markers [16][17] with short embedded quotations — the author's citation habit (R1 page numbers, R6 \"(84)\" repeated)",
+        "evaluative frame \"One of the book's greatest strengths is\" mirrors R5 \"several strengths to Engels' analysis remain\"",
+        "moralized plain judgment \"the regrettable mistakes of abandoning his brother Reginald\"; A instead builds a thesis out of Cadillacs, ledgers and \"the leash that keeps them from leaving alive\""
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:6d97f7f3bf",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"I believe Weber makes a strong overall argument\" then a closing question \"My question is how did...\" — the reading-response move in R5/R6",
+        "casual filler \"obviously since we live in an era of conspicuous consumption\"",
+        "A is compressed and sourceless: \"Asceticism relocated from monastery to vocation\", \"Catholic Antwerp and Confucian merchant houses sit beside Calvinist Geneva\""
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote 37 plus bracketed alteration inside the quotation \"[Black] communities\" — this author quotes and cites, he doesn't paraphrase",
+        "\"Regrettably, to this day\", \"multivalent and pernicious\" match R3/R5's adverb-led sentence openings",
+        "A drops the citation apparatus for chiasmus: \"Martin bent the arc toward policy; Malcolm bent it toward selfhood\", \"mother wit\""
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:e49a8d7e86",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, I will evaluate two opposing scholarly articles\" plus full article titles and \"frames the problem by asking\" — the author's introduction template",
+        "typo \"aniconsim\" and the flat repeated verb \"argues... asserts\"",
+        "B is a smoothed thesis paragraph with dates and evidence categories (\"Josiah's seventh-century reform\", \"empty-throne and standing-stone cult objects\") and a rhetorical closer about \"a God who permits or refuses a body\""
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:e721a63ace",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "parenthetical citation \"(Cone 1986, 31)\" and the honorific \"Dr. Cone's Christology\"",
+        "one long accumulating sentence with doubled objects (\"prisoners... and activists...\", \"self-oppressive chains of addiction and the oppressive forces of a system\") — same piling as R1's King sentence",
+        "A is balanced and epigrammatic: \"That is identification, not generic solidarity\", \"conscripted into dismantling\", and it swaps the citation for \"the racialized drug regime built after Nixon\""
+      ]
+    }
+  ]
+}

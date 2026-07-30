@@ -1,0 +1,85 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e3:additive:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"What sums up ... for me is the line\" — same hedged first-person framing as \"I found much of Engels' analysis ... to be compelling\"",
+        "\"Here is where, I believe, that Marx adopts\" — slightly ungrammatical clause pile-up typical of the reference",
+        "B's \"Gattungswesen,\" \"forecloses,\" and the autobiographical coda are polished in a way R4/R5 never are"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:180a8ee138",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"According to Manning Marable's seminal biography\" — flat source attribution, cf. \"In the book of Revelation, Engels finds\"",
+        "\"too great to keep him bounded by\" — the author's characteristic slight misuse",
+        "B is fragment-driven aphorism (\"Not reinvention. A man outgrowing a cage built for him.\") with no citation habit"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:387b6c7fda",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, first, I will describe and employ ... Then ... Finally\" — the reference author's roadmap paragraph, cf. the aniconism intro",
+        "\"The goal of this essay is to utilize the aforementioned elements\" — bureaucratic seminary register",
+        "A opens with a 6x9 cell scene and \"This essay refuses to let those truths compete\" — literary staging absent from R1-R6"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:46ff7a3da5",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Endnote markers [16][17] with short embedded quotations — matches the quote-and-cite habit of R1 and R6",
+        "\"One of the book's greatest strengths is\" — same plain evaluative move as \"Still, several strengths to Engels' analysis remain\"",
+        "B's dash-driven catalogue (\"Cadillacs and a Phoenix compound\") and closing aphorism about institutions are stylized"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:6d97f7f3bf",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"I believe Weber makes a strong overall argument\" and \"I do not think that this is necessarily still true today\" — R5/R6 response-paper register",
+        "Ends on a raised question (\"My question is how did...\"), like the reference's discussion-post posture",
+        "A's balanced antithesis (\"Catholic Antwerp and Confucian merchant houses sit beside Calvinist Geneva\") is essayistic polish"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "Footnote marker 37 plus bracketed alteration in the quotation \"[Black] communities\" — the reference's citation mechanics",
+        "\"Regrettably, to this day racist structural disadvantages have persisted\" — sentence-initial adverb and plain moral verdict, cf. \"Thus, I believe that criticizing a bill...\"",
+        "A uses single quotes, em-dash antithesis (\"Martin bent the arc toward policy; Malcolm bent it toward selfhood\")"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, I will evaluate two opposing scholarly articles\" — the author's declared-roadmap opening",
+        "Full article titles quoted inline, each scholar introduced with \"frames the problem as\" — repetitive template structure",
+        "Typo \"aniconsim\"; A instead opens with a rhetorical question and closes on \"a God who permits or refuses a body\""
+      ]
+    },
+    {
+      "pair_id": "e3:additive:e721a63ace",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Parenthetical citation (Cone 1986, 31) — matches the (84), (440), (567) habit in R1/R6",
+        "One long accumulating sentence with \"both ... and ...\" and doubled modifiers (\"low-income black and brown people in the United States\")",
+        "B is compressed and epigrammatic (\"identification, not generic solidarity\"; \"conscripted into dismantling\") with no citation"
+      ]
+    }
+  ]
+}

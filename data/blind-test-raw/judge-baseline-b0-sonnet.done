@@ -1,0 +1,77 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e3:baseline:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "hedging first-person exposition ('I understand this to mean', 'I believe, that Marx adopts') matches R4-R6's response-paper voice",
+        "plain connective 'Therefore, Marx believes...' vs B's polished tricolon 'already laboring, already hungry, already bound' which reads as literary embellishment"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:180a8ee138",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'According to Manning Marable's seminal biography...it is important to understand' is plain academic paraphrase like R5/R6",
+        "A's aphoristic fragments ('The theology was.') and parallel epigram structure don't appear anywhere in the plain reference prose"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:387b6c7fda",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'In this essay, first, I will...Then, I will...Finally, I will' roadmap structure is a near-exact match to R1's expository academic framing",
+        "B's metaphor-heavy voice ('Cone gave the cage its indictment') and closing hashtag '#StillHuman' have no analog in any reference sample"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnoted direct quotation style ('...black nationalism'[16]) mirrors R4's quote-and-cite method",
+        "A's extended personal-file metaphor and capitalized 'DEATH' for rhetorical punch is a literary device absent from the plain reference register"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:6d97f7f3bf",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'I believe Weber makes...' / 'My question is how did...' hedging-then-question pattern matches R5/R6 exactly (agree, then raise a concern, end on a question)",
+        "B's aphoristic phrasing ('earns its keep', 'Weber never invited') is polished essayistic prose unlike any reference sample"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "numbered footnote citation ('...society'.37) matches R4/R6's citation convention",
+        "A's compressed aphorisms ('I learned that armor in a cell, not a seminar') read as constructed literary parallelism, not the plain descriptive register of the references"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'In this essay, I will evaluate two opposing scholarly articles' opening is structurally identical to R1's and R7-analog academic framing",
+        "A's rhetorical staging ('stages a disagreement', 'YHWH present without a graven likeness') is a more literary register than any reference passage"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:e721a63ace",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "parenthetical citation '(Cone 1986, 31)' matches R1's page-number citation habit precisely",
+        "A's aphoristic line 'nonperson is not the last word, for Christ occupies that cell' is a polished rhetorical flourish not found in the hedging, citation-driven reference prose"
+      ]
+    }
+  ]
+}

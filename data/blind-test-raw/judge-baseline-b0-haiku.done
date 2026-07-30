@@ -1,0 +1,95 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e3:baseline:1519af2b1d",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "turning it over theologically",
+        "species-being as site where species makes and remakes itself",
+        "sophisticated theoretical integration",
+        "modes of production framework"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:180a8ee138",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "because white supremacy was never the theological problem. The theology was.",
+        "man preaching moral discipline to hungry men in Harlem while fathering children by his secretaries is not persecuted when exposed, he is caught",
+        "sharp incisive political-theological voice"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:387b6c7fda",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "I have lived on both sides of that argument, in a cell",
+        "I want to try something here I haven't fully tried",
+        "Cone gave the cage its indictment",
+        "personal experimental voice connecting lived experience to theology",
+        "#StillHuman"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:46ff7a3da5",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "I read Marable the way I read my own file",
+        "I did it once, from inside a cell",
+        "That is an institution murdering the man who stopped repeating its lie",
+        "direct reference to incarceration",
+        "poetic powerful rhetoric"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:6d97f7f3bf",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "What it leaves unexplained is its own afterlife",
+        "dieting, budgeting, optimizing, stripped of election and left only with the anxiety",
+        "sophisticated engagement with base/superstructure objection",
+        "rhetorical power and theoretical depth"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:b30409c2ab",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "I learned that armor in a cell, not a seminar",
+        "Martin indicted the structures; Malcolm rebuilt the self they tried to unmake",
+        "parallel structure",
+        "direct personal voice connecting lived experience to theory"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:e49a8d7e86",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "ask what each account of presence without image costs a theology of the body",
+        "distinctive theological move",
+        "I am not claiming the debate is settled",
+        "sophisticated distinctive voice vs. formulaic academic structure"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:e721a63ace",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "God in Christ is not a neutral spectator but a partisan who becomes the crucified",
+        "for Christ occupies that cell",
+        "forbids charity in place of abolition",
+        "connects Christology to lived experience",
+        "stark ethical claim"
+      ]
+    }
+  ]
+}

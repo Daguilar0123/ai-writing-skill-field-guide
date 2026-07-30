@@ -1,0 +1,129 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "P91bdf2ac75",
+      "score": 1,
+      "tells": [
+        "Page-number citations to a specific edition ('191') and a parenthetical '(emphasis added, 191)' with idiosyncratic ordering — the kind of citation sloppiness a student produces, not a generator",
+        "Genuinely ungrammatical construction: 'attributes the God of Israel with allowing' (attributes X to Y confusion) — models rarely produce this error",
+        "Repeats the exact phrase 'self-reliant' twice and 'haughty/haughtiness' twice within a short span; an LLM would have varied the diction",
+        "Argument advances by accumulation ('At the same time', 'Furthermore') rather than by the balanced antithesis LLM essay prose favors",
+        "Quotes scripture with verse-only citation (19:25) assuming the reader tracks the book from context — a human writing inside a known assignment frame"
+      ]
+    },
+    {
+      "passage_id": "Pa81e8e34f5",
+      "score": 1,
+      "tells": [
+        "Dense, internally consistent statistics (36.3 / 49.2 / 23.9 / 33.3 / 11.1) tied to a specific ASA-style page citation (2012:370) — fabrication-resistant detail",
+        "Proper ASA in-text conventions including the first-full-then-'et al.' pattern (Lichter, Parisi, and Taquino 2012 → Lichter et al. 2012)",
+        "Live footnote marker [2] indicating excerpt from a longer apparatus",
+        "Punctuation error a copyeditor or model would fix: semicolon before 'compared to only \"18 percent...\"' joining a non-clause",
+        "Inconsistent rendering of numerals vs. spelled-out figures ('18 percent' quoted inside an otherwise all-digit passage) because it is quoted verbatim from the source"
+      ]
+    },
+    {
+      "passage_id": "P7dd184ed6c",
+      "score": 2,
+      "tells": [
+        "Page-anchored citation (Weber 2003:101) with short embedded quotations sutured into the writer's own syntax",
+        "Scare quotes used unevenly and colloquially ('successful,' 'elect') — a student's emphasis habit",
+        "'eternal hellfire damnation' is a slightly overheated, informal register that clashes with the academic frame; models flatten toward neutral",
+        "'That is,' as a paraphrase pivot restating the prior sentence — course-paper move, not the compression LLMs default to",
+        "Long cumulative sentence with a stacked triple subject ('The combination of hard work, entrepreneurial skills..., and asceticism') that strains before its verb"
+      ]
+    },
+    {
+      "passage_id": "P631ac99231",
+      "score": 3,
+      "tells": [
+        "Concrete, unfakeable local referent (Wheaton College, the 'Chapel Tweets' incident) and a real institutional claim",
+        "But the paragraph runs a tidy concessive-then-escalate shape: 'While the initial furor... has died down, X continues' followed by 'Moreover' — a common machine-edited transition scaffold",
+        "'the elephant in the room' is a stock idiom, and 'no one has addressed' is an unsourced absolute of the sort editing passes often insert",
+        "'to varying degrees' is a hedge dropped into the strongest clause, softening it in the way a model qualifies a categorical claim",
+        "Net read: human argument and human specifics, possibly smoothed at the sentence level"
+      ]
+    },
+    {
+      "passage_id": "Pac2fcc68cb",
+      "score": 9,
+      "tells": [
+        "Aphoristic verdict-first opener with an X-more-than-Y frame: 'persuades more as description than as causal proof'",
+        "Semicolon-balanced antithesis with matched 'That the... is' clauses: 'That the spirit survives the doctrine is... ; that it alone explains capitalism's origin is harder to grant' — the signature LLM essayistic cadence",
+        "Isolated short declarative used as a rhetorical beat: 'Asceticism relocated from monastery to vocation.'",
+        "Curated tricolon of exotic-but-safe exemplars (Catholic Antwerp, Confucian merchant houses, Calvinist Geneva) deployed as gesture rather than evidence — no citation, no page, no engagement",
+        "Closes on a forward-pointing rhetorical question ('What happens, then, when...') with a chiastic flourish ('not by saving but by buying') — the standard generated pivot-to-next-section move",
+        "Zero citations, zero page numbers, zero hedging or first person, in a passage set where every comparable human piece has all four"
+      ]
+    },
+    {
+      "passage_id": "Pf5c2cde3c5",
+      "score": 2,
+      "tells": [
+        "Opens with the flabby student hedge 'It is quite evident that... can have a significant impact' — a model would compress this to an assertive claim",
+        "Self-referential audit of its own word count: 'In five short verses, we have outlined half a dozen differences' — writer counting their own examples",
+        "Mixed metric ('half a dozen' beside 'five') rather than parallel numerals",
+        "Clunky final sentence with a trailing parenthetical '(and the New Testament)' bolted into an already overloaded clause",
+        "'decipher as best as possible' is slightly non-idiomatic — human strain, not generated polish"
+      ]
+    },
+    {
+      "passage_id": "Pd16ed514ce",
+      "score": 1,
+      "tells": [
+        "'Conjointly' and 'As aforementioned' — stiff, mildly misused connectives characteristic of a student reaching for register; models pick 'Additionally' / 'As noted above'",
+        "Heavy bracketed alteration inside quotations ('[determine]', '[is]', '[or directly oppose]') showing a writer wrestling a source quote into their own syntax",
+        "Ellipsis inside the Weber switchmen quote with no citation attached, while other claims carry parenthetical cites — inconsistent apparatus",
+        "Footnote marker [7] and repeated paired citations (Blanchard 2007; Emerson et al. 1999) used identically twice",
+        "Editorializing intrusion 'the dreaded \"welfare state\"' — a voice-bearing aside a generator would not risk",
+        "Colon before a list that then also uses 'such as:' — a punctuation redundancy an editing pass removes"
+      ]
+    },
+    {
+      "passage_id": "P4c158eadef",
+      "score": 2,
+      "tells": [
+        "Spoken-register framing 'Let me be clear on this final point' implying an actual sequence of remarks being excerpted",
+        "Possessive institutional voice ('our good officers', 'our community') consistent with a real official speaking, not a model narrating about officials",
+        "Idiomatic and slightly imprecise: 'have a bad day on the job' sitting beside the euphemistic 'using poor judgment'",
+        "The interjected concession 'however few' reads as defensive politics, not balance-for-its-own-sake",
+        "Understated, unresolved ending ('even if it takes years') rather than a synthesizing final clause",
+        "Mild counter-signal: the correlative 'I am as concerned about... as I am about...' is a polished symmetry, but it fits prepared public remarks"
+      ]
+    },
+    {
+      "passage_id": "Pe3600fd5c7",
+      "score": 1,
+      "tells": [
+        "First-person epistemic confession: 'I must admit that I am skeptical' — models avoid personal skepticism about a canonical thinker",
+        "Homely, non-technical formulation of a source-criticism point: 'Weber is doing a subjective analysis on subjective data'",
+        "Repetition of 'subjective' three times in two sentences — unedited",
+        "Overstated 'undoubtedly' where a model would hedge",
+        "Ends with a procedural throat-clearing move ('Nonetheless, I will respond to his hypothesis') — a response-paper transition, not a rhetorical payoff"
+      ]
+    },
+    {
+      "passage_id": "Pfcfd797a6e",
+      "score": 0,
+      "tells": [
+        "Mechanically broken: the block quotation is never closed and the passage stops mid-thought",
+        "Ellipsis and an em-dash-substitute rendered as spaced hyphens ('-his inner world-') — raw transcription artifact",
+        "'The most poignant point in the reading for me' — reading-response register, and 'poignant' is a slightly wrong word choice for an analytical point",
+        "Number/pronoun mismatch: 'the laborer is the seller of their labor' beside the quote's 'himself'",
+        "Opening sentence is a plodding definitional restatement ('the laborer is the seller... the capitalist is both the buyer... and the owner') with no compression"
+      ]
+    },
+    {
+      "passage_id": "P48cbce51bd",
+      "score": 4,
+      "tells": [
+        "Reads noticeably tidier than the body paragraph from the same essay (P91bdf2ac75): clean parallel roadmap, no grammatical slips",
+        "Compact enumerated preview 'differ in scope, theme, attributed causes and effects, and outcome' — a smoothed thesis-and-map sentence",
+        "Balanced 'X versus Y' closing construction pairing the two outcomes symmetrically",
+        "Counter-signals keeping the score mid-range: live footnote markers [1][2], the precise scholarly hedge 'circa 701 B.C.E.', and 'seem... seem... seemingly' three times in three sentences — an unvaried human tic an LLM would have diversified",
+        "Overall: plausibly a human intro paragraph that has been tightened, rather than generated from scratch"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "pair_1": {
+    "pair_id": "e3:baseline:e721a63ace",
+    "condition": "baseline",
+    "author_passage": "A",
+    "source_id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28"
+  },
+  "pair_2": {
+    "pair_id": "e3:subtractive:e49a8d7e86",
+    "condition": "subtractive",
+    "author_passage": "B",
+    "source_id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6"
+  },
+  "pair_3": {
+    "pair_id": "e2:calibrated:efd05b7f24",
+    "condition": "calibrated",
+    "author_passage": "B",
+    "source_id": "B:2014-11-14__publish__pointergate:1"
+  },
+  "pair_4": {
+    "pair_id": "e3:additive:b30409c2ab",
+    "condition": "additive",
+    "author_passage": "A",
+    "source_id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18"
+  },
+  "pair_5": {
+    "pair_id": "e2:cold:8fed0d1a57",
+    "condition": "cold",
+    "author_passage": "A",
+    "source_id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4"
+  },
+  "pair_6": {
+    "pair_id": "e3:pipeline:6d97f7f3bf",
+    "condition": "pipeline",
+    "author_passage": "B",
+    "source_id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7"
+  },
+  "pair_7": {
+    "pair_id": "e3:subtractive:180a8ee138",
+    "condition": "subtractive",
+    "author_passage": "A",
+    "source_id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14"
+  },
+  "pair_8": {
+    "pair_id": "e3:additive:e721a63ace",
+    "condition": "additive",
+    "author_passage": "B",
+    "source_id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28"
+  },
+  "pair_9": {
+    "pair_id": "e2:calibrated:ce04382c41",
+    "condition": "calibrated",
+    "author_passage": "B",
+    "source_id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16"
+  },
+  "pair_10": {
+    "pair_id": "e2:cold:c2cf346c8b",
+    "condition": "cold",
+    "author_passage": "A",
+    "source_id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17"
+  },
+  "pair_11": {
+    "pair_id": "e3:baseline:6d97f7f3bf",
+    "condition": "baseline",
+    "author_passage": "A",
+    "source_id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7"
+  },
+  "pair_12": {
+    "pair_id": "e3:pipeline:b30409c2ab",
+    "condition": "pipeline",
+    "author_passage": "A",
+    "source_id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18"
+  }
+}

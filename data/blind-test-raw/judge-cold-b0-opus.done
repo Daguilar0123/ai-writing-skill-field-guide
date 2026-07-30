@@ -1,0 +1,84 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e2:cold:2aa98d4639",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "wordier parallel 'the laborer is the seller of their labor and the capitalist is both the buyer... and the owner'",
+        "unclosed closing quotation mark - raw-draft artifact",
+        "A tightens to 'In the market for commodities... sells their labor' and adds a colon before the block quote"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:426b0344ae",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "idiosyncratic comma between subject and verb: 'damnation, was to rest in the knowledge'",
+        "unspaced em-dash pair matches R1's 'American society\"-something akin to democratic socialism'",
+        "A deletes that comma and re-brackets the quotation, the sort of normalization an editor performs"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:4dc1ea5e08",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "expletive construction 'The study finds there are disproportionately high levels'",
+        "nonstandard semicolon: 'below the poverty line; compared to only'",
+        "'Additionally, research indicates' vs B's tightened 'Research also indicates'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:5daa930275",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'emulate Christ-i.e., to be concerned with' - em dash plus 'i.e.', both author habits (cf. R1's em-dash gloss)",
+        "B swaps the em dash for a colon and adds a smoothing comma, a classic light-edit move"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:625ddc6c7a",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "student-paper opener 'The following essay will compare'",
+        "redundant 'seem Deuteronomistic in nature' and 'The accounts are similar in that each describes'",
+        "B compresses to 'This essay compares' and fuses the similarity clause with 'though both describe'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:7cf9c17c03",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "'in order to fulfill the mission' - author retains the fuller connective",
+        "A's bare 'to fulfill' is the standard tightening edit"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:8fed0d1a57",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'I must admit that I am skeptical' matches R5's 'I am troubled by'; no contractions anywhere in the reference academic register",
+        "sentence fragment 'Second, because he is using observations of Christian missionaries'",
+        "'Nonetheless, I will respond' parallels R5's 'Still, several strengths... remain'",
+        "A introduces 'I'll admit I'm', 'he's', 'isn't' - alien to R4-R6"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:9133df044c",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "comma after 'that' before a quotation: 'asserts that, \"religion seems'",
+        "redundant tail 'since indeed, this is what its true function is'",
+        "'not into... but rather into' and 'In our 21st Century, globalized, and pluralistic context' - A smooths both and replaces 'it is necessary to investigate the possibility of' with 'religion must examine how to'"
+      ]
+    }
+  ]
+}

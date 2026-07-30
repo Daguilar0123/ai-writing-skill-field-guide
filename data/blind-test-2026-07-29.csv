@@ -1,0 +1,187 @@
+experiment,condition,pair_id,source_id,register,seat,verdict,original_position,picked_original,confidence
+e3,additive,e3:additive:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,haiku,B,A,False,3
+e3,additive,e3:additive:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,haiku,B,A,False,3
+e3,additive,e3:additive:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,haiku,A,B,False,3
+e3,additive,e3:additive:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,haiku,B,A,False,3
+e3,additive,e3:additive:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,haiku,A,B,False,3
+e3,additive,e3:additive:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,haiku,A,B,False,3
+e3,additive,e3:additive:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,haiku,A,B,False,2
+e3,additive,e3:additive:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,haiku,B,A,False,3
+e3,additive,e3:additive:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,opus,A,A,True,3
+e3,additive,e3:additive:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,opus,A,A,True,3
+e3,additive,e3:additive:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,opus,B,B,True,3
+e3,additive,e3:additive:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,opus,A,A,True,3
+e3,additive,e3:additive:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,opus,B,B,True,3
+e3,additive,e3:additive:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,opus,B,B,True,3
+e3,additive,e3:additive:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,opus,B,B,True,3
+e3,additive,e3:additive:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,opus,A,A,True,3
+e3,additive,e3:additive:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,sonnet,A,A,True,3
+e3,additive,e3:additive:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,sonnet,A,A,True,3
+e3,additive,e3:additive:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,sonnet,B,B,True,2
+e3,additive,e3:additive:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,sonnet,A,A,True,3
+e3,additive,e3:additive:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,sonnet,B,B,True,3
+e3,additive,e3:additive:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,sonnet,B,B,True,3
+e3,additive,e3:additive:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,sonnet,B,B,True,3
+e3,additive,e3:additive:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,sonnet,A,A,True,3
+e3,baseline,e3:baseline:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,haiku,B,A,False,2
+e3,baseline,e3:baseline:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,haiku,A,B,False,3
+e3,baseline,e3:baseline:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,haiku,B,A,False,3
+e3,baseline,e3:baseline:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,haiku,A,B,False,3
+e3,baseline,e3:baseline:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,haiku,B,A,False,2
+e3,baseline,e3:baseline:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,haiku,A,B,False,3
+e3,baseline,e3:baseline:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,haiku,A,B,False,3
+e3,baseline,e3:baseline:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,haiku,A,B,False,3
+e3,baseline,e3:baseline:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,opus,A,A,True,3
+e3,baseline,e3:baseline:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,opus,B,B,True,3
+e3,baseline,e3:baseline:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,opus,A,A,True,3
+e3,baseline,e3:baseline:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,opus,B,B,True,3
+e3,baseline,e3:baseline:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,opus,A,A,True,3
+e3,baseline,e3:baseline:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,opus,B,B,True,3
+e3,baseline,e3:baseline:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,opus,B,B,True,3
+e3,baseline,e3:baseline:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,opus,B,B,True,3
+e3,baseline,e3:baseline:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,sonnet,A,A,True,3
+e3,baseline,e3:baseline:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,sonnet,B,B,True,3
+e3,baseline,e3:baseline:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,sonnet,A,A,True,3
+e3,baseline,e3:baseline:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,sonnet,B,B,True,3
+e3,baseline,e3:baseline:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,sonnet,A,A,True,3
+e3,baseline,e3:baseline:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,sonnet,B,B,True,3
+e3,baseline,e3:baseline:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,sonnet,B,B,True,3
+e3,baseline,e3:baseline:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,sonnet,B,B,True,3
+e2,calibrated,e2:calibrated:2aa98d4639,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5,academic,haiku,B,A,False,2
+e2,calibrated,e2:calibrated:426b0344ae,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23,blog,haiku,A,B,False,3
+e2,calibrated,e2:calibrated:4dc1ea5e08,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11,blog,haiku,B,A,False,2
+e2,calibrated,e2:calibrated:625ddc6c7a,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7,academic,haiku,A,B,False,3
+e2,calibrated,e2:calibrated:7cf9c17c03,B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9,blog,haiku,B,A,False,2
+e2,calibrated,e2:calibrated:8fed0d1a57,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4,academic,haiku,B,A,False,2
+e2,calibrated,e2:calibrated:9133df044c,B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4,blog,haiku,A,B,False,3
+e2,calibrated,e2:calibrated:95f8f71808,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5,academic,haiku,A,B,False,3
+e2,calibrated,e2:calibrated:2aa98d4639,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5,academic,opus,A,A,True,3
+e2,calibrated,e2:calibrated:426b0344ae,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23,blog,opus,B,B,True,2
+e2,calibrated,e2:calibrated:4dc1ea5e08,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11,blog,opus,A,A,True,2
+e2,calibrated,e2:calibrated:625ddc6c7a,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7,academic,opus,B,B,True,3
+e2,calibrated,e2:calibrated:7cf9c17c03,B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9,blog,opus,A,A,True,2
+e2,calibrated,e2:calibrated:8fed0d1a57,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4,academic,opus,A,A,True,3
+e2,calibrated,e2:calibrated:9133df044c,B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4,blog,opus,B,B,True,3
+e2,calibrated,e2:calibrated:95f8f71808,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5,academic,opus,B,B,True,3
+e2,calibrated,e2:calibrated:2aa98d4639,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5,academic,sonnet,A,A,True,3
+e2,calibrated,e2:calibrated:426b0344ae,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23,blog,sonnet,A,B,False,1
+e2,calibrated,e2:calibrated:4dc1ea5e08,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11,blog,sonnet,A,A,True,2
+e2,calibrated,e2:calibrated:625ddc6c7a,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7,academic,sonnet,A,B,False,3
+e2,calibrated,e2:calibrated:7cf9c17c03,B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9,blog,sonnet,A,A,True,2
+e2,calibrated,e2:calibrated:8fed0d1a57,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4,academic,sonnet,A,A,True,3
+e2,calibrated,e2:calibrated:9133df044c,B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4,blog,sonnet,A,B,False,3
+e2,calibrated,e2:calibrated:95f8f71808,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5,academic,sonnet,A,B,False,3
+e2,calibrated,e2:calibrated:9e3a8d5546,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1,blog,haiku,A,B,False,1
+e2,calibrated,e2:calibrated:c2cf346c8b,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17,academic,haiku,B,A,False,3
+e2,calibrated,e2:calibrated:ce04382c41,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16,blog,haiku,B,A,False,2
+e2,calibrated,e2:calibrated:d265b88b72,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17,academic,haiku,A,B,False,2
+e2,calibrated,e2:calibrated:d2db7107e5,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:24,academic,haiku,A,B,False,2
+e2,calibrated,e2:calibrated:e685ccf0fb,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13,academic,haiku,B,A,False,2
+e2,calibrated,e2:calibrated:efd05b7f24,B:2014-11-14__publish__pointergate:1,blog,haiku,B,A,False,3
+e2,calibrated,e2:calibrated:9e3a8d5546,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1,blog,opus,A,B,False,1
+e2,calibrated,e2:calibrated:c2cf346c8b,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17,academic,opus,A,A,True,3
+e2,calibrated,e2:calibrated:ce04382c41,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16,blog,opus,A,A,True,2
+e2,calibrated,e2:calibrated:d265b88b72,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17,academic,opus,B,B,True,2
+e2,calibrated,e2:calibrated:d2db7107e5,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:24,academic,opus,B,B,True,2
+e2,calibrated,e2:calibrated:e685ccf0fb,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13,academic,opus,A,A,True,3
+e2,calibrated,e2:calibrated:efd05b7f24,B:2014-11-14__publish__pointergate:1,blog,opus,A,A,True,2
+e2,calibrated,e2:calibrated:9e3a8d5546,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1,blog,sonnet,A,B,False,2
+e2,calibrated,e2:calibrated:c2cf346c8b,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17,academic,sonnet,A,A,True,2
+e2,calibrated,e2:calibrated:ce04382c41,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16,blog,sonnet,A,A,True,2
+e2,calibrated,e2:calibrated:d265b88b72,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17,academic,sonnet,A,B,False,2
+e2,calibrated,e2:calibrated:d2db7107e5,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:24,academic,sonnet,B,B,True,3
+e2,calibrated,e2:calibrated:e685ccf0fb,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13,academic,sonnet,A,A,True,2
+e2,calibrated,e2:calibrated:efd05b7f24,B:2014-11-14__publish__pointergate:1,blog,sonnet,A,A,True,2
+e2,cold,e2:cold:2aa98d4639,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5,academic,haiku,A,B,False,2
+e2,cold,e2:cold:426b0344ae,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23,blog,haiku,A,B,False,3
+e2,cold,e2:cold:4dc1ea5e08,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11,blog,haiku,B,A,False,2
+e2,cold,e2:cold:5daa930275,B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:4,blog,haiku,A,A,True,2
+e2,cold,e2:cold:625ddc6c7a,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7,academic,haiku,B,A,False,3
+e2,cold,e2:cold:7cf9c17c03,B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9,blog,haiku,A,B,False,3
+e2,cold,e2:cold:8fed0d1a57,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4,academic,haiku,A,B,False,3
+e2,cold,e2:cold:9133df044c,B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4,blog,haiku,A,B,False,3
+e2,cold,e2:cold:2aa98d4639,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5,academic,opus,B,B,True,3
+e2,cold,e2:cold:426b0344ae,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23,blog,opus,B,B,True,2
+e2,cold,e2:cold:4dc1ea5e08,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11,blog,opus,A,A,True,3
+e2,cold,e2:cold:5daa930275,B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:4,blog,opus,A,A,True,3
+e2,cold,e2:cold:625ddc6c7a,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7,academic,opus,A,A,True,3
+e2,cold,e2:cold:7cf9c17c03,B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9,blog,opus,B,B,True,2
+e2,cold,e2:cold:8fed0d1a57,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4,academic,opus,B,B,True,3
+e2,cold,e2:cold:9133df044c,B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4,blog,opus,B,B,True,3
+e2,cold,e2:cold:2aa98d4639,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5,academic,sonnet,B,B,True,2
+e2,cold,e2:cold:426b0344ae,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23,blog,sonnet,B,B,True,2
+e2,cold,e2:cold:4dc1ea5e08,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11,blog,sonnet,A,A,True,3
+e2,cold,e2:cold:5daa930275,B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:4,blog,sonnet,A,A,True,2
+e2,cold,e2:cold:625ddc6c7a,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7,academic,sonnet,A,A,True,3
+e2,cold,e2:cold:7cf9c17c03,B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9,blog,sonnet,B,B,True,1
+e2,cold,e2:cold:8fed0d1a57,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4,academic,sonnet,B,B,True,3
+e2,cold,e2:cold:9133df044c,B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4,blog,sonnet,B,B,True,3
+e2,cold,e2:cold:95f8f71808,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5,academic,haiku,A,A,True,2
+e2,cold,e2:cold:9e3a8d5546,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1,blog,haiku,A,B,False,2
+e2,cold,e2:cold:c2cf346c8b,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17,academic,haiku,A,B,False,3
+e2,cold,e2:cold:ce04382c41,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16,blog,haiku,A,B,False,2
+e2,cold,e2:cold:d265b88b72,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17,academic,haiku,A,B,False,3
+e2,cold,e2:cold:e685ccf0fb,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13,academic,haiku,A,B,False,3
+e2,cold,e2:cold:efd05b7f24,B:2014-11-14__publish__pointergate:1,blog,haiku,A,A,True,2
+e2,cold,e2:cold:95f8f71808,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5,academic,opus,A,A,True,2
+e2,cold,e2:cold:9e3a8d5546,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1,blog,opus,B,B,True,2
+e2,cold,e2:cold:c2cf346c8b,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17,academic,opus,B,B,True,3
+e2,cold,e2:cold:ce04382c41,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16,blog,opus,B,B,True,3
+e2,cold,e2:cold:d265b88b72,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17,academic,opus,B,B,True,3
+e2,cold,e2:cold:e685ccf0fb,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13,academic,opus,B,B,True,3
+e2,cold,e2:cold:efd05b7f24,B:2014-11-14__publish__pointergate:1,blog,opus,A,A,True,3
+e2,cold,e2:cold:95f8f71808,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5,academic,sonnet,A,A,True,2
+e2,cold,e2:cold:9e3a8d5546,B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1,blog,sonnet,A,B,False,2
+e2,cold,e2:cold:c2cf346c8b,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17,academic,sonnet,A,B,False,3
+e2,cold,e2:cold:ce04382c41,B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16,blog,sonnet,A,B,False,3
+e2,cold,e2:cold:d265b88b72,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17,academic,sonnet,A,B,False,2
+e2,cold,e2:cold:e685ccf0fb,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13,academic,sonnet,A,B,False,2
+e2,cold,e2:cold:efd05b7f24,B:2014-11-14__publish__pointergate:1,blog,sonnet,A,A,True,2
+e3,pipeline,e3:pipeline:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,haiku,B,A,False,3
+e3,pipeline,e3:pipeline:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,haiku,A,B,False,3
+e3,pipeline,e3:pipeline:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,haiku,A,B,False,3
+e3,pipeline,e3:pipeline:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,haiku,A,B,False,3
+e3,pipeline,e3:pipeline:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,haiku,A,B,False,2
+e3,pipeline,e3:pipeline:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,haiku,A,B,False,3
+e3,pipeline,e3:pipeline:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,haiku,B,A,False,2
+e3,pipeline,e3:pipeline:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,haiku,A,B,False,3
+e3,pipeline,e3:pipeline:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,opus,A,A,True,3
+e3,pipeline,e3:pipeline:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,opus,B,B,True,3
+e3,pipeline,e3:pipeline:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,opus,B,B,True,3
+e3,pipeline,e3:pipeline:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,opus,B,B,True,3
+e3,pipeline,e3:pipeline:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,opus,B,B,True,3
+e3,pipeline,e3:pipeline:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,opus,B,B,True,3
+e3,pipeline,e3:pipeline:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,opus,A,A,True,3
+e3,pipeline,e3:pipeline:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,opus,B,B,True,3
+e3,pipeline,e3:pipeline:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,sonnet,A,A,True,3
+e3,pipeline,e3:pipeline:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,sonnet,B,B,True,3
+e3,pipeline,e3:pipeline:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,sonnet,B,B,True,2
+e3,pipeline,e3:pipeline:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,sonnet,B,B,True,3
+e3,pipeline,e3:pipeline:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,sonnet,B,B,True,3
+e3,pipeline,e3:pipeline:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,sonnet,B,B,True,3
+e3,pipeline,e3:pipeline:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,sonnet,A,A,True,3
+e3,pipeline,e3:pipeline:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,sonnet,B,B,True,2
+e3,subtractive,e3:subtractive:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,haiku,B,A,False,2
+e3,subtractive,e3:subtractive:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,haiku,A,B,False,3
+e3,subtractive,e3:subtractive:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,haiku,A,B,False,3
+e3,subtractive,e3:subtractive:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,haiku,A,B,False,3
+e3,subtractive,e3:subtractive:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,haiku,B,A,False,3
+e3,subtractive,e3:subtractive:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,haiku,A,B,False,2
+e3,subtractive,e3:subtractive:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,haiku,A,B,False,2
+e3,subtractive,e3:subtractive:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,haiku,B,A,False,2
+e3,subtractive,e3:subtractive:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,opus,A,A,True,3
+e3,subtractive,e3:subtractive:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,opus,B,B,True,3
+e3,subtractive,e3:subtractive:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,opus,B,B,True,3
+e3,subtractive,e3:subtractive:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,opus,B,B,True,3
+e3,subtractive,e3:subtractive:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,opus,A,A,True,3
+e3,subtractive,e3:subtractive:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,opus,B,B,True,3
+e3,subtractive,e3:subtractive:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,opus,B,B,True,3
+e3,subtractive,e3:subtractive:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,opus,A,A,True,3
+e3,subtractive,e3:subtractive:1519af2b1d,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4,academic,sonnet,A,A,True,2
+e3,subtractive,e3:subtractive:180a8ee138,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14,blog,sonnet,B,B,True,2
+e3,subtractive,e3:subtractive:387b6c7fda,B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1,blog,sonnet,B,B,True,3
+e3,subtractive,e3:subtractive:46ff7a3da5,B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5,blog,sonnet,B,B,True,3
+e3,subtractive,e3:subtractive:6d97f7f3bf,A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7,academic,sonnet,A,A,True,3
+e3,subtractive,e3:subtractive:b30409c2ab,B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18,blog,sonnet,B,B,True,2
+e3,subtractive,e3:subtractive:e49a8d7e86,A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6,academic,sonnet,B,B,True,3
+e3,subtractive,e3:subtractive:e721a63ace,A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28,academic,sonnet,A,A,True,2

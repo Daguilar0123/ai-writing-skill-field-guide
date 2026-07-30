@@ -1,0 +1,106 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "P91bdf2ac75",
+      "score": 1,
+      "tells": [
+        "specific page-anchored citation '(191)' repeated for distinct claims, typical of close paraphrase-checking a human does while drafting",
+        "mild redundancy ('in his Annals' used twice in adjacent sentences) rather than smoothed-over AI prose",
+        "precise verse citations (19:25; 18:11-12) integrated into an argumentative claim rather than generic summary"
+      ]
+    },
+    {
+      "passage_id": "Pa81e8e34f5",
+      "score": 1,
+      "tells": [
+        "dense stacking of precise, non-rounded statistics (36.3%, 49.2%, 23.9%, 33.3%, 11.1%) that an AI summary would more likely round or thin out",
+        "full APA-style author-date citations with page numbers and a footnote marker, consistent with real lit-review sourcing",
+        "slightly clunky repeated sentence structure ('X% of the total... while Y% of poor...') typical of a student transcribing a source table"
+      ]
+    },
+    {
+      "passage_id": "P7dd184ed6c",
+      "score": 2,
+      "tells": [
+        "direct quote with specific page cite (2003:101) rather than paraphrase",
+        "argument moves through a slightly redundant causal chain ('quell the anxiety... by resting in the knowledge that...') characteristic of a student working out Weber's logic in real time",
+        "no rhetorical flourish or tidy parallelism -- just plain expository prose"
+      ]
+    },
+    {
+      "passage_id": "P631ac99231",
+      "score": 2,
+      "tells": [
+        "specific named incident ('Chapel Tweets') assumed as known context rather than explained, a marker of an insider human account",
+        "idiomatic, slightly blunt phrasing ('elephant in the room') and a direct unhedged institutional accusation",
+        "point of view is committed and specific rather than balanced/hedged the way generated commentary usually is"
+      ]
+    },
+    {
+      "passage_id": "Pac2fcc68cb",
+      "score": 6,
+      "tells": [
+        "thesis-first aphoristic opening ('X persuades more as description than as causal proof') is a common LLM essay cadence",
+        "balanced triadic comparison (Catholic Antwerp / Confucian merchant houses / Calvinist Geneva) with even, list-like rhythm",
+        "closes on a smooth antithetical rhetorical question ('not by saving but by buying') -- a stock generated-prose transition device",
+        "unusually polished relative to the other Weber-topic passages in this set, which read rougher and more first-person"
+      ]
+    },
+    {
+      "passage_id": "Pf5c2cde3c5",
+      "score": 7,
+      "tells": [
+        "generic throat-clearing opener ('It is quite evident that...') common in AI five-paragraph structure",
+        "claims 'half a dozen differences' and 'five short verses' without naming or quoting a single one -- summarizing about evidence instead of presenting it",
+        "sweeping, low-content closing sentence ('so that we may decipher as best as possible the intended meaning of these sacred texts') is generic hedge language rather than a specific conclusion",
+        "no proper nouns, verse numbers, or direct quotations anywhere despite the topic being a verse-level translation comparison"
+      ]
+    },
+    {
+      "passage_id": "Pd16ed514ce",
+      "score": 2,
+      "tells": [
+        "footnote marker [7] plus precise author-date citations (Blanchard 2007; Emerson et al. 1999) used twice",
+        "careful bracketed edits inside a direct quote ('[determine]', '[is]', '[or directly oppose]') -- a specific scholarly convention, not something generation tools typically reproduce with this precision",
+        "dense jargon stacking ('individualist, anti-structuralist, and politically conservative orientations') typical of a grad seminar paper"
+      ]
+    },
+    {
+      "passage_id": "P4c158eadef",
+      "score": 2,
+      "tells": [
+        "first-person institutional commitment ('I am convinced we can change it, even if it takes years') -- a specific, non-generic pledge",
+        "concrete distinction drawn between 'a bad day' and 'a habit,' a real administrator's framing rather than a generated policy statement",
+        "plain, slightly repetitive spoken cadence consistent with a transcribed remark, not composed prose"
+      ]
+    },
+    {
+      "passage_id": "Pe3600fd5c7",
+      "score": 2,
+      "tells": [
+        "first-person hedge and self-correction ('I must admit that I am skeptical...') typical of an in-progress reading response",
+        "slightly circular but genuine reasoning ('doing a subjective analysis on subjective data') -- an unpolished human inference, not a cleaned-up generated claim",
+        "casual transition into the next task ('Nonetheless, I will respond to his hypothesis') reads like real coursework pacing"
+      ]
+    },
+    {
+      "passage_id": "Pfcfd797a6e",
+      "score": 1,
+      "tells": [
+        "direct block quotation with ellipsis and an em-dash aside ('-his inner world-') preserved from the source text",
+        "personal reading-response framing ('The most poignant point in the reading for me was...')",
+        "abrupt, slightly disjointed final analogy to religion mirrors an unedited first-draft train of thought"
+      ]
+    },
+    {
+      "passage_id": "P48cbce51bd",
+      "score": 1,
+      "tells": [
+        "standard academic front-matter with footnote markers [1][2] and a precise date convention ('circa 701 B.C.E.')",
+        "clear, unadorned thesis-comparison structure consistent with a companion essay in this set (P91bdf2ac75)",
+        "specific named theme ('Deuteronomistic') without explanation, assuming a reader in the same course rather than a general audience"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "P0e84953e14",
+      "score": 2,
+      "tells": [
+        "dense dialectical compression (\"persuades least as X and most as Y\") rather than generic hedging",
+        "surprising, non-obvious concrete analogy at the end (dieting/budgeting/optimizing as secularized asceticism)",
+        "confident aphoristic phrasing (\"earns its keep\", \"Weber never invited\") with no filler transitions"
+      ]
+    },
+    {
+      "passage_id": "P4eea565bd1",
+      "score": 6,
+      "tells": [
+        "symmetric textbook scaffolding (\"Scholar A argues the former... Scholar B argues the reverse\")",
+        "impersonal, encyclopedic framing with no first-person stake-claiming",
+        "generic academic collocations (\"the material record of Levantine temples\", \"royal-god profile\")",
+        "reads as a smoothed-out restatement of the sharper, more committed twin passage (Pe2e29123a8)"
+      ]
+    },
+    {
+      "passage_id": "P35547d3d60",
+      "score": 2,
+      "tells": [
+        "precisely integrated footnoted citations and embedded quotes (Blanchard 2007; Emerson et al. 1999)",
+        "specific inherited technical vocabulary (\"world-images... like switchmen\") used correctly, not decoratively",
+        "ironic editorializing aside (\"the dreaded 'welfare state'\") — a human rhetorical wink",
+        "slightly overused stock connectives (\"Conjointly\", \"As aforementioned\") typical of a developing student writer, not machine-smooth prose"
+      ]
+    },
+    {
+      "passage_id": "P7f56f2bb90",
+      "score": 1,
+      "tells": [
+        "first-person, exploratory phrasing (\"for me\", \"I understand this to mean\", \"I believe\")",
+        "redundant simple sentences repeating \"real life\" three times without variation",
+        "a genuine grammatical stumble (\"Here is where, I believe, that Marx adopts...\")",
+        "unpolished thinking-on-the-page quality rather than tightened prose"
+      ]
+    },
+    {
+      "passage_id": "Pe2e29123a8",
+      "score": 2,
+      "tells": [
+        "direct first-person commitment and preemptive concession (\"I am not claiming the debate is settled\")",
+        "concrete, un-generic phrasing (\"no polemic against images required\")",
+        "unusual personifying verb choice (\"Solomon's house enclose a cult statue\")",
+        "ending stakes a specific cost (\"what... costs a theology of the body\") rather than a neutral summary"
+      ]
+    },
+    {
+      "passage_id": "P47e40ada33",
+      "score": 5,
+      "tells": [
+        "generic throat-clearing opener (\"it is important to understand that\")",
+        "stock descriptor (\"seminal biography\")",
+        "smooth triadic list padding (\"intellectual prowess, exposure to..., and his commitment to...\")",
+        "awkward collocation (\"too great to keep him bounded by\") suggiting paraphrase-artifact phrasing"
+      ]
+    },
+    {
+      "passage_id": "P782c9afe6e",
+      "score": 3,
+      "tells": [
+        "natural, slightly informal citation integration (\"Its main theme is that...\")",
+        "plain, unforced declarative claims without padding",
+        "direct quote assembly from Hamori without added connective filler"
+      ]
+    },
+    {
+      "passage_id": "Pef638c0766",
+      "score": 7,
+      "tells": [
+        "near-verbatim to P782c9afe6e but with mechanical synonym substitution (\"come before\" -> \"are precursors to\")",
+        "register-breaking second-person slip (\"even if you have to endure challenges\") in an otherwise academic paragraph",
+        "redundant swapped-word repetition (\"does not correspond with the context of the author\")",
+        "awkward inverted apposition (\"Professor of Hebrew Bible, Dr. Esther Hamori describes...\") consistent with local-only rewriting"
+      ]
+    },
+    {
+      "passage_id": "P0f5dfa047d",
+      "score": 2,
+      "tells": [
+        "emotionally loaded one-word sentence openers (\"Tragically,\" \"Thankfully,\")",
+        "idiosyncratic non-standard hyphenated emphasis (\"society-itself\", \"humanity-itself\") used as a personal tic",
+        "period-specific concrete references (YouTube, social media, \"21st Century\") anchoring it to a real historical moment",
+        "anaphoric rhetorical build (\"Religion must... Religion must...\") rather than padding"
+      ]
+    },
+    {
+      "passage_id": "P57242c91cc",
+      "score": 3,
+      "tells": [
+        "correct, specific primary-source citations (page 191, \"emphasis added\", 2 Kings 19:25, 18:11-12)",
+        "competent but fairly mechanical comparative transitions (\"Furthermore\", \"At the same time\", \"Unlike... unequivocally\")",
+        "workmanlike exegesis without a strong individual voice signature either way"
+      ]
+    },
+    {
+      "passage_id": "Pa86edce37e",
+      "score": 1,
+      "tells": [
+        "autobiographical first-person insertion mid-argument (\"I've sat across from men who mistook obedience for faith\")",
+        "anaphoric rhetorical escalation (\"gave him a pulpit, then took his voice... then took his safety, then took his life\")",
+        "concrete documentary specificity (Fruit of Islam's enforced silence, secretaries, temple income) instead of generic summary",
+        "blunt, unhedged closing thesis (\"an organization that couldn't survive his growth is the one that killed him\")"
+      ]
+    }
+  ]
+}

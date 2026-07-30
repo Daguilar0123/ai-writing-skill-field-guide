@@ -1,0 +1,68 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e2:calibrated:9e3a8d5546",
+      "verdict": "A",
+      "confidence": 1,
+      "cues": [
+        "comma setting off 'to varying degrees' shows careful qualification typical of Danny's analytical approach to nuance"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:c2cf346c8b",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "A's 'so that we may decipher as best as possible' is overly formal; B's direct 'The Bible is...' opening and 'get as close as possible' matches Danny's accessible-but-serious academic tone",
+        "B's clearer phrasing without redundant formality"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:ce04382c41",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "unnecessary colon after 'such as' in A; B integrates the list cleanly without punctuation that adds no meaning"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:d265b88b72",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A maintains pronoun clarity with 'The book's main theme' following mention of the book",
+        "A's parallel structure 'The era...does not match the era' is clearer than B's less parallel 'context...does not correspond with context'",
+        "A's 'one has to endure' maintains academic formality consistent with Danny's scholarly voice"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:d2db7107e5",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A's direct citation placement 'as Dr. Hamori suggests' flows naturally within the clause",
+        "B's passive construction 'as suggested by Dr. Hamori' with reordered clause disrupts the flow"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:e685ccf0fb",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "A repeats 'Annals' and 'Sennacherib' unnecessarily: 'At the same time, in his Annals, Sennacherib mostly...'",
+        "B consolidates with 'though he otherwise exalts' avoiding redundancy; Danny's prose is efficient even when thorough"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:efd05b7f24",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "B's 'real difference' is more direct and forceful than A's analytical 'critical difference'",
+        "B specifically mentions 'particularly people of color' in context of police misconduct—consistent with Danny's attentiveness to racialized analysis in R2–R3",
+        "B's 'make a habit of mistreating' is more active and direct than A's 'have a standing habit of mistreatment'"
+      ]
+    }
+  ]
+}

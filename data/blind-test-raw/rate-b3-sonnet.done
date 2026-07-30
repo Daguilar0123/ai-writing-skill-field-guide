@@ -1,0 +1,99 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "Paf82db8f3d",
+      "score": 2,
+      "tells": [
+        "Precise single-source page citation style ('(191)') tied to one primary text (Sennacherib's Annals), typical of a genuine seminary paper rather than AI output",
+        "Exact vocabulary repetition ('self-reliant and haughty' / 'self-reliant haughtiness') rather than the synonym-variation AI text usually defaults to",
+        "Specific, non-generic primary-source detail (Egypt, Ethiopia, Eltekeh, Timnah; 2 Kings 19:25, 18:11-12) showing close textual engagement"
+      ]
+    },
+    {
+      "passage_id": "P6510f1c98a",
+      "score": 1,
+      "tells": [
+        "Autobiographical first-person risk-taking ('I did it once, from inside a cell, with less asked of me than the Nation asked of Malcolm') is an oddly specific, self-implicating comparison unlikely to be volunteered unprompted by a model",
+        "ALL-CAPS moral indictment ('It marked him for DEATH') as a rhetorical spike, not a smoothed-over AI construction",
+        "Idiosyncratic, slightly rough image ('buried his own eyes to keep the peace') rather than polished AI phrasing"
+      ]
+    },
+    {
+      "passage_id": "P614e52b9b3",
+      "score": 2,
+      "tells": [
+        "ASA-style citation with colon page numbers ('Lichter, Parisi, and Taquino 2012:370') plus a numbered footnote marker, consistent with a real academic draft",
+        "Dense, exact statistical detail (36.3%, 49.2%, 23.9%, 33.3%, 11.1%, 60%, 18%) drawn from named studies rather than the rounded figures typical of AI summarization"
+      ]
+    },
+    {
+      "passage_id": "P0865f678cf",
+      "score": 6,
+      "tells": [
+        "Three separate 'X didn't do A; it did B' antithesis constructions packed into one short paragraph, a repeated rhetorical template models often lock onto",
+        "Opens in first person ('I'd resist that word') then abandons personal voice entirely for disembodied summary, a seam where AI voice-imitation typically breaks down",
+        "Telegraphic, list-like compression ('founding the OAAU, human rights over civil rights') reads like bullet points converted to prose"
+      ]
+    },
+    {
+      "passage_id": "P2286588022",
+      "score": 3,
+      "tells": [
+        "Very tidy, formulaic two-scholar 'balanced debate' setup (Niehr says X, Mettinger the opposite, both from the same evidence) that reads slightly over-symmetric",
+        "Real, precisely named scholarship (Niehr and Mettinger on Israelite aniconism) suggests genuine research grounding rather than confabulation, which pulls the score down"
+      ]
+    },
+    {
+      "passage_id": "Pe3e3bbb9c3",
+      "score": 1,
+      "tells": [
+        "Short, occasion-bound campus op-ed/petition register, not an academic or AI-essay register",
+        "MLK quotation folded naturally into institutional mission language rather than generic paraphrase",
+        "Ends on a direct rhetorical question to a live audience ('Will you be silent, or will you join the conversation?'), a real-address move rather than an AI closer"
+      ]
+    },
+    {
+      "passage_id": "Pe3e3bbb9c3",
+      "score": 1,
+      "tells": [
+        "Identical text to the other instance of this passage id; same signals apply",
+        "Short, occasion-bound campus op-ed/petition register with a direct rhetorical question ending"
+      ]
+    },
+    {
+      "passage_id": "P9ef3823d9f",
+      "score": 2,
+      "tells": [
+        "ASA-style citation ('Weber 2003:101') matching the same academic convention seen elsewhere in this set",
+        "Precise nested quotation of Weber's own terms ('eternally damned,' 'given up to their own lusts') showing direct textual engagement rather than paraphrase"
+      ]
+    },
+    {
+      "passage_id": "Pdd63702a31",
+      "score": 5,
+      "tells": [
+        "Repeated 'less A than B' syntactic template used three separate times in one passage, a favored construction generation models tend to reuse",
+        "Highly polished, maximally quotable closing metaphor ('sell total belonging, then let belonging become the leash that keeps them from leaving alive') typical of AI-optimized endings",
+        "First-person framing ('I read that less as...') functions only as an attribution hedge, without the specific personal risk-taking seen in more clearly human passages on the same topic"
+      ]
+    },
+    {
+      "passage_id": "Pd52c98d583",
+      "score": 1,
+      "tells": [
+        "Autobiography as argumentative method ('I spent six months in a 6x9 cell') opening directly into a Cone/Williams theological synthesis, an idiosyncratic structural move",
+        "Concrete, unglamorous detail ('one commissary day at a time') rather than generic prison imagery",
+        "States its own argumentative structure plainly without over-polishing ('without asking either to wait their turn')"
+      ]
+    },
+    {
+      "passage_id": "P57e9ca0a03",
+      "score": 2,
+      "tells": [
+        "Plain, mildly redundant spoken-register parallelism ('I am as concerned with... as I am with...') typical of a transcribed public statement rather than composed AI prose",
+        "No rule-of-three or aphoristic compression; functional, unpolished institutional register throughout"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "P608ec236b7",
+      "score": 9,
+      "tells": [
+        "Stacked 'not X but Y' antitheses ('not a neutral spectator but a partisan'; 'not its reform'; 'charity in place of abolition') — the signature compression move",
+        "Perfectly balanced parallel frame: 'For the person held on a drug charge... For the organizer...' — two audiences, one Christology, symmetrical payoff",
+        "Aphoristic closers with no scaffolding ('nonperson is not the last word, for Christ occupies that cell') — a seminary paper would build to this over paragraphs, not open with it",
+        "Zero citation apparatus, zero hedging, zero throat-clearing for a claim about Cone that a human writer would source",
+        "Em-dash used for a final rhetorical turn; density of insight per clause is unnaturally high"
+      ]
+    },
+    {
+      "passage_id": "Pc38d90a720",
+      "score": 8,
+      "tells": [
+        "Colon-gloss definition of a coined term ('Black cultural armor: inherited resources that let a people survive assault on their humanity without surrendering it')",
+        "'gave Stokely Carmichael's generation weapons Martin's integrationist politics never supplied' — comparative negation used as compression",
+        "Metadiscursive first-person sentence ('I put Martin and Malcolm in the same paragraph because...') that reads as inserted voice rather than argument",
+        "Obligatory contemporary-relevance closer with a paired list ('cash bail and redlined ZIP codes')",
+        "Opening line is a thesis-hook ('armed the Black Power Movement he never lived to see') rather than an essay's actual entry point"
+      ]
+    },
+    {
+      "passage_id": "P980112e682",
+      "score": 1,
+      "tells": [
+        "Live footnote markers [16][17] with short quoted fragments woven into the syntax — real citation practice, not simulated",
+        "Genuine grammatical wobble: 'Elijah Muhammad's control over the NOI, including much of his wealth' (control over wealth ≠ NOI), and the dangling 'and was rife with'",
+        "Idiomatic, non-academic register breaking through: 'Malcolm was sold out for its cause'",
+        "Editorializing adjectives a machine would smooth away ('regrettable mistakes', 'fervent loyalty', 'relentless efforts')",
+        "Hedged parenthetical qualifier '(at least during Malcolm's time)' — the kind of scrupulous carve-out a student adds mid-draft",
+        "Redundant re-listing of the same triad (loyalty to the NOI, Elijah Muhammad, and black people) — human repetition, not machine variation"
+      ]
+    },
+    {
+      "passage_id": "P2877cd8c86",
+      "score": 2,
+      "tells": [
+        "Specific, situated, dated referent ('the Chapel Tweets incident') with no explanation for outside readers — written for a campus audience in the moment",
+        "'the elephant in the room has not been addressed—that is,' — a cliché plus a clumsy appositive; AI tends to avoid the cliché or deploy it more cleanly",
+        "Institutional hedge 'to varying degrees' softening the white-supremacy claim, characteristic of student-paper caution",
+        "'Moreover' as a paragraph-internal connective, plain and unornamented",
+        "No aphorism, no antithesis, no closing uplift — the paragraph just states and stops"
+      ]
+    },
+    {
+      "passage_id": "P410d1ad7a0",
+      "score": 7,
+      "tells": [
+        "Chiastic pairing built for symmetry: 'Cone gave the cage its indictment — ... Williams gave the cage its endurance'",
+        "'not liberation against survival, but a freed new being' — negation-then-elevation in the thesis slot",
+        "Compressed tricolon of naming ('Egypt named, Pharaoh named, no theology permitted that isn't first a demand for exodus')",
+        "Autobiographical claim deployed as rhetorical hinge rather than narrated ('a cell both traditions could describe truthfully and neither alone could hold') — the balance is too tidy",
+        "Human-leaning counterweights: the hashtag, the self-deprecating opener, and the genuinely idiosyncratic 'most of us are still in it' keep this below a 9 — this reads like machine polish over a real writer's material"
+      ]
+    },
+    {
+      "passage_id": "P3536aef64e",
+      "score": 1,
+      "tells": [
+        "Reading-response register with explicit personal marker: 'The most poignant point in the reading for me was'",
+        "Flat, slightly muddled summary sentence ('buys that labor while also owning the money and the means of production') — a machine would tighten this into labor-power vs. labor",
+        "Block quote with elided middle and the source's own em-dash-set aside preserved verbatim",
+        "Singular 'they' for 'the laborer' colliding with the quote's 'himself' — inconsistency left unresolved",
+        "No thesis, no closer; the passage ends on the quotation, as coursework does"
+      ]
+    },
+    {
+      "passage_id": "Pcd8c633904",
+      "score": 9,
+      "tells": [
+        "Opens on 'didn't hand X so much as Y' — the not-quite-negation reframe",
+        "Alliterative tricolon 'music, memory, mother wit'",
+        "Explicit chiasmus: 'Martin bent the arc toward policy; Malcolm bent it toward selfhood'",
+        "Closing paired-abstraction cadence 'structures dismantled, souls fortified for the fight ahead' — inspirational sign-off with no argumentative work",
+        "Three-item contemporary list ('redlined loans, mass incarceration, and school-to-prison pipelines') dropped in to establish present relevance",
+        "Every sentence lands a rhetorical figure; no sentence merely conveys information"
+      ]
+    },
+    {
+      "passage_id": "Pbac7ba98da",
+      "score": 2,
+      "tells": [
+        "Quotes the institution's actual mission statement and then reuses the phrase 'improve society worldwide' verbatim two sentences later — clumsy repetition, not machine variation",
+        "'these imperfections' as a euphemism for racism — an under-powered word choice AI would upgrade",
+        "Stock op-ed close: MLK quotation plus binary rhetorical question ('Will you be silent, or will you join the conversation?') — a real student-newspaper convention rather than a generated flourish",
+        "'It is incumbent upon us' — earnest, slightly stiff formality consistent with campus advocacy prose",
+        "Only mild AI-shaped feature is the tricolon 'tacit, overt, or subconscious', which is also a natural student construction"
+      ]
+    },
+    {
+      "passage_id": "Pab2b7c5fcf",
+      "score": 2,
+      "tells": [
+        "Textbook seminary-paper roadmap ('first, I will... Then, I will... Finally, I will...') with the redundant 'The goal of this essay is to...' restating what was just said",
+        "'the aforementioned elements' — bureaucratic academic register a machine would rarely choose",
+        "Heavy verbatim repetition of the full formula 'describe and employ the... and Christology of' rather than elegant variation",
+        "Clunky slash-compound 'survival/quality-of-life tradition' carried unmodified through the paragraph",
+        "Awkward construction 'those who are not liberated, but have to endure through the struggles of' — 'endure through' is a non-idiomatic slip",
+        "No figurative language at all; pure procedural signposting"
+      ]
+    },
+    {
+      "passage_id": "P4fd4b20376",
+      "score": 8,
+      "tells": [
+        "Four negation-antitheses in seven sentences: 'I'd resist that word', 'He didn't drift', 'Mecca didn't soften Malcolm; it specified him', 'the enemy was power, not melanin'",
+        "'it specified him' — the surprising-verb substitution that reads as engineered contrast",
+        "Imperative closer with restated metaphor: 'Call it what it actually was: a man outgrowing a cage built for him'",
+        "Telegraphic fact-compression ('Black Nationalism survived the break but internationalized, founding the OAAU, human rights over civil rights') — clause-stacking that drops articles and connectives to raise density",
+        "Contrarian-take framing (name the scholar's term, reject it, supply a better one) executed with no messiness or qualification",
+        "Reads as a machine rewrite of a real book-review argument — the underlying claims are specific and correct, but the sentence architecture is uniformly optimized"
+      ]
+    },
+    {
+      "passage_id": "Pfdf03bcb36",
+      "score": 2,
+      "tells": [
+        "Number-agreement break: 'The Hebrew Bible, and the New Testament alongside it, is the most prominent book' — a human draft artifact",
+        "Vague quantifier 'half a dozen differences' after a paper that presumably counted them",
+        "Flat topic sentence ('Word choice and sentence structure can significantly change the meaning of a translated text') with the low-content intensifier 'significantly'",
+        "Hedge stacking: 'the possible biases', 'as best as possible' — a machine conclusion tends to assert",
+        "Run-on final sentence with three coordinated purposes; the 'one reading... the other has...' contrast is functional rather than stylized",
+        "Genuinely specific exegetical content (NIV vs. NRSV on divine dwelling in Isaiah) with no rhetorical ornamentation"
+      ]
+    }
+  ]
+}

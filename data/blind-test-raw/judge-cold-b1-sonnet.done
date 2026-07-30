@@ -1,0 +1,68 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e2:cold:95f8f71808",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'religion conforms and functions to uphold' echoes 'functionalist' redundantly, a natural-writer tic B smooths away",
+        "B's tidy colon clause 'to religion: it conforms to and upholds' reads like a paraphrase cleanup"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:9e3a8d5546",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A's blunt active clause 'no one has addressed the elephant in the room' matches the author's direct blog voice (cf. R2/R3)",
+        "B's passive 'has not been addressed—that is,' softens the directness into hedged academic phrasing"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:c2cf346c8b",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "B opens with the filler hedge 'It is quite evident that,' a classic inflation tell absent from every reference sample",
+        "B piles up passive constructions ('must be studied,' 'must be examined') where A stays active ('we need to study')"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:ce04382c41",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "B swaps 'As noted above' for the stiff 'As aforementioned,' a word the reference author never reaches for",
+        "B's 'via their' and 'integral in reducing' read as mechanical synonym substitution versus A's plainer 'through' and 'helped reduce'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:d265b88b72",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "B's 'precursors to being blessed by God' is an awkward formal swap for A's natural 'come before being blessed by God'",
+        "B's 'does not correspond with the context of the author' repeats 'context' clumsily versus A's cleaner 'era in which the author was writing'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:e685ccf0fb",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "B redundantly reinserts 'in his Annals, Sennacherib' right after the same phrase was just used, a context-blind paraphrase artifact",
+        "B's closing 'attributes the God of Israel with allowing...' is grammatically non-standard versus A's clean 'attributes X to Y' construction"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:efd05b7f24",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A keeps the formal register with no contractions ('There is,' 'I am convinced'), matching the author's consistently formal voice even in blog samples",
+        "B's contractions and looser phrasing ('There's,' 'I care as much about what this does') read like a casualness pass typical of humanizer tools"
+      ]
+    }
+  ]
+}

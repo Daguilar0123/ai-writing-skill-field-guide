@@ -1,0 +1,7 @@
+{
+  "pair_source": "[redacted path]",
+  "condition": "additive",
+  "output": "Reading Marx forces a certain humility on the theologian: historical materialism does not begin in ideas but in stomachs. Marx's founding move, inherited from Feuerbach but turned decisively against him, inverts the idealist order of explanation \u2014 it is not consciousness that determines life, but life itself, the material fact of needing to eat and to shelter, that determines consciousness. Before philosophy, before religion, before law, human beings must produce their own subsistence, and in producing it collectively they enter relations of labor, property, and exchange that are not chosen freely but inherited. This is what distinguishes our species-being, our Gattungswesen: not reason alone, but the capacity for free, conscious, cooperative production, which capitalism alienates and forecloses. The economic structure formed by these relations is, for Marx, the real foundation on which law, politics, and religion rise as superstructure, and it is this structure, not the ideas floating above it, that drives history through its own contradictions. I take this seriously as a theologian, not as a threat to theology, because it names something my own life already taught me: that the shape of a person's consciousness, their fears, their hungers, their hopes, is disciplined first by material conditions no sermon can bypass.",
+  "tool_reads_outside_skill": [],
+  "pair_source_sha256": "1519af2b1d6ee083"
+}

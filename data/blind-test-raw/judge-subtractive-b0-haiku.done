@@ -1,0 +1,93 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e3:subtractive:1519af2b1d",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "Direct first-person opening 'I begin where Marx begins'",
+        "Terse sentences: 'Human beings are before they are conscious'",
+        "Theological connection at end linking to liberation theology",
+        "Philosophical precision rather than textbook summary"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:180a8ee138",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Staccato clarity: 'He left because...' 'Mecca in 1964 changed the theology, not just the mood'",
+        "Direct, economical prose without academic hedging",
+        "Philosophical sophistication about system vs. trait",
+        "Pan-African analysis shows command of historical argument"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:387b6c7fda",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Personal narrative frame 'I spent four years learning'",
+        "'A cell block taught me' — experiential authority",
+        "Poetic precision: 'liberation as the horizon, survival as the discipline'",
+        "Builds theological argument through lived experience, not formula"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:46ff7a3da5",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Personal disclosure: 'I've sat across from men who mistook obedience for faith'",
+        "Interpretive confidence: 'an organization that couldn't survive his growth is the one that killed him'",
+        "Metaphorical insight: 'reads like the case file on that same pathology'",
+        "Conversational-yet-precise analytical voice"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:6d97f7f3bf",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "Sophisticated philosophical move with 'elective affinity'",
+        "Engages counterargument: 'Tawney's objection... still lands. It does not touch the mechanism'",
+        "Dense theoretical reasoning",
+        "Raises question with conceptual depth, not naive inquiry"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:b30409c2ab",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "Personal reasoning stated: 'I put Martin and Malcolm in the same paragraph because'",
+        "Direct, conversational tone without academic stiffness",
+        "Concrete metaphors: 'cash bail and redlined ZIP codes'",
+        "Integrates theory naturally rather than quoting it"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:e49a8d7e86",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "Opening challenges assumption: 'it should not be treated as settled'",
+        "Identifies interpretive crux: 'what differs is how each accounts for silence'",
+        "Philosophical framing of scholarly disagreement",
+        "Stakes articulated as methodological problem, not summary"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:e721a63ace",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "Concrete theology: 'places Christ inside the cell alongside those the state has caged'",
+        "Precise relational claim: 'theological subjects, bearers of Christ's own identification'",
+        "Philosophical elegance: 'It binds activists dismantling that system to the same ground'",
+        "Shows command of theological vocabulary without jargon stiffness"
+      ]
+    }
+  ]
+}

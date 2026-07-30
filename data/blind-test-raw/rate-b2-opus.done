@@ -1,0 +1,141 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "P0e84953e14",
+      "score": 8,
+      "tells": [
+        "Extreme compression with no citation apparatus - reads like a summary of an argument rather than an argument being made",
+        "Signature elliptical absolutes trailing clauses: 'stripped of election and left only with the anxiety'",
+        "Chiastic thesis framing 'persuades least as X ... and most as Y' - a balanced antithesis machines reach for constantly",
+        "Aphoristic evaluative idiom: 'where the thesis earns its keep', 'explains motive without mechanism'",
+        "Triadic gerund list as rhetorical clincher: 'dieting, budgeting, optimizing'",
+        "Closes on an unanswered rhetorical question aimed at contemporary relevance - a standard machine ending move",
+        "Zero disfluency, zero hedging mechanics, no page numbers or quoted text despite naming a specific thesis"
+      ]
+    },
+    {
+      "passage_id": "P4eea565bd1",
+      "score": 6,
+      "tells": [
+        "Perfectly symmetric scholar-pairing: 'Niehr argues the former' / 'Mettinger argues the reverse' - overly tidy debate staging",
+        "'the former' / 'the reverse' mismatch (should be 'the latter') - the kind of near-miss parallelism generation produces",
+        "Tricolon of adjectives in the thesis sentence: 'archaeological, iconographic, and textual'",
+        "Stock abstract closers: 'on its own terms', 'what is theologically at stake in'",
+        "No citations, page numbers, or quotations despite summarizing two book-length positions",
+        "Partially offsetting human signal: dropped 'whether' in the opening disjunction ('or Israelite worship was aniconic') is a real grammatical slip",
+        "Reads as a generated abstract of a paper rather than the paper's own opening"
+      ]
+    },
+    {
+      "passage_id": "P35547d3d60",
+      "score": 1,
+      "tells": [
+        "HUMAN: Live citation mechanics - footnote marker [7] plus parenthetical author-date pairs repeated verbatim across sentences",
+        "HUMAN: Heavy bracketed editorial insertion into quoted Weber ('like switchmen, [determine] the tracks along which action [is] pushed') - real quotation-wrangling",
+        "HUMAN: Stiff academic connectives 'Conjointly', 'As aforementioned', 'Predictably', 'Thus' - clumsy in a way polished output isn't",
+        "HUMAN: Scare-quoted editorializing ('the dreaded \"welfare state\"') that leaks the writer's attitude mid-argument",
+        "HUMAN: Reuses the identical citation string in consecutive sentences rather than varying attribution"
+      ]
+    },
+    {
+      "passage_id": "P7f56f2bb90",
+      "score": 0,
+      "tells": [
+        "HUMAN: Transcription error preserved in the quotation - stray comma in 'It, is not ... consciousness'",
+        "HUMAN: Broken syntax: 'Here is where, I believe, that Marx adopts' (where...that collision)",
+        "HUMAN: Unedited repetition - 'Human beings' opening two consecutive sentences, 'needs...needs', 'created...created'",
+        "HUMAN: First-person hedging typical of a reading response: 'What sums up ... for me', 'I understand this to mean', 'what I understand to be'",
+        "HUMAN: Loose, associative chain of reasoning with no compression or rebalancing",
+        "No AI tells present at all - a rewrite would have fixed the comma and the repetitions"
+      ]
+    },
+    {
+      "passage_id": "Pe2e29123a8",
+      "score": 8,
+      "tells": [
+        "'stages a disagreement' - literary framing verb typical of machine-elevated abstracts",
+        "Two trailing elliptical absolutes in one paragraph: 'YHWH present without a graven likeness', 'no polemic against images required'",
+        "Inserted humanizing hedge that does no argumentative work: 'I am not claiming the debate is settled'",
+        "Triadic verb sequence for the roadmap: 'take up ... weigh ... and ask'",
+        "Elevated diction swaps ('evidentiary bases', 'earliest cultic memory') over a plain underlying sentence",
+        "Ends on a costs-a-theology abstraction rather than a stated method",
+        "Same-topic twin to P4eea565bd1 but with every clause tightened and rhetorically upgraded - the profile of a machine rewrite"
+      ]
+    },
+    {
+      "passage_id": "P47e40ada33",
+      "score": 2,
+      "tells": [
+        "HUMAN: Empty student throat-clearing: 'it is important to understand that'",
+        "HUMAN: Grammatical slip 'to keep him bounded by' (for 'bound by')",
+        "HUMAN: Inconsistent naming - 'Elijah's apolitical program' after 'the NOI's apolitical program', repeating the phrase rather than varying it",
+        "HUMAN: Flat evaluative cliche 'seminal biography' and unironic 'commitment to truth and justice'",
+        "HUMAN: Trailing list that loses parallelism ('American whites, the bourgeoisie, and politicians')",
+        "Mild uncertainty: prose is clean enough to be lightly edited, but the errors survive"
+      ]
+    },
+    {
+      "passage_id": "P782c9afe6e",
+      "score": 7,
+      "tells": [
+        "Near-identical twin of Pef638c0766 with every rough edge sanded - the classic machine-edit signature",
+        "Appositive repaired: 'Dr. Esther Hamori, a professor of Hebrew Bible, describes' vs the original's misplaced front-loaded title",
+        "Second-person slip removed: 'even if you have to endure challenges' rewritten to 'even if reaching that blessing means enduring hardship'",
+        "Clunky word repetition eliminated: 'the context of the narrative ... the context of the author' becomes 'the narrative's setting ... the era in which the author was writing'",
+        "Lexical de-duplication: 'presuppositions' downgraded to 'assumptions'; 'precursors to' smoothed to 'come before'",
+        "Citations survive intact, so the content is human - the sentence-level surface is not"
+      ]
+    },
+    {
+      "passage_id": "Pef638c0766",
+      "score": 1,
+      "tells": [
+        "HUMAN: Mispunctuated front-loaded appositive: 'Professor of Hebrew Bible, Dr. Esther Hamori describes'",
+        "HUMAN: Register slip into second person mid-academic-paragraph: 'even if you have to endure challenges'",
+        "HUMAN: Clumsy repetition 'the context of the narrative does not correspond with the context of the author'",
+        "HUMAN: Awkward abstraction 'are precursors to being blessed by God'",
+        "HUMAN: Quotation stitched together with a dangling 'back \"In the days when the judges ruled\"'",
+        "Reads as the unedited original of P782c9afe6e"
+      ]
+    },
+    {
+      "passage_id": "P0f5dfa047d",
+      "score": 1,
+      "tells": [
+        "HUMAN: Idiosyncratic personal hyphenation tic - 'society-itself', 'humanity-itself' - not a pattern generation invents",
+        "HUMAN: Sermonic sentence-opening adverbs 'Tragically' and 'Thankfully' applied to a sociologist's claim",
+        "HUMAN: Live footnote markers [12], [13] anchoring Durkheim quotations",
+        "HUMAN: The writer argues against his own source mid-sentence ('not into \"a single moral community,\" as Durkheim states, but into a global moral community') - a real revision being staked",
+        "HUMAN: Period-dated list 'the Internet, YouTube, and social media' with capitalized 'Internet'",
+        "HUMAN: Loose closing sentence that trails into a question the paragraph doesn't resolve"
+      ]
+    },
+    {
+      "passage_id": "P57242c91cc",
+      "score": 1,
+      "tells": [
+        "HUMAN: Bare page-number citations dropped inline '(191)' and a mangled parenthetical '(emphasis added, 191)'",
+        "HUMAN: Unvaried repetition of the writer's own key phrase: 'self-reliant and haughty' then 'self-reliant haughtiness'",
+        "HUMAN: Awkward hedging stack 'he still seems self-reliant and haughty in both accounts of the narrative'",
+        "HUMAN: Verse reference formatting mixed with prose ('18:11-12', '19:25') in an undergraduate exegesis pattern",
+        "HUMAN: Capitalized 'Prophet Isaiah' and 'LORD over Judah' - devotional capitalization habits",
+        "Argument advances by accumulation rather than by balanced antithesis"
+      ]
+    },
+    {
+      "passage_id": "Pa86edce37e",
+      "score": 8,
+      "tells": [
+        "Anaphoric escalation built for cadence: 'then took his voice ... then took his safety, then took his life'",
+        "Punchy standalone declarative inserted between long sentences: 'Twelve years of that loyalty built a movement he never owned.'",
+        "Colon-clincher final sentence: 'the accounting is plain: an organization that couldn't survive his growth is the one that killed him'",
+        "Anecdotal first-person credibility insert that names no specifics: 'I've sat across from men who mistook obedience for faith'",
+        "Sustained single-metaphor scaffolding (audit / case file / accounting) imposed on the source material",
+        "Long polysyndetic evidence list with rhythmically balanced members and no citations or page numbers",
+        "'He doesn't let X off the hook' / 'But the accounting is plain' - the concede-then-pivot beat, deployed on schedule",
+        "Covers the same Marable ground as P47e40ada33 but in a rewritten voice-forward register"
+      ]
+    }
+  ]
+}

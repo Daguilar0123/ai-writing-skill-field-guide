@@ -1,0 +1,900 @@
+{
+  "meta": {
+    "generated": "2026-07-29",
+    "seed": 20260729,
+    "corpus_dir": "/Users/danielaguilar/Library/Application Support/Claude/local-agent-mode-sessions/6c7a24d4-394c-4938-bb73-b57d19f84b18/5ec6970d-d0a4-4c48-88a3-e6e3419900ab/local_70a5baaf-70dd-4710-a7df-3339ff92c4da/outputs/corpus-extraction",
+    "selection_rule": {
+      "registers": {
+        "blog": "blog/*__publish__*.txt minus title keywords ('excerpt', 'a-reading-from', 'via-reddit', 'works-cited')",
+        "academic": "docx/Union-Theological-Seminary__*.txt with 'Aguilar' + Paper|Essay|Reflection in name, no '(n)' copies / GRADED / comments"
+      },
+      "paragraph_screens": [
+        "80-220 words",
+        "no leading quote",
+        "<= 25% quoted characters",
+        "no URLs",
+        "starts uppercase",
+        "ends with . ? !",
+        "<= 30% uppercase letters",
+        "not a footnote block",
+        "sensitivity screen (regex, exclude-only)",
+        "no 15-gram shared with the person-skill corpus file",
+        "near-dup vs already-selected: 5-gram Jaccard <= 0.3, containment <= 0.35, word SequenceMatcher <= 0.5",
+        "manual exclusions (exclude-only, reasons recorded)"
+      ],
+      "assignment": "seeded shuffle per register; greedy draw in priority order e2_test > e1_test > reference > calibration; one file serves one set only (caps: {'e2_test': 2, 'e1_test': 2, 'reference': 2, 'calibration': 2})"
+    },
+    "humanizer_skill": {
+      "repo": "blader/humanizer",
+      "version": "2.9.1",
+      "skill_md_commit": "523374dee72d67c7b2b5f858ea0094ffda49c3ac",
+      "vendored_at": "data/humanizer-SKILL-2.9.1.md"
+    },
+    "manual_exclusions": {
+      "EXCLUDED-448b7fc9a8d9": "sensitivity: excluded at the author's request. The source post was withdrawn from publication; it is identified here only by opaque id, and its text appears in no set.",
+      "B:2012-11-19__publish__this-i-believe:*": "sensitivity preference: the essay centers his incarceration/recovery testimony throughout; the experiment's selection rule prefers test passages that do not center autobiographical trauma",
+      "B:2014-01-10__publish__dear-judges-of-america-s-justice-system-addicts-need-treatme:*": "sensitivity: centers a named family member's incarceration and pending case throughout",
+      "B:2020-07-06__publish__my-confessions:*": "sensitivity preference: an open letter centering his addiction and recovery; same rationale as this-i-believe",
+      "B:2014-01-15__publish__the-prevalence-of-racial-microaggressions-at-wheaton-college:*": "authorship: the post summarizes a co-authored study (Aguilar and Becker 2013); sole authorship of its prose cannot be certified",
+      "B:2015-02-24__publish__a-personal-prayer-of-repentance:*": "sensitivity preference: a personal confession/prayer centering his recovery; same rationale as this-i-believe"
+    },
+    "redaction": "REDACTED FOR PUBLICATION: the author's genuine paragraph text is withheld because the held-out set includes unpublished seminary papers, and one source post was withdrawn from publication by the author. sha256 and word count are retained so a re-run can be verified against this snapshot. Machine-generated passages, judge rationales, and all statistics are intact. See scripts/redact_for_publication.py and docs/BLIND-TEST.md."
+  },
+  "sets": {
+    "e2_test": [
+      {
+        "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:23",
+        "register": "blog",
+        "file_sha256": "5429a7ccd89ccd1c",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "14e1ce084e3050fccc9ff9ca12c9569f1188f118ccaeddc446889c4a367e12c4",
+        "text_words": 102,
+        "words": 102
+      },
+      {
+        "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:16",
+        "register": "blog",
+        "file_sha256": "5429a7ccd89ccd1c",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "d16ed514ce5289c239d54ad5510cb3ae2200455edcf32f8902284963001c06f7",
+        "text_words": 123,
+        "words": 123
+      },
+      {
+        "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:1",
+        "register": "blog",
+        "file_sha256": "03ee371738cd129b",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "2877cd8c86b35a93e7a7f5e880381d451cb5fe2335bbb3d2c89992d2004dc610",
+        "text_words": 91,
+        "words": 91
+      },
+      {
+        "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:11",
+        "register": "blog",
+        "file_sha256": "03ee371738cd129b",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "a81e8e34f5a75cb5eb84e36b2ab2dd482daef3712436622baf820831a49f45a0",
+        "text_words": 160,
+        "words": 160
+      },
+      {
+        "id": "B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:4",
+        "register": "blog",
+        "file_sha256": "d6fb8dd5f99fb828",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "2dde8da27d17aea1e103380b7ec0d514143ad9f9e368650a05f12817c8ba9124",
+        "text_words": 194,
+        "words": 194
+      },
+      {
+        "id": "B:2014-11-14__publish__pointergate:1",
+        "register": "blog",
+        "file_sha256": "9aa929bd776a8a9b",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "57e9ca0a03cb7de89fa9200b3081c812780b3a43a025b3131a2bf06da9ddbd30",
+        "text_words": 88,
+        "words": 88
+      },
+      {
+        "id": "B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:4",
+        "register": "blog",
+        "file_sha256": "5a36dd6a7384b117",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "6674f60155292863628d4f8ec0c8c063578f82a2faf9ab3009f76db062e319c6",
+        "text_words": 184,
+        "words": 184
+      },
+      {
+        "id": "B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:9",
+        "register": "blog",
+        "file_sha256": "c74bb18df40fd3fa",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "bac7ba98da54db793f4eef4fb1afa82326b247030326620e4898222b7564da55",
+        "text_words": 81,
+        "words": 81
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:13",
+        "register": "academic",
+        "file_sha256": "0abfd3778ce8169a",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "91bdf2ac75a1d639693348ede1710e1829f83ddb10ac7edb0f6cb3698d5fa980",
+        "text_words": 204,
+        "words": 204
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:4",
+        "register": "academic",
+        "file_sha256": "d973534ca1bfa7b4",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "223f7c16214117d6a340a42ed46cfba8394c6158a1d4df6fdb0e114305b65841",
+        "text_words": 97,
+        "words": 97
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:7",
+        "register": "academic",
+        "file_sha256": "0abfd3778ce8169a",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "f0d1030652725937f906d77435e89b967c3313a4f16c6ea55d2306770bba97ee",
+        "text_words": 120,
+        "words": 120
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:5",
+        "register": "academic",
+        "file_sha256": "6a2efdec4a73fbbc",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "fcfd797a6ed8f6c2ee8adb48a72fbc0d296c177763ced9d05590eb7638e9a1a2",
+        "text_words": 94,
+        "words": 94
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:24",
+        "register": "academic",
+        "file_sha256": "1eb87c8120f6fe34",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "340801b637a7fb285b9adc33ac6e1115a1194fe739dfec88c9e941faeb509ffb",
+        "text_words": 90,
+        "words": 90
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:17",
+        "register": "academic",
+        "file_sha256": "01328d656cc5562d",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "f5c2cde3c5f1b28e94a0880c9a20c2f60636ea0ae4c8ff13db9ae83046e33094",
+        "text_words": 147,
+        "words": 147
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:17",
+        "register": "academic",
+        "file_sha256": "1eb87c8120f6fe34",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "ef638c07661852b1ea60be51a7b537f178e0a9ce80fb8358c88b3f9c52543b29",
+        "text_words": 135,
+        "words": 135
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection Paper Du Bois2:5",
+        "register": "academic",
+        "file_sha256": "43be084c36e1ad33",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "6a65c673b428c4b2ed5c712ab048e15931dadcc6396d892f9b99720a624af9e8",
+        "text_words": 95,
+        "words": 95
+      }
+    ],
+    "e1_test": [
+      {
+        "id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:18",
+        "register": "blog",
+        "file_sha256": "2fad64253d547e6d",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "0bdcb86138321e0d4b561a9fff75be56d44303b40458a9f41e02421678f63aa8",
+        "text_words": 81,
+        "words": 81
+      },
+      {
+        "id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:14",
+        "register": "blog",
+        "file_sha256": "2fad64253d547e6d",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "47e40ada33e2fa13229f931356a810524851cc04d09cc38ab74d115c5885fab7",
+        "text_words": 103,
+        "words": 103
+      },
+      {
+        "id": "B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:5",
+        "register": "blog",
+        "file_sha256": "289b388b29159868",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "980112e6822c7324b9620146eaf847edf6d171731fbbb1a9f0c0c7cbc613164e",
+        "text_words": 169,
+        "words": 169
+      },
+      {
+        "id": "B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:1",
+        "register": "blog",
+        "file_sha256": "d3ff6dc20ee22123",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "ab2b7c5fcfdee5368e87b0c1a3b9839004649b63f539f51657a4d24abad37771",
+        "text_words": 141,
+        "words": 141
+      },
+      {
+        "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:28",
+        "register": "academic",
+        "file_sha256": "8d19af0d2bca3979",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "35ddc37eb8d891fac598b6ec8d93780258bdeb353746cd68d0c163654349aae7",
+        "text_words": 82,
+        "words": 82
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel paper 1:4",
+        "register": "academic",
+        "file_sha256": "93a2be903e27fbb9",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "7f56f2bb905b590ef18f9be298985f23bc6e7e927d07a9df4b05b37f6cbee6ee",
+        "text_words": 202,
+        "words": 202
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:6",
+        "register": "academic",
+        "file_sha256": "63a64abedb459f73",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "4fd8cce40dc9248f685b3cd101505823a1547c27b690edfc4d049e26473b47df",
+        "text_words": 116,
+        "words": 116
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:7",
+        "register": "academic",
+        "file_sha256": "5004af56740a2749",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "62bb5de6c7618af3b7b32c166b8540f9489788addea838765daf73dcbb8aec42",
+        "text_words": 99,
+        "words": 99
+      }
+    ],
+    "reference": [
+      {
+        "id": "B:2014-02-26__publish__book-review-bearing-the-cross-martin-luther-king-jr-and-the:8",
+        "register": "blog",
+        "file_sha256": "7ea8e48312ceb823",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "685bcd4fb84b8e69271180adea71e9fc7eca8ebfef60df9c38d631aaf566eb5c",
+        "text_words": 190,
+        "words": 190
+      },
+      {
+        "id": "B:2015-07-27__publish__faith-in-ferguson-fightback365:4",
+        "register": "blog",
+        "file_sha256": "e4119171bdeb04a4",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "073c5f4f41fc0d3725b0e5efa121e0b3a6e2a87b71d1b91e235df18132c902f0",
+        "text_words": 144,
+        "words": 144
+      },
+      {
+        "id": "B:2014-01-18__publish__the-dream-act:1",
+        "register": "blog",
+        "file_sha256": "7d74d1c40144be16",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "52b15698869b8118976a4ca2bcdcddb06d1c30a0d85e1d8355b7f655dc803a28",
+        "text_words": 119,
+        "words": 119
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Paper Engels:6",
+        "register": "academic",
+        "file_sha256": "ef45289fc54aa5c3",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "655fb277d94da5a747c09c9ef27e4efb2528bea0ea048f2873e536ab717ef9a2",
+        "text_words": 86,
+        "words": 86
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Paper Engels:4",
+        "register": "academic",
+        "file_sha256": "ef45289fc54aa5c3",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "739123bee6e4feff5400cf856c0855e8e2bfce489706f37010fb56499448bd44",
+        "text_words": 88,
+        "words": 88
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Du Bois:5",
+        "register": "academic",
+        "file_sha256": "c246a16f54586832",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "887feb76d6f7661bb3011df0722445da80899da0c6a43d3f8188db50d8594997",
+        "text_words": 114,
+        "words": 114
+      }
+    ],
+    "calibration": [
+      {
+        "id": "B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:4",
+        "register": "blog",
+        "file_sha256": "289b388b29159868",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "3026f26ca46c6e5b6902e72849f48d04c27c48397871f5869dee8ada1f08df76",
+        "text_words": 118,
+        "words": 118
+      },
+      {
+        "id": "B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:11",
+        "register": "blog",
+        "file_sha256": "d3ff6dc20ee22123",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "14b038739b8d4191359e8652db062ad2754040a1f5054398f55f62281cea50fe",
+        "text_words": 174,
+        "words": 174
+      },
+      {
+        "id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:21",
+        "register": "blog",
+        "file_sha256": "2fad64253d547e6d",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "ae76d7fda7d64943ae34f41b8fa38272737cae8ef49692a95b6a93f14d099a0a",
+        "text_words": 199,
+        "words": 199
+      },
+      {
+        "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel ST 103 Final Paper:22",
+        "register": "academic",
+        "file_sha256": "54984fcef65eb81b",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "0045e36957a52ced85a081e97ad1257b592dc97cee518d648f3f85b9abbf401e",
+        "text_words": 153,
+        "words": 153
+      },
+      {
+        "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:4",
+        "register": "academic",
+        "file_sha256": "5004af56740a2749",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "215913f5d60924e8760ba962230802de3ed591654bc7dbf0cfa32952b867b817",
+        "text_words": 169,
+        "words": 169
+      },
+      {
+        "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:18",
+        "register": "academic",
+        "file_sha256": "63a64abedb459f73",
+        "file": "[redacted path]",
+        "text": "[redacted]",
+        "text_sha256": "afd1099f925d7df1d2813aa57482d744ab9f66ff39c4c7fd97936e3d6de9019d",
+        "text_words": 115,
+        "words": 115
+      }
+    ]
+  },
+  "per_register": {
+    "blog": {
+      "eligible": 70,
+      "skipped_during_draw": [
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:32",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:35",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:5",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:0",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:14",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:46",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:3",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:21",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:11",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:8",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:29",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:44",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:33",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:26",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:7",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:42",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:5",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:9",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:10",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:17",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:1",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:31",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:3",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2012-09-04__publish__when-the-n-word-appears-on-the-forum-wall:7",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:39",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:20",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:42",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:22",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-11-30__publish__attn-christian-colleges-and-universities-urgent-mass-action:41",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-02-26__publish__book-review-bearing-the-cross-martin-luther-king-jr-and-the:2",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:45",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-02-26__publish__book-review-bearing-the-cross-martin-luther-king-jr-and-the:10",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2020-07-14__publish__towards-a-neo-separatist-movement-based-on-the-political-phi:4",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:13",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:8",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:2",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-02-26__publish__book-review-bearing-the-cross-martin-luther-king-jr-and-the:9",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:8",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:20",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:48",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-04__publish__towards-a-black-womanist-theology-of-mass-incarceration:6",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:28",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2013-12-09__publish__for-christ-and-his-white-kingdom-an-open-letter-to-the-wheat:13",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:5",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:9",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:24",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-07__publish__genealogy-of-a-white-american-jesus-from-slave-master-to-bil:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-01-21__publish__the-evangelical-ethic-and-the-spirit-of-color-blind-racism:47",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-08-02__publish__religion-theology-and-science-thoughts-on-durkheim-s-study-o:2",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "B:2014-03-23__publish__the-evolution-not-reinvention-of-malcolm-x-a-critical-review:0",
+          "reason": "sets-full-or-file-used"
+        }
+      ]
+    },
+    "academic": {
+      "eligible": 81,
+      "skipped_during_draw": [
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:44",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:35",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:10",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:15",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:28",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:22",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:6",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:42",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:8",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:14",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:54",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:21",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:47",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:5",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel ST 103 Final Paper:20",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:14",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:45",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:41",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:20",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:15",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__AguilarDaniel Reflection on Weber:6",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:37",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:21",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:19",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:60",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:17",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:11",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:16",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:31",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:58",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:19",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:62",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel ST 103 Final Paper:14",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:7",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:57",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:19",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:7",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:18",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:63",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:8",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Daniel Reflection Week 3:4",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:51",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:29",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:25",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:16",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel Short Paper 3 Final:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:35",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:13",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:32",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel RuthEzra Paper 4:13",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:9",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:13",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel ST 103 Final Paper:21",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Aguilar Danial Weber World Religions:7",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel ST 103 Final Paper:8",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:12",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:20",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__CS343-Major-Theorists-in-soc-of-religion__Final Paper__Amtrak Residency App for Daniel Aguilar The Evangelical Ethic and the Spirit of Colorbind racism:59",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT Short Paper 1:16",
+          "reason": "sets-full-or-file-used"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__ST103-Foundations-in-Christian-Theology__Aguilar Daniel Towards a BlackWomanist Theology of Mass Incarceration:27",
+          "reason": "near-duplicate"
+        },
+        {
+          "id": "A:Union-Theological-Seminary__OT101-Old-Testament__assignments-OT101__Aguilar Daniel OT 101 Short Paper 2:8",
+          "reason": "sets-full-or-file-used"
+        }
+      ]
+    }
+  },
+  "excluded_count_by_reason": {
+    "length": 658,
+    "quote-heavy": 38,
+    "manual: sensitivity preference: the essay centers his incarceration/recovery testimony throughout; the experiment's selection rule prefers test passages that do not center autobiographical trauma": 5,
+    "sensitivity: excluded at the author's request. The source post was withdrawn from publication; it is identified here only by opaque id, and its text appears in no set.": 4,
+    "no-terminal-punctuation": 24,
+    "skill-corpus-leak": 22,
+    "starts-with-quote": 3,
+    "url": 1,
+    "sensitivity-screen": 6,
+    "manual: sensitivity: centers a named family member's incarceration and pending case throughout": 3,
+    "manual: authorship: the post summarizes a co-authored study (Aguilar and Becker 2013); sole authorship of its prose cannot be certified": 9,
+    "manual: sensitivity preference: an open letter centering his addiction and recovery; same rationale as this-i-believe": 7,
+    "starts-lowercase": 1
+  }
+}

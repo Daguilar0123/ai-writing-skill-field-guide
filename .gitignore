@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Scratch work — snapshots in data/ are committed deliberately, but
+# ad-hoc exploration output is not.
+scratch/
+*.tmp
+
+# Blind-test raw exchange records (full prompts + transcripts) stay local:
+# the additive arm's agent transcripts embed the person-skill's private
+# reference corpus, which does not belong in a public repo. The extracted
+# outputs (*.done), blinding maps, and scored results ARE committed —
+# everything needed to re-score and audit verdicts.
+data/blind-test-raw/gen-*.json
+data/blind-test-raw/judge-*.json
+data/blind-test-raw/rate-*.json
+data/blind-test-raw/smoke-*.json
+data/blind-test-raw/workdir/
+data/blind-test-raw/*.log
+
+# Redaction denylist — must never be committed (it names what it removes).
+.redaction-denylist.local
+
+# Blog drafts are personal writing, not repo content — never published with the repo.
+drafts/

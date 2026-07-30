@@ -1,0 +1,70 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e2:calibrated:9e3a8d5546",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "comma-set-off qualifier 'to varying degrees' matches author's habit of bracketing asides with commas (cf. 'the individualist, anti-structuralist, and politically conservative orientations')",
+        "B's comma-stripped version reads like a copyedited smoothing pass"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:c2cf346c8b",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'It is quite evident that... can have a significant impact' is the hedged, formal phrasing seen throughout the academic samples",
+        "the elaborate closing clause 'so that we may decipher as best as possible the intended meaning' matches the author's wordier constructions (e.g. R4's 'freed the believer from the fetters of cultic sacrifice')",
+        "B's terse, punchy rewrite ('The Bible is...', 'if we want to get as close as possible') reads like a tightened edit"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:ce04382c41",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "nonstandard colon after 'such as:' is an idiosyncratic punctuation quirk unlikely to be introduced by an editor",
+        "B silently normalizes the colon away, consistent with a copyedit pass"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:d265b88b72",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A's closing line ('the era in which the story is set does not match the era in which it was written') is precise and parallel",
+        "B's paraphrase ('the context of the narrative does not correspond with the context of the author') muddies the meaning, typical of a rewording pass",
+        "B's title-fronted construction ('Professor of Hebrew Bible, Dr. Esther Hamori describes...') is a less natural ordering than A's standard appositive"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:d2db7107e5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "B's mid-sentence attribution insertion ('lack of agency, as suggested by Dr. Hamori, in making the decision') exactly mirrors the author's known tic in R4: 'Freedom from rites..., according to Engels, was the first condition...'",
+        "A relocates the attribution to the sentence's end, a smoother but less characteristic structure"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:e685ccf0fb",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A repeats 'in the Annals... in his Annals' within two sentences, a redundancy typical of unedited drafting",
+        "B collapses the two sentences with 'though he otherwise exalts himself,' removing the repetition in a way that reads as a cleanup edit"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:efd05b7f24",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A's nominalized phrasing ('a standing habit of mistreatment and poor judgment', 'the negative effects of this conduct') matches the author's formal-even-in-blog register (cf. R1's 'radical restructuring of the architecture of American society')",
+        "B's concrete, repetitive 'what this does... what it does' construction reads as a simplifying rewrite"
+      ]
+    }
+  ]
+}

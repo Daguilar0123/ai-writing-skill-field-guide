@@ -1,0 +1,78 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e3:pipeline:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"I understand this to mean\" / \"I believe\" matches R4-R6's plain first-person exegesis",
+        "direct quote-then-gloss method mirrors R4's Engels quotes",
+        "passage B's aphoristic 'Historical materialism begins in stomachs' and German term Gattungswesen read as polished/literary flourish"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:180a8ee138",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'According to Manning Marable's seminal biography...it is important to understand' matches the plain expository academic register of R4-R6",
+        "passage A's punchy aphorisms ('a man outgrowing a cage built for him') and short fragment sentences read as machine-polished rhetoric"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:387b6c7fda",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "'In this essay, first, I will describe...Then...Finally...' roadmap structure matches the plain thesis-statement style seen in the author's paper openings",
+        "passage A's literary cadence ('liberation and survival are not the same sermon') is more aphoristic than the references"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnoted quotations [16][17] and plain descriptive claims match R4-R6's citation-heavy academic style",
+        "passage A's extended metaphor ('the same loyalty...became the leash that keeps them from leaving alive') is tightly literary, unlike the references"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:6d97f7f3bf",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'I believe Weber makes a strong...argument' and closing open question mirrors R5's 'I found much of Engels' analysis...' phrasing exactly",
+        "passage A's chiastic rhetorical question and compressed aphorisms ('asceticism relocated from monastery to vocation') read as machine-polished"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote 37 with block quotation matches the citation practice in R4/R6",
+        "passage A's parallel construction ('Martin bent the arc toward policy; Malcolm bent it toward selfhood') is a literary flourish not found in the references"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:e49a8d7e86",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'In this essay, I will evaluate two opposing scholarly articles' matches the plain roadmap opening style of the author's papers",
+        "passage B's closing rhetorical flourish ('a God who permits or refuses a body') is tighter/more literary than the references"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:e721a63ace",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "parenthetical citation '(Cone 1986, 31)' matches R1's page-citation habit (484), (440)",
+        "passage A's 'That is identification, not generic solidarity' aphoristic contrast construction reads as machine-added rhetorical polish"
+      ]
+    }
+  ]
+}

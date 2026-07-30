@@ -1,0 +1,77 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e3:additive:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Plain first-person hedging ('I understand this to mean', 'I believe') and quote-driven exposition matches the reference academic register",
+        "B's aphoristic 'forces a certain humility on the theologian' and italicized Gattungswesen flourish exceed anything in the reference samples"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:180a8ee138",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A gives a plain factual biography summary, matching reference exposition style",
+        "B's fragmented contrarian opening ('I'd resist that word') and one-line aphoristic closer are additive-AI hallmarks"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:387b6c7fda",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "B's formulaic 'In this essay, first, I will... Then... Finally...' roadmap matches the plain procedural academic voice seen elsewhere",
+        "A's cold open and anaphora ('still surviving, still making a way out of no way') read as crafted literary flourish"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:46ff7a3da5",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A uses bracketed footnote citations [16][17], consistent with the author's other academic excerpts",
+        "B's em-dash catalog and closing aphorism ('let belonging become the leash') are polished AI texture"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:6d97f7f3bf",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "B's plain 'I believe... I do not think...' hedging closely matches reference voice (cf. R5)",
+        "A's rhetorical-question closer and 'asceticism relocated from monastery to vocation' phrasing is crafted AI prose"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "B preserves a bare footnote marker ('37') and quotes plainly, matching the author's citation habit",
+        "A's tight parallelism ('Martin bent the arc toward policy; Malcolm bent it toward selfhood') is crafted AI rhetoric"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "B's 'In this essay, I will evaluate...' roadmap matches the plain academic-paper voice seen in other genuine excerpts",
+        "A opens with a crafted rhetorical question and balanced parallel clauses, typical additive-AI polish"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:e721a63ace",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A's parenthetical citation '(Cone 1986, 31)' matches the author's plain in-text citation style",
+        "B's em-dash aphorism ('identification, not generic solidarity') and tight parallel closer read as AI flourish"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e2:calibrated:2aa98d4639",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A leaves the block quote unclosed after 'himself.' while B properly closes it with a quotation mark",
+        "B inserts a lead-in colon before the quote ('species-being:') where A uses a bare period, a standard cleanup edit",
+        "A's dense parallel 'seller of/buyer of/owner of' phrasing reads as unedited first-draft density next to B's smoothed active verbs"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:426b0344ae",
+      "verdict": "A",
+      "confidence": 1,
+      "cues": [
+        "texts are identical except B inserts a comma before 'was' after a long subject clause",
+        "that inserted comma is a known clause-restructuring artifact of paraphrase tools"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:4dc1ea5e08",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "A uses a semicolon before a non-independent clause ('poverty line; compared to'), a nonstandard human slip that B silently corrects to a comma",
+        "A's 'finds there are' redundancy matches the author's mildly repetitive phrasing seen in R1"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:625ddc6c7a",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "B opens with formulaic throat-clearing ('The following essay will compare... by examining...')",
+        "B pads with filler connectors ('in the context of', 'in nature', 'namely', 'versus') typical of paraphrase expansion",
+        "A's tight colon-driven sentences match the author's concise habit elsewhere"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:7cf9c17c03",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "only difference is 'in order to' (A) vs 'to' (B)",
+        "'in order to' -> 'to' is a textbook automatic conciseness edit"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:8fed0d1a57",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A contains a dangling fragment ('Second, because he is using...') typical of authentic unpolished argument-listing",
+        "B smooths the fragment into one fluent clause ('and because he relies on')"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:9133df044c",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "B inserts a comma after 'that' before the quotation, breaking the author's consistent no-comma quote lead-in seen in R6 ('because they were \"unguided\"')",
+        "B shifts to impersonal passive phrasing ('it is necessary to investigate the possibility of') versus A's direct active voice",
+        "B's 'since indeed, this is what its true function is' is more convoluted than A's tighter 'since this is, indeed, its true function'"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:95f8f71808",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A closes with a tight colon construction ('functionalist approach to religion: religion conforms to and upholds...') vs B's hedged, redundant 'it seems that... conforms and functions to uphold'",
+        "B adds a redundant 'or not' after an already-binary 'whether'"
+      ]
+    }
+  ]
+}

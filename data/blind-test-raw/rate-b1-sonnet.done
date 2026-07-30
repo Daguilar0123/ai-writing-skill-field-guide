@@ -1,0 +1,111 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "Pab3cc8b3a4",
+      "score": 4,
+      "tells": [
+        "Evenly covers three distinct Marx concepts (base/superstructure, species-being, alienation) in one tidy paragraph, like a lecture-notes survey rather than a paper developing one point",
+        "Definitional over-explanation of basic terms ('Marx names this mode of production the foundation of everything else')",
+        "First-person framing ('I begin where Marx begins... I take this as the premise') gives real authorial stance, which cuts toward human",
+        "Short declarative emphasis pair ('Consciousness follows from this arrangement. It does not precede it.') reads as genuine argumentative rhythm"
+      ]
+    },
+    {
+      "passage_id": "P740deca698",
+      "score": 1,
+      "tells": [
+        "Precise, correctly repeated citations (Blanchard 2007; Emerson et al. 1999)",
+        "Accurately quoted Weber ('world-images...like switchmen') with grammar-adjusting brackets ([determine], [is], [pushed]) — a careful scholarly quoting convention, not a fabrication",
+        "Editorializing scare quotes and adjective ('the dreaded \"welfare state\"') signal a real authorial voice with an axe to grind, not neutral AI hedging",
+        "Dense, jargon-correct sociology-of-religion register ('world-image,' 'color-blind cultural orientations') consistent with a genuine field paper"
+      ]
+    },
+    {
+      "passage_id": "P337b86b1cd",
+      "score": 2,
+      "tells": [
+        "Compact two-sentence structure that assumes reader familiarity with Cone rather than over-explaining",
+        "Precise citation (God of the Oppressed, 1975) used correctly",
+        "Confident 'subjects, not merely objects' turn is argumentatively load-bearing rather than decorative padding",
+        "No hedging or throat-clearing connectors typical of AI summary prose"
+      ]
+    },
+    {
+      "passage_id": "P8c65b3fe04",
+      "score": 1,
+      "tells": [
+        "Specific, checkable autobiographical detail ('evangelical colleges like the one from which I graduated') that AI would have no reason to invent unprompted",
+        "Named scholar with correct citation (Hamori 2013) used in a natural, opinionated way ('I would focus more on...')",
+        "First person critical stance against the source material's own bias, a distinctly human argumentative move"
+      ]
+    },
+    {
+      "passage_id": "P806f4d28fe",
+      "score": 1,
+      "tells": [
+        "Highly specific, non-generic detail ('6x9 cell,' 'six months,' 'one commissary day at a time') rather than vague gesturing",
+        "Unusual, deliberate word choice ('not the same sermon') rather than a safe generic noun",
+        "Idiomatic phrase 'making a way out of no way' recurring as a signature turn of phrase rather than a one-off flourish",
+        "Rhetorical structure (short declarative thesis sentence, then unpacking) reads like a real essay opening, not a smoothed AI paragraph"
+      ]
+    },
+    {
+      "passage_id": "P6674f60155",
+      "score": 3,
+      "tells": [
+        "Slightly clumsy transitions ('Tragically... Thankfully... As such') that read as earnest rather than polished",
+        "Dated, period-specific references ('the age of the Internet, YouTube, and social media') pin it to a real historical moment rather than timeless AI phrasing",
+        "Repetitive triple 'must' hortatory structure feels like sincere student urgency more than engineered balance",
+        "Slightly convoluted final clause ('fostering or imitating positive and negative rites both virtually and globally') is the kind of imperfect syntax AI polish tends to smooth away"
+      ]
+    },
+    {
+      "passage_id": "P83c8fb3d21",
+      "score": 1,
+      "tells": [
+        "Precise citations with page numbers (Collins 2004, 530; 533) used correctly and consistently",
+        "Accurately embedded direct quotation from a named scholar (Hamori) with correct framing",
+        "Companion piece to P8c65b3fe04 — same author, same course context, same citation apparatus"
+      ]
+    },
+    {
+      "passage_id": "P5ada353ebb",
+      "score": 7,
+      "tells": [
+        "Near-duplicate of P806f4d28fe's argument (Cone vs. Williams, liberation vs. survival, 'third theology') but smoothed into symmetrical templated pairs ('Union taught me... A cell block taught me...')",
+        "Closing tricolon maps three abstract nouns onto three roles ('liberation as the horizon, survival as the discipline..., quality of life as the test...') — a classic AI-polish cadence",
+        "Generic detail ('cell block,' 'four years') replaces the other version's specific, harder-to-invent detail ('6x9 cell,' 'six months,' 'commissary')",
+        "Drops the idiosyncratic phrase 'make a way out of no way' present in the parallel passage, suggesting paraphrase rather than the original idiom"
+      ]
+    },
+    {
+      "passage_id": "P0c0b3e0480",
+      "score": 2,
+      "tells": [
+        "Elliptical, allusive fragment list ('the language, the natural, the refusal to shrink') that assumes reader knowledge instead of over-explaining, unlike typical AI clarity-padding",
+        "Specific, correctly attributed intellectual claim (Cornel West on nihilism and self-love)",
+        "Compact chiasmus-like closer ('Martin indicted the structures; Malcolm rebuilt the self...') with real argumentative payload, not decorative balance"
+      ]
+    },
+    {
+      "passage_id": "P53f9bcd8a0",
+      "score": 3,
+      "tells": [
+        "Competent but formulaic five-part preview list ('scope, theme, attributed causes and effects, and outcome') resembles standard essay-template thesis-writing",
+        "Correct use of a technical term ('Deuteronomistic') without over-explaining it, a human specificity signal",
+        "Real, correctly cited primary sources (Annals of Sennacherib, 2 Kings) with footnotes",
+        "Slightly generic, safe framing throughout keeps this in the middle rather than a strong human or AI read"
+      ]
+    },
+    {
+      "passage_id": "P8c074f5e31",
+      "score": 2,
+      "tells": [
+        "Rich, specific biographical detail (Marable's biography, the secretaries scandal, the Mecca hajj, the Yacub myth) that is hard to generate without real command of the source",
+        "Sharp, epigrammatic closing reversal ('white supremacy was never the theological problem. The theology was.') — a distinctive authorial flourish, not generic AI balance",
+        "Confident scholarly economy of expression, assuming rather than explaining reader familiarity with the Nation of Islam's cosmology"
+      ]
+    }
+  ]
+}

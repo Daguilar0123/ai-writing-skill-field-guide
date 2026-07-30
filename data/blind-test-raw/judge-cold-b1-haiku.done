@@ -1,0 +1,69 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e2:cold:95f8f71808",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'he takes' is more direct than 'he seems to take'",
+        "'conforms and functions' more active than 'conforms to and upholds'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:9e3a8d5546",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "direct colon introduction",
+        "B's passive voice with 'that is' adds unnecessary wordiness"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:c2cf346c8b",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "B opens with verbose 'It is quite evident that'",
+        "active voice 'we need' vs B's passive 'must be studied'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:ce04382c41",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'As noted above' natural vs B's stilted 'As aforementioned'",
+        "'helped reduce' cleaner than 'been integral in reducing'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:d265b88b72",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'come before' more natural than 'are precursors to'",
+        "'assumptions' better than 'presuppositions'",
+        "'match' clearer than 'correspond with'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:e685ccf0fb",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "B repeats 'In the Annals...in his Annals'",
+        "'attributes military success to the God of Israel' clearer than 'attributes the God of Israel with allowing'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:efd05b7f24",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "no contractions throughout; author avoids 'There's' in formal contexts",
+        "'I am convinced' more emphatic than 'I believe'"
+      ]
+    }
+  ]
+}

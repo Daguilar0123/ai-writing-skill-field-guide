@@ -1,0 +1,85 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e3:baseline:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"What sums up ... for me is the line\" — plain first-person framing like R5/R6",
+        "short declarative sentences, repeated \"Human beings...\"",
+        "B's \"I want to state plainly before turning it over theologically\" is polished essayistic register absent from references"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:180a8ee138",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"According to Manning Marable's seminal biography\" matches R1/R4 source-attribution habit",
+        "cumulative \"Yet ... though he maintained\" hedging like R5",
+        "A ends on the fragment \"The theology was.\" — aphoristic punch, unlike any reference"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:387b6c7fda",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"first, I will describe ... Then ... Finally\" roadmap, same as R-register academic prose",
+        "\"The goal of this essay is to utilize the aforementioned elements\" — student-paper diction",
+        "B carries a hashtag (#StillHuman) and memoir aside, foreign to the samples"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote markers [16][17] plus quoted phrases, like R6's parenthetical (84) citation habit",
+        "\"One of the book's greatest strengths\" echoes R5's \"several strengths to Engels' analysis remain\"",
+        "A uses all-caps DEATH and a first-person cell anecdote — stylized voice, not the reference register"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:6d97f7f3bf",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"I believe Weber makes a strong overall argument\" mirrors R3/R5 \"I believe\"/\"I found ... compelling\"",
+        "closes with a plain student question: \"My question is how did...\"",
+        "B is compressed and clause-dense (\"persuades least as vulgar causal claim\") with no plain first-person"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote 37 with block-quoted West phrasing, like R6's quote-plus-citation pattern",
+        "\"Regrettably, to this day...\" — the author's adverbial editorializing (cf. \"Indeed, I commend\")",
+        "A's \"I learned that armor in a cell, not a seminar\" is epigrammatic contrast, unlike references"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, I will evaluate two opposing scholarly articles\" — same declarative roadmap as the academic samples",
+        "full article titles quoted, \"frames the problem by asking\" repeated formulaically",
+        "misspelling \"aniconsim\" and A's polished \"I am not claiming the debate is settled\" cut opposite ways"
+      ]
+    },
+    {
+      "pair_id": "e3:baseline:e721a63ace",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "parenthetical author-date citation (Cone 1986, 31) matches R6's (84)",
+        "\"Dr. Cone's\" honorific and long accumulating clause \"both prisoners ... and activists ... can find hope\"",
+        "A's \"not a neutral spectator but a partisan\" and em-dash antithesis read as machine polish"
+      ]
+    }
+  ]
+}

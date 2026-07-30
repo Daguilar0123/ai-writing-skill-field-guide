@@ -1,0 +1,78 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e2:cold:2aa98d4639",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "parallel nominalized construction 'is the seller of... is both the buyer of... and the owner of' matches the author's expansive parallel-clause habit",
+        "'world of buyers and sellers of commodities' is a more elaborate original phrase versus the tightened 'market for commodities'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:426b0344ae",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "retains an unedited comma-splice: 'the anxiety of eternal hellfire damnation, was to rest' before the main verb",
+        "em-dash-set-off aside '—\"all to the glory of God,\"—' reads as unsmoothed original punctuation"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:4dc1ea5e08",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'Additionally, research indicates' sentence-opener matches the 'Furthermore,' opener habit seen in R1",
+        "'finds there are disproportionately high levels' is the slightly redundant original phrasing, tightened to 'finds disproportionately' in B"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:5daa930275",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "em-dash + 'i.e.' clarifying aside fits the author's habitual preemptive-qualification style in academic register",
+        "B's colon-plus-comma reading is a standardized simplification of the same clause"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:625ddc6c7a",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "throat-clearing opener 'The following essay will compare' and separate short sentences ('The accounts are similar in that...') match unpolished student-paper register",
+        "B's 'This essay compares...though both describe' is an economized, combined rewrite of the same content"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:7cf9c17c03",
+      "verdict": "B",
+      "confidence": 1,
+      "cues": [
+        "'in order to fulfill' is the marginally more verbose original phrasing versus the trimmed 'to fulfill' in A",
+        "difference is a single inserted phrase, so signal is weak"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:8fed0d1a57",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "full verb forms 'I must admit that I am skeptical' and 'I will respond' match the author's consistent avoidance of contractions seen across every reference sample (R3, R5, R6: 'I do not', 'I am', 'I would')",
+        "A's 'I'll admit I'm skeptical...I'll respond' breaks that established no-contraction pattern",
+        "B keeps the ungrammatical sentence fragment 'Second, because...' typical of an unedited draft, which A smooths into one flowing clause"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:9133df044c",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "convoluted hedge 'it is necessary to investigate the possibility of fostering' versus A's tightened 'religion must examine how to foster'",
+        "redundant doubling 'universal humanity-itself... universal sacred bond' and backwards phrasing 'since indeed, this is what its true function is' read as unedited original prose"
+      ]
+    }
+  ]
+}

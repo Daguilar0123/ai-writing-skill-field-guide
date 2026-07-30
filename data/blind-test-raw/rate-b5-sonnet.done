@@ -1,0 +1,107 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "P608ec236b7",
+      "score": 4,
+      "tells": [
+        "Dense antithetical construction (\"not a neutral spectator but a partisan\")",
+        "Mechanically balanced two-part scaffolding (\"For the person...\" / \"For the organizer...\")",
+        "Precise, idiomatic use of actual Cone terminology (\"nonperson,\" \"identification with the oppressed\") suggesting real subject-matter fluency rather than generic paraphrase"
+      ]
+    },
+    {
+      "passage_id": "Pc38d90a720",
+      "score": 2,
+      "tells": [
+        "First-person meta-commentary explaining the writer's own compositional choice (\"I put Martin and Malcolm in the same paragraph because...\")",
+        "Loose, associative sentence flow rather than mechanical parallelism",
+        "Specific named claim (Stokely Carmichael's generation) tied to a concrete argument, not generic summary"
+      ]
+    },
+    {
+      "passage_id": "P980112e682",
+      "score": 2,
+      "tells": [
+        "Footnoted citations with embedded quotations ([16],[17]) typical of real coursework",
+        "Idiosyncratic sourced detail (\"pipe squads\") rather than generic paraphrase",
+        "Slightly clumsy repeated construction (\"Due to his loyalty to...\") and an informal evaluative aside (\"regrettable mistakes\")"
+      ]
+    },
+    {
+      "passage_id": "P2877cd8c86",
+      "score": 2,
+      "tells": [
+        "References a specific, verifiable named incident (\"Chapel Tweets incident\") rather than a generic scenario",
+        "Concrete institutional claim tied to one named college",
+        "Idiom (\"the elephant in the room\") deployed naturally within an argument, not as filler"
+      ]
+    },
+    {
+      "passage_id": "P410d1ad7a0",
+      "score": 1,
+      "tells": [
+        "Explicit first-person disclosure of lived experience (\"I have lived on both sides of that argument, in a cell\")",
+        "Unpolished, idiosyncratic original image (\"a freed new being that starts making a way out of no way before the gate opens\")",
+        "Blog-style hashtag sign-off (\"#StillHuman\")",
+        "Self-aware admission of an untested idea (\"I haven't fully tried\") rather than confident declarative summary"
+      ]
+    },
+    {
+      "passage_id": "P3536aef64e",
+      "score": 2,
+      "tells": [
+        "Personal reading-response framing (\"The most poignant point in the reading for me was...\")",
+        "Slightly clumsy, redundant phrasing (\"owning the money and the means of production\")",
+        "Plain expository voice with no rhetorical polish or parallelism"
+      ]
+    },
+    {
+      "passage_id": "Pcd8c633904",
+      "score": 8,
+      "tells": [
+        "Alliterative rule-of-three (\"music, memory, mother wit\")",
+        "Chiastic balance (\"Martin bent the arc toward policy; Malcolm bent it toward selfhood\")",
+        "Second matching chiasmus in the closer (\"structures dismantled, souls fortified\")",
+        "Uniformly aphoristic sentences with no loose ends, hedges, or informal asides"
+      ]
+    },
+    {
+      "passage_id": "Pbac7ba98da",
+      "score": 3,
+      "tells": [
+        "Direct quotation (MLK) used as a rhetorical anchor",
+        "Closing rhetorical question as a call to action (\"Will you be silent, or will you join the conversation?\")",
+        "Generic institutional-mission phrasing (\"It is incumbent upon us to address these imperfections\")"
+      ]
+    },
+    {
+      "passage_id": "Pab2b7c5fcf",
+      "score": 4,
+      "tells": [
+        "Formulaic essay roadmap (\"first, I will... Then, I will... Finally, I will...\")",
+        "Mechanical repetition of the same verb pairing (\"describe and employ\") twice",
+        "Thesis restated twice in near-identical words (roadmap plus goal statement) with no concrete example or citation"
+      ]
+    },
+    {
+      "passage_id": "P4fd4b20376",
+      "score": 6,
+      "tells": [
+        "Repeated antithesis chain (\"didn't soften...specified,\" \"power, not melanin,\" \"human rights over civil rights\")",
+        "Clipped aphoristic closer (\"a man outgrowing a cage built for him\")",
+        "Specific facts (OAAU, JFK remark) delivered as terse fragments rather than developed argument",
+        "Unusually uniform sentence rhythm throughout"
+      ]
+    },
+    {
+      "passage_id": "Pfdf03bcb36",
+      "score": 5,
+      "tells": [
+        "Sharp tonal shift from a specific first paragraph (verse count, NIV vs NRSV, Isaiah) to sweeping generic claims in the second",
+        "Vague hedged phrasing (\"as best as possible,\" \"possible biases behind the editorial boards\")",
+        "Generic textbook-conclusion sentence (\"is the most prominent book in the lives of millions of religious adherents\")"
+      ]
+    }
+  ]
+}

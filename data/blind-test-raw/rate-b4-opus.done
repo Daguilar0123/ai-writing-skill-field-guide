@@ -1,0 +1,132 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "P88c72b88ad",
+      "score": 9,
+      "tells": [
+        "Reads as a polished rewrite of the same Weber reading-response found in P62bb5de6c7 — same argument, same closing question about conspicuous consumption, but with all first-person hedging ('I believe', 'My question is') surgically removed",
+        "Balanced antithesis in nearly every sentence: 'persuades more as description than as causal proof'; 'That the spirit survives the doctrine...; that it alone explains capitalism's origin...' with the semicolon-parallel 'That X...; that Y...' frame",
+        "Manufactured triadic erudition — 'Catholic Antwerp and Confucian merchant houses sit beside Calvinist Geneva' — three counterexamples arriving in perfect adjective+place rhythm, the sort of costless learnedness LLMs generate to signal command of a literature",
+        "Em-dash appositive used as summarizing epigram: 'asceticism relocated from monastery to vocation'",
+        "Closes on a rhetorical question with a chiastic flourish: 'not by saving but by buying' — the not-X-but-Y kicker is a signature cadence",
+        "No citation, no page reference, no course-specific anchor, despite being pitched at seminar-paper register; the surrounding human samples all carry that apparatus"
+      ]
+    },
+    {
+      "passage_id": "Pd697a0f340",
+      "score": 9,
+      "tells": [
+        "'didn't hand Black Power a program so much as a self' — the not-quite-X-so-much-as-Y construction, then immediately restated as an abstract noun phrase ('a grammar of self-love'), a two-step LLM tic",
+        "Alliterative triad 'music, memory, mother wit' dropped after a colon as a tidy gloss on a named concept",
+        "Symmetrical antithesis with verb repetition: 'Martin bent the arc toward policy; Malcolm bent it toward selfhood' — too clean, and it flattens both figures into a rhetorical seesaw",
+        "Second triad of contemporary ills ('redlined loans, mass incarceration, and school-to-prison pipelines') functioning as relevance garnish rather than argument",
+        "Closing chiasmus plus empty adverbial tail: 'structures dismantled, souls fortified for the fight ahead' — 'for the fight ahead' carries no content",
+        "Attribution is vague where a real writer would be specific: 'the cultural work Cornel West names Black cultural armor' — no text, no page, unlike the citation habits visible in P2dde8da27d"
+      ]
+    },
+    {
+      "passage_id": "Pf928d827ba",
+      "score": 2,
+      "tells": [
+        "Anchored in a specific local incident by name ('the Chapel Tweets incident') at a named institution, with knowledge of how the campus reaction actually unfolded",
+        "Uses a dead cliché unselfconsciously — 'the elephant in the room has not been addressed' — then explains it with '—that is,'; polished machine prose tends to either avoid the cliché or not gloss it",
+        "Bureaucratic-academic hedging that costs the sentence its punch: 'continue to operate, to varying degrees, under the framework of white supremacy'",
+        "Front-loaded clunky adverbial: 'In the aftermath of these and other tweets'; a machine would tighten this",
+        "Reported-speech chain ('responded by downplaying..., claiming that..., and that...') accumulates rather than balances — no antithesis, no triad, no closing epigram"
+      ]
+    },
+    {
+      "passage_id": "Pf0d1030652",
+      "score": 1,
+      "tells": [
+        "Literal metadiscursive opener — 'The following essay will compare' — a student-paper convention that instruction-tuned models are trained away from",
+        "Live footnote markers ([1], [2]) preserved mid-sentence: an artifact of an actual submitted document, not of generated prose",
+        "Repeated hedging with 'seem' in adjacent clauses ('seem Deuteronomistic in nature', 'seem to be about') and again as 'seemingly divergent' — an unedited verbal habit rather than varied diction",
+        "Padding phrases a machine would prune: 'in nature', 'namely', 'in the context of'",
+        "Mechanical differ/similar symmetry that just lists categories ('scope, theme, attributed causes and effects, and outcome') without rhetorical shaping"
+      ]
+    },
+    {
+      "passage_id": "Pf4f85a5766",
+      "score": 1,
+      "tells": [
+        "Raw typing artifacts inside the quotation: hyphens standing in for dashes ('-his inner world-') and an ellipsis eliding text mid-sentence — transcription by hand, not generation",
+        "Explicit reading-response framing in the first person: 'The most poignant point in the reading for me was'",
+        "Sentence one is a flat definitional restatement of assigned reading, with no thesis or turn — a student showing they did the reading",
+        "Number/agreement slip: 'the laborer sells their labor, while the capitalist is the buyer of labor'; also the awkward repetition of 'labor' three times",
+        "The quote is left to do the argumentative work with no synthesis after it — no closing gloss, which is where a machine would add one"
+      ]
+    },
+    {
+      "passage_id": "P62bb5de6c7",
+      "score": 1,
+      "tells": [
+        "Discussion-post voice throughout: 'I believe', 'I do not think', 'My question is'",
+        "Inconsistent capitalization — 'Capitalism' capitalized, 'protestant' left lowercase twice",
+        "Clumsy hedged repetition: 'his analysis is not complete and does not account for the entire spirit of Capitalism' followed by 'was just one of the significant factors'",
+        "Casual conversational filler 'obviously since we live in an era of conspicuous consumption' — unearned 'obviously', no evidence offered",
+        "Ends by asking the instructor a question rather than resolving anything; the terminal question is genuinely unanswered, not a rhetorical device"
+      ]
+    },
+    {
+      "passage_id": "P2dde8da27d",
+      "score": 2,
+      "tells": [
+        "Working citation apparatus with page-level precision: '(Du Bois 2000; Cone 1997)', '(Marx 1975:175)' — and the citations are load-bearing, not decorative",
+        "Hand-spliced quotation with editorial bracket insertion: 'the opium of the [oppressed] people', altering Marx to fit the argument — an intervention that shows a person handling a source",
+        "Overstuffed final sentence held together by '—i.e.,' and a trailing either/or clause; a machine edit would break it in two",
+        "Idiosyncratic scare-quoting throughout ('Black Christianity', 'objectivity', 'Christocentric', 'White-American Jesus') at a density that reads as one writer's habit",
+        "Unhedged polemical assertion ('unlike the Jesus of the White Church today') sitting right next to a careful concession ('even if unintentionally today') — inconsistent calibration typical of a graduate paper",
+        "Minor demerit: the Black-Church/White-Church parallelism is tidy, though the content motivates it"
+      ]
+    },
+    {
+      "passage_id": "P340801b637",
+      "score": 1,
+      "tells": [
+        "Names a specific instructor as the source of an idea in-line and then cites her: 'as suggested by Dr. Hamori... (Hamori 2013)'",
+        "Counterfactual pedagogical framing tied to the writer's own position: 'If I were to talk about Ruth today, I would focus more on...'",
+        "Autobiographical marker with a deliberately unnamed referent: 'evangelical colleges like the one from which I graduated' — a lived reticence a model has no reason to produce",
+        "Retrospective classroom opener 'We briefly saw how' presupposes a shared session; content is course-embedded, not free-standing",
+        "Scare quotes on 'faithful' signal an argument the passage doesn't have room to make — a loose end, not a finished figure"
+      ]
+    },
+    {
+      "passage_id": "Pa54f9c011a",
+      "score": 5,
+      "tells": [
+        "Resumptive-modifier polish: 'half a dozen differences in translation, differences large enough to change whether...' — the noun-repeat-then-expand move is a common machine smoothing",
+        "Final sentence is a single fluent 45-word period with a trailing conditional ('if we want to get as close as possible to what these texts actually meant'), noticeably more controlled than the prose in the other student samples",
+        "Balanced either/or completion ('in Isaiah's own day, or... after the earth has ended') and the neat prepositional flourish 'with an eye to the biases of the editorial boards behind them'",
+        "Grand-claim justification ('The Bible is the most prominent book in the lives of millions of religious adherents') is stock conclusion scaffolding that reads equally like a student reaching for significance or a model supplying it",
+        "Human signals pulling the score down: concrete counted findings tied to a real exercise ('In five short verses, we have found'), the specific NIV/NRSV comparison, and two flat declarative openers with no rhetorical shaping",
+        "Overall read: probably a genuine conclusion paragraph that has been machine-tidied rather than machine-invented — hence the middling score"
+      ]
+    },
+    {
+      "passage_id": "Pb7538eb93a",
+      "score": 4,
+      "tells": [
+        "Every one of the four sentences executes a clean rhetorical maneuver — distinction, then correlative comparison, then hopeful concession — with no digression, filler, or self-interruption, which is unusual for quoted institutional speech",
+        "Correlative symmetry 'I care as much about what this does to the department... as I do about what it does to our community'",
+        "Zero concrete anchoring: no incident, name, number, date, or policy, which is what makes a generic pastiche possible",
+        "Closing cadence 'I believe we can change it, even if it takes years' is a stock uplift-with-caveat ending",
+        "Human signals keeping the score down: 'Let me be clear on this' as a genuine speech opener, contractions, the euphemistic and slightly ungrammatical 'our good officers who have a bad day on the job', the redundant tail 'in how they deal with the public', and the odd non-standard idiom 'a standing habit of mistreatment' — machine polish usually removes exactly these",
+        "Read as plausibly authentic quoted speech, but the parallelism plus total absence of specifics leaves real doubt"
+      ]
+    },
+    {
+      "passage_id": "P07aa8ed4b4",
+      "score": 2,
+      "tells": [
+        "Reading-response hedge in the thesis position: 'seems like an inversion of Weberian thought'",
+        "Tense inconsistency across the inversion ('shaping' vs. 'shaped') and a lowercase 'black church' held throughout",
+        "Specific, non-decorative historical evidence — Virginia's ruling that baptism did not affect slave status, and the resulting drop in missionary conversion efforts — introduced with the plain connector 'For example'",
+        "Terse definitional close after a colon ('religion conforms to and upholds the structures of society') with no rhetorical lift or synthesizing flourish",
+        "The chiasmus in sentence two is content-driven — the passage's claim literally is an inversion — rather than ornamental",
+        "Third sentence is a run-on joining two loosely related facts with 'and'; unedited"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e2:calibrated:2aa98d4639",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "B's 'buys that labor while also owning' flows more naturally than A's awkward parallel structure",
+        "A's 'is both the buyer...and the owner' disrupts parallel phrasing with 'is the seller'"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:426b0344ae",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Passage B contains a grammatical error: comma splice after 'damnation' before 'was to rest'",
+        "Author maintains grammatical precision throughout reference samples"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:4dc1ea5e08",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "'finds disproportionately high levels' is more economical than 'finds there are disproportionately high levels'",
+        "Author consistently eliminates redundant phrases while preserving clarity"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:625ddc6c7a",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'This essay compares' is direct; B's 'The following essay will compare by examining' is unnecessarily wordy",
+        "A uses efficient colon-and-list structure; B layers multiple explanatory phrases"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:7cf9c17c03",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "B removes redundant 'in order to'—'to fulfill' conveys the same meaning more directly"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:8fed0d1a57",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "B integrates parallel clauses smoothly with 'and because'; A's 'Second, because' is grammatically awkward as it is not a true parallel structure",
+        "Author's academic writing in references shows preference for flowing sentence integration over fragmented lists"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:9133df044c",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "A places quote naturally after assertion; B adds unnecessary comma before quotation",
+        "A's 'since this is, indeed, its true function' is direct; B's 'since indeed, this is what its true function is' is redundant",
+        "A uses active voice 'practitioners need to examine'; B's passive construction 'it is necessary to investigate the possibility of' is weaker"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:95f8f71808",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'led Virginia to rule' is more concise than B's 'caused the state of Virginia to determine'",
+        "A avoids B's redundancy: 'would remain a slave or not' vs A's cleaner 'remained a slave'",
+        "A's 'he takes a functionalist approach' is direct; B's 'it seems that he takes' weakens the assertion"
+      ]
+    }
+  ]
+}

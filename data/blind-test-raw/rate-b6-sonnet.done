@@ -1,0 +1,105 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "P80a6e29715",
+      "score": 6,
+      "tells": [
+        "Antithesis template (\"X, not Y\" / \"not merely X, but Y\") repeated three times in four sentences rather than organically developed",
+        "Neatly symmetrical two-audience application (\"For a person confined...\" / \"For the activist...\") reads like a stock stakeholder-by-stakeholder prompt response",
+        "No citation of Cone's actual text despite naming \"Cone's Christology\" specifically",
+        "Smooth abstract personification (\"the very system that manufactures the prisoner\") over concrete detail"
+      ]
+    },
+    {
+      "passage_id": "P223f7c1621",
+      "score": 2,
+      "tells": [
+        "Broken parallelism in the enumeration (\"mostly because...Second, because\" instead of \"first...second\") is an authentic slip an edit pass would fix",
+        "Hedging throat-clearing (\"I must admit that I am skeptical\") typical of a genuine early draft",
+        "Slightly clunky transition (\"Nonetheless, I will respond to his hypothesis\") -- functional, not polished"
+      ]
+    },
+    {
+      "passage_id": "P6a65c673b4",
+      "score": 2,
+      "tells": [
+        "Redundant phrasing (\"would remain a slave or not\") that a smoothing pass would trim",
+        "Awkward infinitive stacking (\"takes a functionalist approach to understand religion\")",
+        "Near-tautological close (\"religion conforms and functions to uphold\") doubling near-synonyms instead of tightening"
+      ]
+    },
+    {
+      "passage_id": "Pc52a204309",
+      "score": 3,
+      "tells": [
+        "Argues against the source's own framing (\"I read that less as Marable's 'reinvention' than as...\") -- genuine interpretive pushback rather than summary",
+        "Specific, accurate archival detail (Phoenix compound, Cadillacs, \"chickens coming home to roost\") indicates close reading, not paraphrase",
+        "Repeated \"less X than Y\" antithesis used twice -- a stylistic tic worth flagging"
+      ]
+    },
+    {
+      "passage_id": "Pd2ed4eef25",
+      "score": 7,
+      "tells": [
+        "Near-identical content to P223f7c1621 but with the broken parallelism fixed (\"first because...and second because\") -- a hallmark copyedit smoothing an authentic imperfection",
+        "Contractions added throughout (\"I'll,\" \"I'm,\" \"he's,\" \"isn't\") -- a uniform naturalness pass",
+        "Systematic compression (\"these different religions\" to \"each\"; \"Nonetheless\" to \"Still\") rather than an author's own revision choices"
+      ]
+    },
+    {
+      "passage_id": "P70b4853d2d",
+      "score": 2,
+      "tells": [
+        "Messy but authentic citation apparatus: repeats \"(Cone 1997)\" twice for distinct claims and stacks three sources in one paragraph",
+        "Ellipsis-preserved Marx quote with a bracketed editorial insertion (\"[oppressed]\") spliced into \"opium of the people\" -- a small, specific scholarly move unlikely to be fabricated",
+        "Compressed, slightly run-on sentence (\"who identified with the suffering of Jesus and saw his resurrection as...\") reads like unrevised student prose"
+      ]
+    },
+    {
+      "passage_id": "P3cf4f2a32c",
+      "score": 2,
+      "tells": [
+        "Correct, precise use of \"elective affinity\" and an accurate rendering of Tawney's actual historical objection to Weber -- command of the literature beyond paraphrase",
+        "Ends on a genuinely generative open question extending the argument to consumer capitalism, not a tidy summary conclusion",
+        "Dense syntax with zero throat-clearing, consistent with a practiced writer's finished paragraph"
+      ]
+    },
+    {
+      "passage_id": "P051facf180",
+      "score": 7,
+      "tells": [
+        "Mirrors P6a65c673b4 sentence-for-sentence with the redundancy and awkwardness removed (\"or not\" dropped, final clause restructured with a colon)",
+        "Word-choice upgrades (\"caused...to determine\" to \"led...to rule\"; \"were drastically reduced\" to \"dropped sharply\") read as systematic tightening",
+        "Being a near-duplicate of another passage in this set is itself a signature of an edit-pass generation"
+      ]
+    },
+    {
+      "passage_id": "Pc23e6dd3ab",
+      "score": 4,
+      "tells": [
+        "Clean two-reason list (\"because...and because...\") and repeated \"not just X\" antithesis echo the smoothing pattern seen in the edited Weber/Du Bois pairs",
+        "Still carries accurate, specific historical detail (OAAU, Pretoria, the 1964 Mecca trip) suggesting real engagement with the source",
+        "Uniformly tidy, symmetrical sentence lengths throughout -- plausible but a shade too even for a spontaneous first draft"
+      ]
+    },
+    {
+      "passage_id": "P0bdcb86138",
+      "score": 3,
+      "tells": [
+        "Genuine citation apparatus (footnote 37, specific Cornel West quotes on \"cultural armor\" and \"the nihilistic threat\") indicates real engagement with a specific text",
+        "Closing sentences drift into generic abstraction (\"multivalent and pernicious,\" \"Regrettably...has persisted and attacked\") vaguer than the sourced material before it",
+        "Trite summary-style closing claim (\"Martin and Malcolm, together, can still further the cause of Black Freedom\") reads like a perfunctory paper conclusion"
+      ]
+    },
+    {
+      "passage_id": "Pf7f0e2e2b1",
+      "score": 1,
+      "tells": [
+        "Decimal-precise statistics (36.3%, 49.2%, 23.9%, 11.1%) matched to page-numbered citations (2012:370, 2012:288) -- specificity AI paraphrase rarely preserves intact",
+        "Period-appropriate terminology (\"Latina/o\") and a properly nested bracketed footnote ([2])",
+        "Dry, additive sentence structure (\"Research also indicates that...\") typical of data-reporting academic prose"
+      ]
+    }
+  ]
+}

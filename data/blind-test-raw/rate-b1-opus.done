@@ -1,0 +1,149 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "Pab3cc8b3a4",
+      "score": 7,
+      "tells": [
+        "Meta-argumentative signposting with a stock LLM frame: 'This is where species-being stops being decoration and starts carrying the argument' — the 'stops being X and starts doing Y' pivot is a generated-prose reflex, not a student's habit",
+        "Negation-echo sentence pair as rhythm device: 'Consciousness follows from this arrangement. It does not precede it.' — the short affirm/deny couplet is a signature cadence",
+        "Antithetical restatement compulsion throughout: 'not consciousness that determines life, but life that determines consciousness'; 'superstructure on an economic base, not the reverse'; 'consciously and cooperatively rather than by instinct'",
+        "Appositive triads that gesture at concreteness without any specific referent: 'food, shelter, the conditions that keep a body alive another day'; 'sin, structure, or grace'",
+        "Zero citation apparatus despite paraphrasing specific Marx texts — the other coursework passages in this set carry footnotes or author-date cites; this one summarizes from an internalized encyclopedia entry",
+        "Textbook-accurate but flat coverage of the standard Marx checklist (base/superstructure, species-being, alienation, class conflict) in canonical order, with no idiosyncratic reading or misreading",
+        "Closing sentence pre-announces the essay's stakes in a way that reads as an abstract generated after the fact: 'I take this as the premise any theology of liberation has to reckon with before it can speak credibly about...'"
+      ]
+    },
+    {
+      "passage_id": "P740deca698",
+      "score": 1,
+      "tells": [
+        "HUMAN: dense, load-bearing citation machinery a model rarely sustains — footnote [7] plus repeated '(Blanchard 2007; Emerson et al. 1999)' attached to the specific claims they support",
+        "HUMAN: quotation surgery with bracketed grammatical repair inside the source's words — 'world-images...like switchmen, [determine] the tracks along which action [is] pushed' and 'dampen [or directly oppose] local support' — that is someone working from a physical page, not paraphrasing from memory",
+        "HUMAN: awkward, slightly wrong discourse connective as an opener ('Conjointly,') — a student reaching for register variety; models default to 'Moreover' / 'Furthermore' / 'Additionally'",
+        "HUMAN: editorial sneer embedded in scare quotes — 'the dreaded \"welfare state\"' — an authorial temperature no smoothing pass leaves in",
+        "HUMAN: back-reference to earlier essay material ('As noted above') that presumes a document this excerpt is only part of",
+        "Minor register clash between clinical sociology vocabulary and the sneer, which reads as an actual person rather than a consistent generated voice"
+      ]
+    },
+    {
+      "passage_id": "P337b86b1cd",
+      "score": 8,
+      "tells": [
+        "Chiastic subject/object flourish as the payoff: 'the imprisoned are theological subjects, bearers of Christ's own identification, not merely its objects' — abstract term-flipping is a hallmark closer",
+        "Trailing 'not merely X' corrective clause, the most common generated-prose sentence ending in theological register",
+        "Nominalization stack with no concrete actor: 'concrete solidarity with the oppressed community of his historical moment' — 'concrete' doing rhetorical rather than descriptive work",
+        "Compression far above human paragraph density: three sentences each carrying a distinct thesis (Christology, application, implication) with no digression, hedge, or throat-clearing",
+        "Colon-then-expansion structure ('same ground: their organizing is participation in where God has already chosen to stand') used as an argumentative shortcut",
+        "Citation is decorative rather than functional — a bare title-and-year '(God of the Oppressed, 1975)' with no page, unlike the genuinely sourced passages in this set",
+        "'Applied to the War on Drugs, that Christology places Christ inside the cell' — the deduction is asserted in one clean move; human writing on this generally shows the seams of getting there"
+      ]
+    },
+    {
+      "passage_id": "P8c65b3fe04",
+      "score": 1,
+      "tells": [
+        "HUMAN: counterfactual self-revision that no generated abstract would produce — 'If I were to talk about Ruth today, I would focus more on...' — the writer marking a change in their own reading over time",
+        "HUMAN: deference to a named instructor as the source of the correction ('as Dr. Hamori suggests'), i.e. classroom provenance rather than library provenance",
+        "HUMAN: autobiographical barb with a specific, unnamed institution — 'especially in evangelical colleges like the one from which I graduated' — personal, slightly bitter, and structurally unnecessary to the argument",
+        "HUMAN: mild grammatical clumsiness left standing — 'the lack thereof made intermarriage a nonissue', 'We briefly saw how'",
+        "HUMAN: scare-quoted 'faithful' signaling the writer's suspicion of a term without stopping to unpack it",
+        "Loose first-person-plural course register ('We briefly saw') that assumes a shared seminar, not a reader arriving cold"
+      ]
+    },
+    {
+      "passage_id": "P806f4d28fe",
+      "score": 9,
+      "tells": [
+        "Opening line built as an aphorism with a swapped-in surprise noun: 'liberation and survival are not the same sermon' — the unexpected-abstract-noun substitution is a generated move",
+        "Symmetrical attribution scaffold: 'James Cone taught me... Delores Williams taught me what Cone left unsaid' — thinkers arranged as a thesis/antithesis pair rather than as sources actually wrestled with",
+        "Escalating tricolon of participles: 'still in it, still surviving, still making a way out of no way' — anaphora used for cadence, with a borrowed womanist phrase dropped in as ornament",
+        "The essay personified as a moral agent: 'This essay refuses to let those truths compete' — a very high-frequency generated abstract construction",
+        "'out of that friction builds a third theology' — dialectic-as-machinery metaphor announcing synthesis before any argument has occurred",
+        "Closing antithesis with chiastic wordplay plus a colloquial capper: 'indicts the cage and tends the caged at once, without asking either to wait their turn' — three rhetorical devices stacked in one clause",
+        "Autobiographical detail deployed as credentialing hook in the first six words ('six months in a 6x9 cell'), specific in number but doing purely rhetorical work",
+        "Near-twin of P5ada353ebb with the concrete facts altered (six months vs. four years) — variant-generation signature; the biography flexes to fit the sentence rhythm"
+      ]
+    },
+    {
+      "passage_id": "P6674f60155",
+      "score": 1,
+      "tells": [
+        "HUMAN: idiosyncratic private hyphenation used consistently as a technical coinage — 'society-itself', 'humanity-itself' — an author's tic no smoothing pass preserves",
+        "HUMAN: sentence-initial evaluative adverbs stacked across consecutive sentences ('Tragically,' 'Thankfully,') plus 'Durkheim rightly asserts' — undisguised authorial approval a model would neutralize",
+        "HUMAN: quotation-splicing that argues with the source mid-quote — adopting Durkheim's 'a single moral community' only to correct it to 'a global moral community'",
+        "HUMAN: functioning footnotes [12] and [13] tied to specific quoted phrases",
+        "HUMAN: period-locked, already-dated technology list — 'In our 21st Century, globalized, and pluralistic context, and in the age of the Internet, YouTube, and social media' — with a comma splice in the series",
+        "HUMAN: vague hand-waving transition ('somewhere down the line') that a generated version would replace with a named historical juncture",
+        "HUMAN: overloaded closing sentence proposing future research on 'positive and negative rites both virtually and globally' — genuine student-essay reach exceeding grasp"
+      ]
+    },
+    {
+      "passage_id": "P83c8fb3d21",
+      "score": 1,
+      "tells": [
+        "HUMAN: page-level citations repeated across sentences — (Collins 2004, 530), (Collins 2004, 533) twice — evidence of a book physically open",
+        "HUMAN: quotation of a lecturer's spoken aside preserved verbatim with its casual capitalization: 'Once Upon a Time, way back when things were different from how they are now'",
+        "HUMAN: redundant appositive gloss of a cited scholar ('Dr. Esther Hamori, a professor of Hebrew Bible') — student practice of introducing an authority the reader may not know",
+        "HUMAN: short quoted fragments stitched into the writer's own syntax ('fidelity and compassion', 'former times', 'written before the exile rather than after') rather than paraphrase",
+        "HUMAN: workmanlike 'Thus,' inference sentence stating a modest conclusion with no rhetorical polish",
+        "No antithesis, no tricolon, no em-dash appositives, no aphoristic closer — the prose has no design on the reader"
+      ]
+    },
+    {
+      "passage_id": "P5ada353ebb",
+      "score": 8,
+      "tells": [
+        "Aphoristic opener on the same template as P806f4d28fe with the abstract noun swapped: 'liberation and survival are not the same demand' — and the biography swapped too (four years vs. six months), the tell of generated variants",
+        "Two traditions posed as perfectly matched grammatical mirrors: 'the tradition James Cone built... the tradition Delores Williams built' / 'wants Pharaoh's house to fall... asks what keeps a woman and her children alive' — schematic symmetry rather than argued relation",
+        "Parallel two-sentence pedagogical couplet: 'Union taught me to read both side by side. A cell block taught me that neither is enough by itself.' — institution-versus-cell antithesis is a stock generated contrast",
+        "Closing tricolon with escalating abstraction and a definitional slot for each term: 'liberation as the horizon, survival as the discipline that gets a body there, quality of life as the test of whether either one was ever real'",
+        "'if he ever does' — parenthetical dark-turn tag appended for rhythm at the end of a clause",
+        "Appended qualifying clause in the first sentence ('even when they come from the same cage') that adds cadence, not content",
+        "Whole paragraph functions as a self-summarizing abstract ('What follows is a third theology...'), with the thesis fully resolved before the essay begins",
+        "'owed to everyone still inside' — dedication-style moral gesture inserted into a thesis statement"
+      ]
+    },
+    {
+      "passage_id": "P0c0b3e0480",
+      "score": 9,
+      "tells": [
+        "Tricolon of elliptical nominalizations that decays into vagueness: 'the language, the natural, the refusal to shrink' — 'the natural' is a phrase-shaped gap where a real referent should be",
+        "'wasn't only political — it was cultural' — the negate-then-upgrade em-dash construction, one of the highest-frequency generated sentence patterns",
+        "Balanced abstract antithesis with legal-metaphor closer: 'nihilism is what a system built to disappear you counts on, and self-love is what it cannot legislate away'",
+        "Bare 'X, not Y' punch line used for authority: 'I learned that armor in a cell, not a seminar' — biography compressed into an epigram",
+        "Semicolon antithesis of two figures reduced to complementary verbs: 'Martin indicted the structures; Malcolm rebuilt the self they tried to unmake'",
+        "Terminal em-dash resolution that ties the bow: '— and under today's structural racism, freedom needs both'",
+        "'before the phrase existed' — the historically-prescient tag, a stock generated flourish for intellectual genealogy",
+        "Extreme claim density with no citation, no page, no qualification: West's 'armor' is asserted as a naming rather than quoted",
+        "Every sentence terminates on a rhetorical beat; no sentence in the passage exists to do ordinary explanatory work"
+      ]
+    },
+    {
+      "passage_id": "P53f9bcd8a0",
+      "score": 1,
+      "tells": [
+        "HUMAN: plain procedural thesis paragraph doing exactly what a course assignment asks — 'This essay compares two accounts of...' with no rhetorical shaping",
+        "HUMAN: footnotes [1] and [2] attached to primary sources, including the awkward placement after the period ('2 Kings.[2]')",
+        "HUMAN: repeated hedging with 'seem' — 'seem Deuteronomistic', 'the Annals seem concerned', 'seemingly divergent outcomes' — a student unwilling to overclaim, where generated prose asserts",
+        "HUMAN: dry, unglamorous comparison axes listed flatly: 'scope, theme, attributed causes and effects, and outcome'",
+        "HUMAN: mechanical repetition of 'the Annals... while 2 Kings...' without varying the frame for elegance",
+        "HUMAN: bare scholarly conventions used unselfconsciously ('circa 701 B.C.E.'), and no attempt at a hook, image, or closing turn"
+      ]
+    },
+    {
+      "passage_id": "P8c074f5e31",
+      "score": 8,
+      "tells": [
+        "The negate-then-reveal frame run twice in one paragraph: 'didn't leave the Nation over doctrine — he left because...' and 'didn't abandon Black Nationalism; he stripped it of its cosmology and rebuilt it as politics'",
+        "Repeated 'could not survive' verb frame across two sentences ('couldn't survive contact with its gospel' / 'could not survive a week of praying') — lexical recycling for cadence",
+        "Two-word inverted closer as the paragraph's snap: 'because white supremacy was never the theological problem. The theology was.' — the reversal-punchline ending is a hallmark generated flourish",
+        "Aphoristic distinction stated as a maxim rather than argued: 'is not persecuted when exposed, he is caught'",
+        "Compressed telegraphic transition sentence: 'Mecca finished what the scandal started' — chiastic, four beats, no evidentiary content",
+        "Em-dash appositive supplying a glib gloss of a doctrine: 'Yacub's myth — a devil-race cooked up by a mad scientist —'",
+        "Source invoked as a possessive shorthand ('Marable's Malcolm') with no citation, page, or quotation anywhere despite making contested biographical claims",
+        "Uniform maximum-density style: five sentences, five rhetorical devices, no digression or qualification — the paragraph has no slack in it at all"
+      ]
+    }
+  ]
+}

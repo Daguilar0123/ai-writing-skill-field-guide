@@ -1,0 +1,128 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "P2ecbaa6a32",
+      "score": 9,
+      "tells": [
+        "Zero citations or page references while paraphrasing Marx closely — the other academic passages in this set anchor every claim to a source; unsourced fluent summary is a generation signature",
+        "Aphoristic hook in the first sentence ('does not begin in ideas but in stomachs') doing the work of a thesis, a favored LLM opening move",
+        "Stacked 'not X but Y' antitheses: 'not consciousness that determines life, but life itself'; 'not reason alone, but the capacity'; 'not as a threat to theology'; 'not the ideas floating above it'",
+        "Anaphoric triad 'Before philosophy, before religion, before law' plus a second rhetorical triad 'their fears, their hungers, their hopes' — rhythmic escalation with no informational load",
+        "Every sentence is grammatically immaculate and roughly the same long, comma-chained shape; no anacoluthon, no throwaway clause, no citation-parenthesis interruption",
+        "Foreign term deployed as ornament with instant gloss ('our species-being, our Gattungswesen') rather than as a term being argued about",
+        "Closing turn to personal experience is generic and content-free ('something my own life already taught me') — the shape of autobiographical warrant without any actual autobiographical detail",
+        "'not the ideas floating above it' — light figurative flourish attached to a technical term, typical of model prose smoothing over the base/superstructure metaphor"
+      ]
+    },
+    {
+      "passage_id": "P14e1ce084e",
+      "score": 1,
+      "tells": [
+        "Author-date-colon-page citation in running text ('Weber 2003:101') with scare-quoted direct lifts from the source — a real student engaging a specific edition",
+        "Genuine grammatical error: comma splitting subject from verb in 'one way Calvinists were able to quell the anxiety of eternal hellfire damnation, was to rest' — models do not reliably produce this error",
+        "Unspaced em-dashes around an interpolated quotation ('vocational calling, and asceticism—\"all to the glory of God\"—invigorated'), matching a human typing habit rather than normalized model punctuation",
+        "Scare quotes used inconsistently and idiosyncratically: 'eternally damned', 'elect', 'successful' quoted but 'grace' and 'calling' not",
+        "Redundant piling in 'anxiety of eternal hellfire damnation' — overheated undergraduate phrasing an editor would trim",
+        "Discourse marker 'That is,' opening a restatement that partly repeats the prior sentence rather than advancing it — a human writing forward, not an optimized summary",
+        "Reads as a mid-paragraph fragment ('Protestantism also intensified'), continuing an argument outside the excerpt rather than self-contained"
+      ]
+    },
+    {
+      "passage_id": "P4e033c1cbf",
+      "score": 2,
+      "tells": [
+        "Live footnote markers [12] and [13] keyed to a bibliography, wrapped around exact Durkheim phrases — apparatus of an actual paper",
+        "Idiosyncratic personal orthography 'society-itself' and 'humanity-itself' with author-invented hyphenation, repeated consistently; an unusual convention a model would not spontaneously adopt",
+        "Sentence-initial editorializing adverbs 'Tragically,' and 'Thankfully,' plus 'Durkheim rightly asserts' — an evaluating voice taking sides, not neutral exposition",
+        "Argumentative correction of the source in mid-sentence ('not into \"a single moral community,\" as Durkheim states, but rather into a global moral community') — a specific, contestable move against a quoted text",
+        "Dated period-specific enthusiasm: 'in the age of the Internet, YouTube, and social media' reads as 2010s writing, and YouTube-as-epoch-marker is not a list a current model would produce",
+        "Slight incoherence in 'positive and negative rites can be fostered or imitated, both virtually and globally' — an under-cooked closing thought rather than a tidy resolution",
+        "Vague temporal hand-wave 'somewhere down the line' doing real historical work — imprecision a model tends to smooth into a period claim",
+        "Minor upward pressure: hortatory 'religion must / religious practitioners need to' repetition is sermonic, but that is consistent with the human register elsewhere here"
+      ]
+    },
+    {
+      "passage_id": "P3670a5bfa1",
+      "score": 9,
+      "tells": [
+        "Attribution stripped to bare surname with no citation, where the parallel passage in this set carries '(Cone 1986, 31)' — the tell is what was removed",
+        "Appositive-fragment gloss after an em-dash, 'identification, not generic solidarity' — the LLM's signature crisp definitional afterthought",
+        "Rigid parallel scaffolding: 'For a person confined under...' / 'For the activist, the same Christology...' — two-clause symmetry engineered for balance, not for argument",
+        "'does not stand above the oppressed dispensing sympathy but stands within them' — the antithetical verb-pivot pattern with a slightly ornamental participle",
+        "Abstract nominal euphemism 'the racialized drug regime built after Nixon' replaces the concrete 'War on Drugs' plus its named demographic effects; compression toward the generic",
+        "Rhetorical crescendo ending on 'the very system that manufactures the prisoner' — 'the very' intensifier plus factory metaphor as a closing beat",
+        "Spatial epigram 'present inside the cell, not merely petitioning from outside it' is elegant but unmoored from any concrete detail of confinement",
+        "Under 90 words with no hedge, no digression, and no repetition — density and polish inconsistent with drafted prose"
+      ]
+    },
+    {
+      "passage_id": "Pd09ce0527d",
+      "score": 8,
+      "tells": [
+        "Opens with a two-horned rhetorical question, then answers it in perfectly matched halves — the 'X argues the former / Y argues the reverse' template",
+        "Both scholars named without their article titles, whereas the parallel passage in this set quotes both titles in full; bibliographic specificity has been boiled off",
+        "Symmetrical clause architecture in both attributions (claim + 'consistent with' / 'evidenced by' + two supporting nouns), too even to be organic",
+        "Tricolon of evidence types 'archaeological, iconographic, and textual' — the reflexive three-item list",
+        "Stock methodological flourish 'weighs that evidence on its own terms' followed by a stakes-raising participial tail, 'asking what is theologically at stake in...'",
+        "Chiastic epigram closing the paragraph: 'a God who permits or refuses a body' — an aestheticized reformulation of the research question",
+        "Compressed appositives doing heavy lifting ('YHWH's royal-god profile', 'empty-throne and standing-stone cult objects') with confident, unattributed precision",
+        "No typos, no first-person procedural signposting, no hedging on the state of the scholarly debate"
+      ]
+    },
+    {
+      "passage_id": "P6d6ec5f52d",
+      "score": 8,
+      "tells": [
+        "Meta-announcement of its own rhetorical procedure: 'a methodological reversal I want to state plainly before turning it over theologically'",
+        "Chiastic slogan delivered as the thesis, 'not consciousness that determines being, but social being that determines consciousness', with no citation to the Preface it paraphrases",
+        "Tricolon of past participles 'already laboring, already hungry, already bound' — anaphoric triad as the paragraph's rhythmic center",
+        "Second negative triad immediately after, 'not religion, not law, not philosophy', bracketed by em-dashes",
+        "Third list in the same paragraph, 'ideas, dynasties, or doctrines', chosen for alliteration and cadence over specificity",
+        "One 90-word closing sentence chaining 'What follows is that... and that... and by which' — the fluent, unbroken subordination models produce when summarizing",
+        "Grandiose reflexive abstraction 'the site where a species makes and remakes itself' — content-light elevation",
+        "'Men and women do not first think their way into ideas and then descend into history to enact them' is a lively image, and 'in the last analysis' is an authentic Marxist idiom, which is why this is not a 9-10"
+      ]
+    },
+    {
+      "passage_id": "P35ddc37eb8",
+      "score": 1,
+      "tells": [
+        "Inline parenthetical citation with page ('Cone 1986, 31') supporting the specific Christological claim",
+        "Honorific 'Dr. Cone's Christology' — a deferential authorial habit models almost never adopt unprompted",
+        "Clumsy repetition of 'today' in adjacent sentences and of the root 'liberate/liberating/liberated' three times, plus 'oppressed / self-oppressive / oppressive' — unedited human recycling",
+        "One overloaded 70-word sentence with an unwieldy double subject ('both prisoners... and activists...') that strains but never breaks",
+        "Theologically loaded and personally inflected coinage 'self-oppressive chains of addiction' — an odd, non-standard formulation carrying the writer's own stake",
+        "Concrete, dated policy vocabulary 'War on Drugs' and 'low-income black and brown people in the United States' rather than an abstracted paraphrase",
+        "Plain functional verbs ('can find hope and strength in') where a model would reach for a sharper image"
+      ]
+    },
+    {
+      "passage_id": "P305cca7bb4",
+      "score": 8,
+      "tells": [
+        "Reads as a de-AI-ified edit of the same Marx paragraph as P2ecbaa6a32 — same Feuerbach pivot, same 'stomachs' hook, same Gattungswesen gloss, same closing 'no sermon can bypass', with clauses redistributed",
+        "The edit's fingerprints are the giveaway: a long opening sentence split into 'Reading Marx forces a certain humility on the theologian.' + a clipped four-word sentence 'Historical materialism begins in stomachs.' — the punchy-short-sentence humanizer move",
+        "Formal list rewritten as folksy plain-speech triad 'how they labor, who owns what, what changes hands' — deliberate register-drop inserted into otherwise elevated prose",
+        "Awkward seam left by the rewrite: 'our species-being, our Gattungswesen, beyond reason alone: the capacity for free, conscious production' — the 'beyond reason alone' interposition is a mangled relocation of 'not reason alone'",
+        "Colloquial connective 'the ideas resting on top of it are downstream of that drive' clashes with the surrounding academic diction — tonal patching",
+        "Surviving unedited AI structure: 'Before philosophy, before religion, before law' anaphora and the 'it is not consciousness... but life itself' antithesis both carried over intact",
+        "Still no citation for close paraphrase of Marx, and the personal-experience close remains generic",
+        "Triad trimmed from 'fears, hungers, hopes' to 'hungers, hopes' — mechanical variation applied to a list rather than a rethought sentence"
+      ]
+    },
+    {
+      "passage_id": "P4fd8cce40d",
+      "score": 0,
+      "tells": [
+        "Misspelling 'aniconsim' for 'aniconism' — an uncorrected typo, near-conclusive human evidence",
+        "Both article titles quoted in full with correct scholarly formatting, the apparatus of someone working from the actual PDFs",
+        "Flat-footed essay-exam opener 'In this essay, I will evaluate two opposing scholarly articles on the issue of...' — pre-AI student boilerplate, not model idiom",
+        "Clunky repetition of the frame verb: 'Niehr frames the problem by asking...' then 'Mettinger frames the problem as...' — same phrase reused rather than varied",
+        "Inconsistent parallel construction between the two attributions ('In his article,' vs. 'In the article,')",
+        "Ends on a bald, slightly under-explained assertion ('one of two forms of aniconism always existed') with no synthesizing flourish or stakes statement",
+        "Procedural summary with no epigram, no tricolon, no rhetorical question, and no attempt at cadence anywhere"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "P80a6e29715",
+      "score": 8,
+      "tells": [
+        "Antithesis machine running nonstop: 'does not stand above... but stands within', 'identification, not generic solidarity', 'inside the cell, not merely petitioning from outside it', 'a Jesus who takes sides'",
+        "Aphoristic one-line adjudication sentence ('That is identification, not generic solidarity') doing the work a student paper would do with a citation",
+        "Zero citation apparatus, zero page references, no quoted Cone — but confident summary of 'Cone's Christology'; the other Cone-discussing passages in this set carry (Cone 1997)-style refs",
+        "Template parallelism: 'For a person confined under...' / 'For the activist...' — audience-slot construction typical of generated exposition",
+        "Euphemistic compression 'the racialized drug regime built after Nixon' names no policy, no source, no date",
+        "Escalating final relative clause ('the very system that manufactures the prisoner') — rhetorical button rather than argued claim",
+        "No friction anywhere: no hedge, no aside, no imperfect sentence, no unresolved qualification"
+      ]
+    },
+    {
+      "passage_id": "P223f7c1621",
+      "score": 1,
+      "tells": [
+        "HUMAN: broken enumeration — 'mostly because he is an outsider' then 'Second, because he is using...' with no 'First' ever supplied, and the second item is a bare fragment",
+        "HUMAN: uncontracted, slightly stiff student register ('I must admit that I am skeptical', 'undoubtedly going to be subjective')",
+        "HUMAN: redundant/loose phrasing left in ('the degree, nature, and outcome of rationalism in these different religions')",
+        "HUMAN: number drift — 'Chinese religions' plural at the top, 'hypothesis of Chinese religion' singular at the close",
+        "HUMAN: transitional 'Nonetheless, I will respond to...' — a real seminar-paper hinge announcing the next section",
+        "The one clever line ('a subjective analysis on subjective data') uses the non-idiomatic preposition 'on' rather than 'of'"
+      ]
+    },
+    {
+      "passage_id": "P6a65c673b4",
+      "score": 1,
+      "tells": [
+        "HUMAN: grammatical slip — 'a functionalist approach to understand religion' (should be 'to understanding')",
+        "HUMAN: wordy legalistic doubling 'whether a black person would remain a slave or not'",
+        "HUMAN: pleonasm left unedited — 'religion conforms and functions to uphold'",
+        "HUMAN: repeated hedging verb 'seems like... it seems that he takes', characteristic of coursework prose",
+        "HUMAN: period terminology ('slaves', 'a slave') rather than the person-first 'enslaved' a contemporary editor or model would substitute",
+        "HUMAN: 'caused the state of Virginia to determine' — clunky causal verb choice; the whole example runs on one long comma-spliced chain"
+      ]
+    },
+    {
+      "passage_id": "Pc52a204309",
+      "score": 6,
+      "tells": [
+        "Same comparative fingerprint as other suspect passages here: 'earns its Pulitzer less for X than for Y' and 'I read that less as X than as Y' inside one short paragraph",
+        "Colon-then-list rhythm ('on the table: FBI wiretaps, temple ledgers, defector testimony') and 'run less like a mosque than a fiefdom' — three parallel less/than constructions total",
+        "Epigrammatic close designed as a takeaway ('the oldest trick institutions run on their most gifted believers... belonging become the leash that keeps them from leaving alive')",
+        "Detail bundle reads like retrieved highlights rather than reading notes: Cadillacs, Phoenix compound, Fruit of Islam, celibacy/secretaries — each named once, none developed",
+        "COUNTERWEIGHT (why not higher): the long central sentence is genuinely tangled — 'when he learned... and \"chickens coming home to roost\" gave Chicago its pretext... the same loyalty... isolated him, then had him killed' — an overloaded structure a model usually smooths",
+        "COUNTERWEIGHT: insider metonym 'gave Chicago its pretext' and the first-person quarrel with Marable's own framing ('reinvention') read as an actual reader's argument"
+      ]
+    },
+    {
+      "passage_id": "Pd2ed4eef25",
+      "score": 7,
+      "tells": [
+        "Reads as a cleaned-up rewrite of the other Weber passage in this set: same argument, same examples, same order, all the friction removed",
+        "The broken enumeration is repaired into textbook parallelism: 'first because he's an outsider... and second because he relies on'",
+        "Contractions applied uniformly ('I'll', 'I'm', 'he's', 'isn't') where the sister passage is uniformly uncontracted — a global register substitution, not a writer's inconsistency",
+        "Wordiness surgically trimmed: 'in these different religions' → 'in each'; 'undoubtedly going to be' → 'bound to be'; 'Nonetheless' → 'Still'",
+        "Preposition corrected to idiom: 'subjective analysis on subjective data' → 'analysis of subjective data'",
+        "Number agreement silently fixed ('Chinese religions' → 'Chinese religion') — copyedit behavior, not authorial behavior",
+        "Result is a paragraph with no seams at all, which is the tell: the reasoning is student-level but the sentence-level execution is flawless"
+      ]
+    },
+    {
+      "passage_id": "P70b4853d2d",
+      "score": 1,
+      "tells": [
+        "HUMAN: live citation apparatus with page number — (Du Bois 2000; Cone 1997), (Marx 1975:175) — and quotations spliced mid-sentence with ellipsis and bracketed insertion '[oppressed]'",
+        "HUMAN: the Marx opium quote is bent to the writer's purpose with a bracketed substitution, an argumentative move a model rarely risks",
+        "HUMAN: inconsistent capitalization and scare-quoting across one paragraph — 'Black Christianity', 'White Church', 'black slave ministers', 'objectivity', 'Christocentric'",
+        "HUMAN: overloaded final sentence with a dangling infinitive pair ('to be concerned with saving individual souls, or concerned with justice on Earth as well as saving souls') that repeats 'souls' twice",
+        "HUMAN: awkward comparative left standing — 'unlike the Jesus of the White Church today'; and the hedge 'even if unintentionally today' interrupts its own clause",
+        "HUMAN: 'Conversely' as an opener shows this is an excerpt mid-argument, not a self-contained generated paragraph"
+      ]
+    },
+    {
+      "passage_id": "P3cf4f2a32c",
+      "score": 8,
+      "tells": [
+        "Identical rhetorical fingerprint to the other suspect passages: 'persuades me less as causal claim than as elective affinity', then colon-gloss, then short verdict sentence",
+        "Chiasmus used as ornament: 'a self that saved rather than spent' answered by 'organized around spending rather than saving'",
+        "Clipped judgment sentences in sequence — 'still lands.' / 'It does not touch the mechanism:' — the confident-critic cadence of generated summary prose",
+        "Every proper name arrives with its canonical keyword attached (Weber/elective affinity, Calvinist/anxiety over election, Tawney/material precondition) and no page reference or quotation anywhere",
+        "Closing rhetorical question that gestures at a large thesis without committing to one — a standard generated exit move",
+        "Whole paragraph is four sentences of frictionless compression with no digression, no self-correction, and no unresolved loose end"
+      ]
+    },
+    {
+      "passage_id": "P051facf180",
+      "score": 7,
+      "tells": [
+        "Reads as a tightened rewrite of the other Du Bois passage here: same inversion thesis, same Virginia example, same functionalist conclusion, all roughness gone",
+        "Terminology modernized — 'would remain a slave or not' → 'remained enslaved' — a person-first substitution characteristic of a later editor or model, not of 2012-2020 coursework",
+        "Register upgrades in the same places the sister passage is clumsy: 'caused... to determine' → 'led... to rule'; 'had no effect on' → 'had no bearing on'; 'drastically reduced' → 'dropped sharply'",
+        "Pleonasm resolved: 'conforms and functions to uphold' → 'conforms to and upholds'",
+        "Grammar corrected: 'approach to understand religion' → 'approach to religion'",
+        "Trailing 'because' clause converted into a colon appositive ('functionalist approach to religion: it conforms to and upholds') — punctuation restructuring, a copyedit signature",
+        "Hedges thinned from two to one, leaving a paragraph whose polish outruns the sophistication of its claim"
+      ]
+    },
+    {
+      "passage_id": "Pc23e6dd3ab",
+      "score": 7,
+      "tells": [
+        "The set's recurring construction stack: 'changed the theology, not just the mood', 'not a trait fixed in skin', 'a system Islam could still name and fight' — negation-correction as the engine of every sentence",
+        "Colon pivots doing the analytic work twice in five sentences ('Mecca in 1964 changed the theology, not just the mood: praying beside white Muslims...')",
+        "Myth-busting opener ('strips away the myth that...') — a generated framing device; no page cite, no quoted Marable, no archival source named",
+        "Terminal tricolon with inverted 'both' for cadence: 'It went Pan-African, internationalist, organized through the OAAU, aimed at Washington and Pretoria both'",
+        "Short punch sentence deployed on schedule ('His nationalism didn't shrink after that.') immediately before the tricolon payoff",
+        "'had ossified into cover for staying out of the fight' — elevated verb plus tidy metaphor, the same register as the other suspect passages and unlike the citation-bearing passages in this set"
+      ]
+    },
+    {
+      "passage_id": "P0bdcb86138",
+      "score": 1,
+      "tells": [
+        "HUMAN: raw inline footnote marker '37' left in the text — an artifact of a real paper, not of generated prose",
+        "HUMAN: quotation nested inside quotation with bracketed insertion ('created and sustained [Black] communities') and West's terms quoted rather than paraphrased",
+        "HUMAN: capitalization inconsistency within three sentences — 'Black cultural armor' but 'sources of black oppression'",
+        "HUMAN: editorializing adverb opener 'Regrettably,' plus doubled adjectives 'multivalent and pernicious' — undergraduate flourish",
+        "HUMAN: mixed metaphor left unpoliced — structural disadvantages 'have persisted and attacked' the armor",
+        "HUMAN: conclusion-paragraph shape with over-comma'd hedge ('but Martin and Malcolm, together, can still further the cause of Black Freedom') that names an earlier section's pairing without re-explaining it"
+      ]
+    },
+    {
+      "passage_id": "Pf7f0e2e2b1",
+      "score": 0,
+      "tells": [
+        "HUMAN: dense specific figures with a real citation trail including page numbers — (Lichter, Parisi, and Taquino 2012:370), (Lichter et al. 2012), (Logan, Minca, and Adar 2012:288)",
+        "HUMAN: bracketed endnote marker '[2]' left inline",
+        "HUMAN: internal format inconsistency — decimals throughout ('36.3%', '11.1%') but the borrowed figure kept in the source's own style as a quotation: '18 percent of white students'",
+        "HUMAN: partial quotation of a phrase from the abstract ('a place-based portrait of spatial inequality...') with the press named — provenance habits of a working paper",
+        "HUMAN: period-specific usage 'Latina/o' and the awkward slide between 'all Hispanics' and 'black and Hispanic students'",
+        "HUMAN: small imprecisions a model tends to smooth — 'live in poor communities' substituted for 'high-poverty places' in the contrast sentence, and 'while... as well' redundancy in the Hispanic figures"
+      ]
+    }
+  ]
+}

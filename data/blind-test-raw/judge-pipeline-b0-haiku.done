@@ -1,0 +1,90 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e3:pipeline:1519af2b1d",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "Reading Marx forces a certain humility on the theologian — personal theological frame from the opening",
+        "Gattungswesen without translation — assumes educated reader",
+        "it names something my own life already taught me — characteristic grounding in lived experience",
+        "spirit survives the doctrine — holds tensions rather than resolving them"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:180a8ee138",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "I'd resist that word — direct resistance to existing interpretation",
+        "Mecca didn't soften Malcolm; it specified him — precise, dialectical phrasing",
+        "call it what it actually was: a man outgrowing a cage built for him — metaphorical closure",
+        "history, not biology, made that devil — clear causal precision"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:387b6c7fda",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "I spent six months in a 6x9 cell — autobiographical grounding",
+        "refuses to let those truths compete — characteristic dialectical holding of tensions",
+        "This essay refuses to let those truths compete. What follows holds...out of that friction builds a third theology — active theological work rather than outline",
+        "without asking either to wait their turn — political edge to the theology"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:46ff7a3da5",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "I read that less as Marable's reinvention than as — resistance to existing interpretation",
+        "sell total belonging, then let belonging become the leash — extended, precise metaphor",
+        "oldest trick institutions run on their most gifted believers — confident authorial interpretation",
+        "let them from leaving alive — dark, sophisticated closure"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:6d97f7f3bf",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "Weber's thesis persuades more as description than as causal proof — sophisticated structural critique",
+        "Catholic Antwerp and Confucian merchant houses sit beside Calvinist Geneva — specific counterexamples",
+        "What happens, then, when that ascetic surplus stops — questions the logic rather than summarizing it"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:b30409c2ab",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Malcolm bent the arc toward selfhood; Martin bent it toward policy — parallel structure and synthesis",
+        "we still need both: structures dismantled, souls fortified — contemporary political-theological integration",
+        "grammar of self-love that turned 'Black is beautiful' into more than a slogan — sophisticated engagement with cultural meaning"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "Scholars dispute...what is theologically at stake in a God who permits or refuses a body — theological turn that grounds the historical dispute",
+        "This paper weighs the evidence on its own terms — engaged scholarly voice rather than outlining",
+        "theological question at the close rather than schematic summary"
+      ]
+    },
+    {
+      "pair_id": "e3:pipeline:e721a63ace",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "That is identification, not generic solidarity — precise philosophical distinction",
+        "For a person confined under the racialized drug regime built after Nixon — specific historical grounding",
+        "the divine is present inside the cell, not merely petitioning from outside it — lived political theology",
+        "conscripted into dismantling the very system — theology produces political obligation"
+      ]
+    }
+  ]
+}

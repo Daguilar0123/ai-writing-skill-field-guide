@@ -1,0 +1,84 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e2:cold:2aa98d4639",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'In the market for commodities' is more concise than B's 'In the world of buyers and sellers of commodities'",
+        "Passage B omits closing quotation mark after 'himself.'—likely a transcription error"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:426b0344ae",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'all to the glory of God' flows naturally without added em-dashes in B",
+        "'That is, one way Calvinists were able to quell...was to rest' avoids B's erroneous comma before 'was'",
+        "cleaner punctuation matches author's careful grammar in academic writing"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:4dc1ea5e08",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "'The study finds disproportionately high levels' uses active grammar; A's 'finds there are' is grammatically awkward",
+        "author's academic style avoids 'there are' constructions in reference samples"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:5daa930275",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'—i.e., to be concerned with saving individual souls or concerned with justice' uses clear parallel structure",
+        "A's handling of the 'or' conjunction is cleaner than B's comma before 'or'",
+        "em-dash + abbreviation matches author's use of academic apparatus in theology papers"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:625ddc6c7a",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'This essay compares' is more direct than A's 'The following essay will compare'",
+        "'differ in scope...and outcome, though both describe' combines ideas naturally; A's separate sentences ('The accounts are similar in that...') is more repetitive",
+        "author's academic voice prefers complex sentence construction with connectors like 'though'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:7cf9c17c03",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'to fulfill the mission' is direct; B's 'in order to fulfill' is unnecessarily wordy",
+        "author's style consistently favors concise infinitive constructions"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:8fed0d1a57",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"I'll admit\" is conversational and natural; B's \"I must admit that I am\" is overly formal",
+        "\"first because...and second because\" maintains clear parallelism; B's \"mostly because...Second, because\" mixes adverbial structures awkwardly",
+        "\"Those missionaries were bound to be\" is more idiomatic than B's repetitive \"These Christian missionaries are undoubtedly going to be\"",
+        "\"hypothesis about Chinese religion\" is more standard than B's \"hypothesis of\""
+      ]
+    },
+    {
+      "pair_id": "e2:cold:9133df044c",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"asserts that 'religion seems destined...'\" flows without B's added comma",
+        "\"but into a global moral community\" is direct; B's \"but rather into\" adds unnecessary filler",
+        "\"establish a sacred bond of kinship\" is elegant; B's \"establish a universal sacred bond\" repeats 'universal' redundantly",
+        "\"since that is its true function\" is concise; B's \"since indeed, this is what its true function is\" is verbose and awkward"
+      ]
+    }
+  ]
+}

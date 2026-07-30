@@ -1,0 +1,77 @@
+{
+  "seat": "sonnet",
+  "verdicts": [
+    {
+      "pair_id": "e3:subtractive:1519af2b1d",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "\"I understand this to mean\" / \"I believe\" hedges match reference academic voice",
+        "B's \"I take this as the premise any theology of liberation has to reckon with\" is a crafted rhetorical flourish atypical of the plain reference style"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:180a8ee138",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "\"According to Manning Marable's seminal biography...it is important to understand\" matches hedged undergrad-paper phrasing in R4-R6",
+        "A's anaphoric \"Mecca in 1964 changed the theology, not just the mood\" reads as polished rewrite"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:387b6c7fda",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, first, I will describe...Then...Finally\" roadmap structure matches typical seminary-paper openers",
+        "A's \"liberation as the horizon, survival as the discipline\" triad is a literary flourish uncharacteristic of the plainer reference academic voice"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "Direct quotes with footnote markers [16][17] match R4/R6 citation practice",
+        "A's repeated \"gave him...took his voice...took his safety...took his life\" is a crafted anaphora, not the reference's plainer register"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:6d97f7f3bf",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"I believe Weber makes a strong overall argument\" mirrors R5's \"I found much of Engels' analysis...to be compelling\"",
+        "B's \"Weber's account persuades me less as causal claim than as elective affinity\" is a denser, more literary construction"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:b30409c2ab",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "Embedded quotation with footnote number 37 matches R4/R6 quoting convention",
+        "A's \"gave...weapons Martin's integrationist politics never supplied\" is a polished rhetorical turn"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, I will evaluate two opposing scholarly articles\" matches the same roadmap formula seen in the other academic pair",
+        "A's tight thesis framing (\"it should not be treated as settled\") reads as a more composed rewrite"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:e721a63ace",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "Parenthetical citation (Cone 1986, 31) matches R1's page-cite style",
+        "Long, slightly run-on sentence structure matches authentic student prose more than B's tighter aphoristic phrasing (\"places Christ inside the cell\")"
+      ]
+    }
+  ]
+}

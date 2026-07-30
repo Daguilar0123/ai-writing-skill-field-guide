@@ -1,0 +1,108 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "P88c72b88ad",
+      "score": 7,
+      "tells": [
+        "Aphoristic, epigrammatic closing question with tight antithesis ('not by saving but by buying')",
+        "Polished, balanced clauses throughout with no first-person or course-specific framing",
+        "Comparative claim (Catholic Antwerp/Confucian merchant houses) delivered as rhetorical flourish rather than cited evidence",
+        "Essayistic 'that X is the argument's most durable insight' construction reads like generated synthesis, not a response to an assignment"
+      ]
+    },
+    {
+      "passage_id": "Pd697a0f340",
+      "score": 8,
+      "tells": [
+        "Heavy chiastic parallelism ('Martin bent the arc toward policy; Malcolm bent it toward selfhood')",
+        "Rule-of-three injustice list ('redlined loans, mass incarceration, and school-to-prison pipelines')",
+        "Inspirational synthesis close ('structures dismantled, souls fortified for the fight ahead') typical of AI uplift cadence",
+        "Loose, uncited paraphrase attributed to Cornel West ('Black cultural armor') without page reference",
+        "No personal voice, course context, or hedging — reads as a generated explainer, not a student response"
+      ]
+    },
+    {
+      "passage_id": "Pf928d827ba",
+      "score": 2,
+      "tells": [
+        "Anchored to a specific, obscure campus incident (Wheaton 'Chapel Tweets') rather than generic examples",
+        "Natural, slightly clunky phrasing ('students of color who were upset were being overly sensitive')",
+        "Idiomatic 'the elephant in the room' used plainly, not ironically",
+        "No symmetrical rhetorical flourishes; argument builds linearly like campus opinion journalism"
+      ]
+    },
+    {
+      "passage_id": "Pf0d1030652",
+      "score": 3,
+      "tells": [
+        "Formulaic 'the following essay will compare...' throat-clearing typical of genuine coursework intros",
+        "Bracketed footnote markers [1][2] indicating a real citation apparatus, not something an LLM would spontaneously add",
+        "Dense but slightly flat listy thesis sentence ('differ in scope, theme, attributed causes and effects, and outcome') — plain, not polished"
+      ]
+    },
+    {
+      "passage_id": "Pf4f85a5766",
+      "score": 2,
+      "tells": [
+        "First-person reading-response framing ('The most poignant point in the reading for me was')",
+        "Direct block quote with mid-quote ellipsis, consistent with a student annotating an assigned text",
+        "Personal, unpolished engagement rather than synthesized argument"
+      ]
+    },
+    {
+      "passage_id": "P62bb5de6c7",
+      "score": 1,
+      "tells": [
+        "Colloquial aside ('obviously since we live in an era of conspicuous consumption')",
+        "Slightly circular, underdeveloped logic between sentences",
+        "Ends in a genuine open question to self/instructor rather than a resolved thesis — unpolished human student voice"
+      ]
+    },
+    {
+      "passage_id": "P2dde8da27d",
+      "score": 3,
+      "tells": [
+        "Precise citation apparatus with page number (Marx 1975:175) and multiple embedded quotations",
+        "Templated antithetical structure (Black Christianity vs. White evangelicalism) is the one AI-adjacent tell",
+        "Otherwise dense, source-heavy scholarly argument typical of a real seminar paper"
+      ]
+    },
+    {
+      "passage_id": "P340801b637",
+      "score": 1,
+      "tells": [
+        "Autobiographical detail ('evangelical colleges like the one from which I graduated')",
+        "Named real scholar with specific citation (Hamori 2013)",
+        "Casual hedged phrasing ('If I were to talk about Ruth today, I would focus more on...') — retrospective, personal, first-person"
+      ]
+    },
+    {
+      "passage_id": "Pa54f9c011a",
+      "score": 5,
+      "tells": [
+        "Sweeping generic claim ('The Bible is the most prominent book in the lives of millions of religious adherents')",
+        "Tidy, comprehensive-sounding closing sentence bundling stakes and method together",
+        "Counterbalanced by one concrete detail ('half a dozen differences' in 'five short verses') that reads genuinely observed rather than generated"
+      ]
+    },
+    {
+      "passage_id": "Pb7538eb93a",
+      "score": 2,
+      "tells": [
+        "Spoken political register ('Let me be clear on this')",
+        "Concrete institutional framing (officers/department/community) without symmetrical rhetoric",
+        "Slightly repetitive, unscripted-sounding phrasing consistent with a transcribed public statement"
+      ]
+    },
+    {
+      "passage_id": "P07aa8ed4b4",
+      "score": 2,
+      "tells": [
+        "Precise embedded historical fact (Virginia law on baptism and slave status)",
+        "Correct, specific use of technical term ('functionalist approach') without over-explaining it",
+        "Economical, unadorned sentences typical of grad-seminar analytic notes rather than generated prose"
+      ]
+    }
+  ]
+}

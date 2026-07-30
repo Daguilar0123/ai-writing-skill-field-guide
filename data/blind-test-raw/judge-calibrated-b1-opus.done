@@ -1,0 +1,72 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e2:calibrated:9e3a8d5546",
+      "verdict": "A",
+      "confidence": 1,
+      "cues": [
+        "\"operate, to varying degrees, under\" — author habitually sets off interpolations with paired commas (\"was, according to Engels, ...\"; \"who are working for, and are, The People\")",
+        "B's comma-stripping is the typical smoothing direction of an editing pass, not an authorial choice"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:c2cf346c8b",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"It is quite evident that ... can have a significant impact\" matches the author's padded formal openers (\"Let me start by saying that\", \"I do not disagree that\")",
+        "B's tightened verb-first \"Word choice and sentence structure change\" and \"with an eye to the biases\" read as de-slopped rewrite",
+        "B collapses the author's parenthetical \"(and the New Testament)\" habit into flat coordination"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:ce04382c41",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "\"such as: affirmative action, fair housing policies\" — nonstandard colon after \"such as\" is an authorial punctuation tic, the kind a cleanup pass deletes",
+        "Rest of passage identical, so the only signal is which way the punctuation was normalized"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:d265b88b72",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "\"Professor of Hebrew Bible, Dr. Esther Hamori describes\" — clumsy false-title appositive; A repairs it to \"Dr. Esther Hamori, a professor of Hebrew Bible,\"",
+        "\"the context of the narrative does not correspond with the context of the author\" is the author's wordy student register; A's \"the era in which the story is set does not match the era in which it was written\" is editorial clarification",
+        "\"even if you have to endure challenges\" — author's slide into second person; A formalizes to \"one\""
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:d2db7107e5",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "\"lack of agency, as suggested by Dr. Hamori, in making the decision\" — awkward mid-phrase interruption plus passive attribution, both authorial (cf. \"according to Engels\" wedged mid-clause)",
+        "A relocates the attribution to the end and actives it to \"as Dr. Hamori suggests\" — a smoothing edit"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:e685ccf0fb",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Redundant \"In the Annals ... At the same time, in his Annals\" — the author repeats source tags rather than pronominalizing",
+        "\"At the same time\" / \"Furthermore\" / \"Thus\" connective stacking matches R1 and R6",
+        "B fuses the two sentences with \"(191), though he otherwise exalts himself\" — classic redundancy-removal edit"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:efd05b7f24",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "\"I am convinced that we can change it\" keeps the complementizer; B drops \"that\", which the author almost never does (\"I believe that criticizing a bill\", \"I doubt that undocumented immigrants\")",
+        "Nominal \"a standing habit of mistreatment and poor judgment when relating to the public\" fits his Latinate register; B verbalizes it to \"make a habit of mistreating\"",
+        "A's stiff parallel \"as concerned with the negative effects ... as I am with its effects\" vs B's plainer \"about what this does\""
+      ]
+    }
+  ]
+}

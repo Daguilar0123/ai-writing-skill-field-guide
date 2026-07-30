@@ -1,0 +1,92 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e3:subtractive:1519af2b1d",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"What sums up ... for me\" + \"I understand this to mean\" matches R5/R6 first-person hedging",
+        "typo/comma slip \"It, is not ... consciousness\"",
+        "awkward embedded clause \"Here is where, I believe, that Marx adopts\"",
+        "B's \"stops being decoration and starts carrying the argument\" is aphoristic in a way no reference sample is"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:180a8ee138",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"According to Manning Marable's seminal biography\" + \"it is important to understand that\" is the reference's wordy attribution habit",
+        "\"Yet,\" / \"He eventually\" connective style like R1's \"Thus,\" \"Furthermore,\"",
+        "\"maintained a healthy skepticism\" cliche the author uses unironically",
+        "A ends on fragments (\"It went Pan-African, internationalist...\") absent from all six references"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:387b6c7fda",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, first, I will describe and employ... Then... Finally\" roadmap paragraph, same move as the aniconism essay opener",
+        "\"The goal of this essay is to utilize the aforementioned elements\" — stiff academic register",
+        "A's memoir turn \"A cell block taught me\" and the tricolon close read as constructed voice, not R4-R6 register"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote markers [16][17] with short embedded quotations, matching R6's \"(84)\" citation habit",
+        "\"One of the book's greatest strengths is\" — the reference's evaluative-response formula (cf. R5 \"several strengths to Engels' analysis remain\")",
+        "\"made the regrettable mistakes of abandoning his brother Reginald\" — plain moral judgment",
+        "A's \"reads like the case file on that same pathology\" is a stylized metaphor unlike anything in the references"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:6d97f7f3bf",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "\"I believe Weber makes a strong overall argument\" mirrors R5 \"I found much of Engels' analysis... to be compelling\"",
+        "\"My question is how did the protestant ethic... morph into\" — response-paper question ending, ungrammatical inversion left in",
+        "lowercase \"protestant\" and \"Capitalism\" inconsistency",
+        "B deploys \"elective affinity\" and a Tawney counter-citation with a polish the references never show"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:b30409c2ab",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "footnote 37 plus bracketed-alteration quotation \"[Black] communities\", same apparatus as R6",
+        "\"Regrettably, to this day...\" sentence-initial adverb like R1's \"Thus,\" \"Furthermore,\"",
+        "\"multivalent and pernicious\" — reaching-for-register diction typical of the author",
+        "A's \"gave Stokely Carmichael's generation weapons Martin's integrationist politics never supplied\" is compressed contrast writing absent from references"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:e49a8d7e86",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "\"In this essay, I will evaluate two opposing scholarly articles\" declarative roadmap",
+        "full article titles quoted in-line, then \"frames the problem by asking\" repeated for both scholars — mechanical parallelism",
+        "uncorrected typo \"aniconsim\"",
+        "A's \"is not settled, and it should not be treated as settled\" and \"What differs is how each accounts for silence\" are rhetorical constructions unlike the references"
+      ]
+    },
+    {
+      "pair_id": "e3:subtractive:e721a63ace",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "parenthetical citation \"(Cone 1986, 31)\" matching R6's \"(84)\" habit",
+        "deferential \"Dr. Cone's\"",
+        "one long accreting sentence chaining \"prisoners... and activists... can find hope and strength in the Jesus who...\" — R1's run-on shape",
+        "B's short declaratives (\"It binds activists... to the same ground\") and \"theological subjects... not merely its objects\" chiasmus are machine polish"
+      ]
+    }
+  ]
+}

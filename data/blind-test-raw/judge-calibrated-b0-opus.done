@@ -1,0 +1,82 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e2:calibrated:2aa98d4639",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "wordy appositive chain 'is the seller of their labor and the capitalist is both the buyer of labor and the owner'",
+        "quote left unclosed at end - unedited sloppiness",
+        "B's added colon before the block quote is a copyedit move"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:426b0344ae",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "erroneous comma 'damnation, was to rest' matches author's habit of commas before the verb",
+        "A is identical minus that comma - a pure copyedit deletion"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:4dc1ea5e08",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'finds there are disproportionately high levels' expletive construction, cf. 'there comes a time' wordiness",
+        "misused semicolon in 'poverty line; compared to only' - B silently fixes it to a comma"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:625ddc6c7a",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'The following essay will compare' - author's stated-intention opener",
+        "'Deuteronomistic in nature', 'namely', 'seem to be about' hedges match R4-R6",
+        "A collapses four sentences into two and drops the throat-clearing"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:7cf9c17c03",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "'in order to fulfill' - the kind of wordiness B trims to 'to fulfill'",
+        "otherwise identical, so the diff is a single de-wordifying edit"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:8fed0d1a57",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "'Second, because he is using...' is a fragment with no matching 'First' - unedited human seam",
+        "'in these different religions' redundancy vs B's 'in each'",
+        "B fuses the two reasons into one balanced sentence"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:9133df044c",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'asserts that, \"religion seems destined...\"' - comma before quotation, same tic as elsewhere",
+        "'since indeed, this is what its true function is' clunky trailing clause",
+        "'it is necessary to investigate the possibility of fostering' nominalization that A rewrites as 'religious practitioners need to examine'"
+      ]
+    },
+    {
+      "pair_id": "e2:calibrated:95f8f71808",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'whether a black person would remain a slave or not' - author's 'or not' redundancy",
+        "'it seems that he takes a functionalist approach' hedge matches 'Du Bois seems closed-minded' in R6",
+        "'conforms and functions to uphold' doubling that A tightens to 'conforms to and upholds'"
+      ]
+    }
+  ]
+}

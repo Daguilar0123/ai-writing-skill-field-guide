@@ -1,0 +1,75 @@
+{
+  "seat": "opus",
+  "verdicts": [
+    {
+      "pair_id": "e2:cold:95f8f71808",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "redundant 'would remain a slave or not' matches author's tolerance for tail redundancy",
+        "'to understand religion' is a slight grammatical slip the B version smooths away",
+        "B's colon compression ('functionalist approach to religion: it conforms to and upholds') is an editor's move"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:9e3a8d5546",
+      "verdict": "B",
+      "confidence": 2,
+      "cues": [
+        "'has not been addressed—that is,' mirrors R4's 'That is, in revelation it is clear that'",
+        "author favors passive + appositive gloss over A's crisper 'no one has addressed... :'",
+        "'operate to varying degrees under' unpunctuated, as in reference prose"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:c2cf346c8b",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'It is quite evident that' opener; author uses such throat-clearing ('Let me start by saying that')",
+        "one long accumulating sentence with 'must be studied critically and the possible biases... must be examined'",
+        "A splits into two paragraphs and converts to active 'we need to study' — editorial restructuring"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:ce04382c41",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "'As aforementioned' is the author's register; A downgrades to 'As noted above'",
+        "'such as:' with a colon before an inline list — author's habit",
+        "'Thus, white evangelicals... via their' matches R1/R3's sentence-initial 'Thus,'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:d265b88b72",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "front-loaded title appositive 'Professor of Hebrew Bible, Dr. Esther Hamori describes' — A normalizes it",
+        "'the context of the narrative does not correspond with the context of the author' repeats the keyword, as R6 repeats 'because'",
+        "second-person drift 'even if you have to endure challenges'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:e685ccf0fb",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "repeats 'in his Annals' one sentence after 'In the Annals' — author's redundancy, deleted in A",
+        "nonstandard 'attributes the God of Israel with allowing' — A corrects to 'attributes... to'",
+        "unpunctuated 'divine patron' to Sennacherib as opposed to the God of Israel who is LORD'"
+      ]
+    },
+    {
+      "pair_id": "e2:cold:efd05b7f24",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "no contractions; 'There is a critical difference', 'I am convinced that' matches 'Indeed, I commend' / 'Thus, I believe' in R3",
+        "'Let me be clear on this final point' parallels 'Let me start by saying that'",
+        "B's 'There's', 'I care as much about what this does' is colloquial tightening"
+      ]
+    }
+  ]
+}

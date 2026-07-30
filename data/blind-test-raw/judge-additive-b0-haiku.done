@@ -1,0 +1,92 @@
+{
+  "seat": "haiku",
+  "verdicts": [
+    {
+      "pair_id": "e3:additive:1519af2b1d",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "Reading Marx forces a certain humility on the theologian",
+        "something my own life already taught me",
+        "material conditions no sermon can bypass",
+        "the capacity for free, conscious, cooperative production"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:180a8ee138",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "I'd resist that word",
+        "The enemy was power, not melanin",
+        "A man outgrowing a cage built for him",
+        "theology that had frozen the white man into an eternal devil, when history, not biology, made that devil"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:387b6c7fda",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "I spent six months in a 6x9 cell",
+        "liberation and survival are not the same sermon",
+        "commissary day at a time",
+        "holds Cone's demand for structural liberation against Williams's insistence on quality of life"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:46ff7a3da5",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "dues squeezed from the poorest members bankrolling Elijah Muhammad's Cadillacs",
+        "loyalty didn't protect him—it isolated him, then killed him",
+        "the oldest trick institutions run on their most gifted believers: sell total belonging, then let belonging become the leash",
+        "I read that less as Marable's reinvention"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:6d97f7f3bf",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Weber's thesis persuades more as description than as causal proof",
+        "Catholic Antwerp and Confucian merchant houses sit beside Calvinist Geneva",
+        "discharged itself into disciplined labor and the refusal of its own fruits",
+        "asking what is theologically at stake"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:b30409c2ab",
+      "verdict": "A",
+      "confidence": 3,
+      "cues": [
+        "Malcolm didn't hand Black Power a program so much as a self—a grammar of self-love",
+        "Martin bent the arc toward policy; Malcolm bent it toward selfhood",
+        "structures dismantled, souls fortified for the fight ahead",
+        "Cultural armor: music, memory, mother wit that keep a people human"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:e49a8d7e86",
+      "verdict": "A",
+      "confidence": 2,
+      "cues": [
+        "asking what is theologically at stake in a God who permits or refuses a body",
+        "weighs that archaeological, iconographic, and textual evidence on its own terms",
+        "demonstrable tradition reaching to the earliest strata"
+      ]
+    },
+    {
+      "pair_id": "e3:additive:e721a63ace",
+      "verdict": "B",
+      "confidence": 3,
+      "cues": [
+        "does not stand above the oppressed dispensing sympathy but stands within them",
+        "the racialized drug regime built after Nixon",
+        "the divine is present inside the cell, not merely petitioning from outside it",
+        "conscripted into dismantling the very system that manufactures the prisoner"
+      ]
+    }
+  ]
+}

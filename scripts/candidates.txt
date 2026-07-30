@@ -1,0 +1,100 @@
+# Candidate AI-humanizer / anti-AI-writing skills tracked by this project.
+# Format: owner/repo <whitespace> category
+# Categories: skill-en, skill-i18n, skill-domain, toolkit, adjacent
+#
+# DISCOVERY — three vocabulary families, all of which must be queried.
+# See docs/METHODOLOGY.md. The v1 survey (2026-07-29) searched only family 1
+# and missed a 14,714-star project. Do not repeat that.
+#
+#   Family 1 "humanize":  humanizer+skill / humanize+ai+writing+skill
+#                         ai+humanizer+claude / humanizer+agent+skill / humanize-text
+#   Family 2 "avoid":     avoid-ai-writing / remove+ai+patterns+skill
+#                         ai+writing+patterns+skill / anti-ai+writing
+#   Family 3 "slop":      ai+slop+skill / de-slop+skill / deslop / ai+tells+skill
+#
+# GitHub ANDs query terms against name/description/topics, so a repo named
+# "avoid-ai-writing" is structurally unreachable from any query containing
+# "humanize". Add a line to track a new repo; measure.py picks it up.
+#
+# `adjacent` = same anti-AI-slop instinct, DIFFERENT medium (design, code,
+# general output taste). Deliberately excluded from prose rankings. Listed
+# because they dominate star-sorted search results and get mistaken for prose
+# humanizers -- Nutlope/hallmark has 19k+ stars and does not touch prose.
+
+# ---- English prose skills: the directly comparable set ----
+blader/humanizer                        skill-en
+hardikpandya/stop-slop                  skill-en
+conorbronsdon/avoid-ai-writing          skill-en
+jalaalrd/anti-ai-slop-writing           skill-en
+brandonwise/humanizer                   skill-en
+Aboudjem/humanizer-skill                skill-en
+harshaneel/humanize                     skill-en
+NulightJens/humanizer-stack             skill-en
+MohamedAbdallah-14/unslop               skill-en
+numen-tech/slopornot                    skill-en
+asavvin-pixel/unslop                    skill-en
+Anbeeld/WRITING.md                      skill-en
+gabelul/slopbuster                      skill-en
+glaforge/deslopify                      skill-en
+skyzer/deslop-the-copy                  skill-en
+199-biotechnologies/humanise-text-skill skill-en
+drm-collab/stop-slop                    skill-en
+musharrafff/humanizer_v2                skill-en
+hannsxpeter/humanizer                   skill-en
+isatimur/de-slop                        skill-en
+boudra/unslop                           skill-en
+forint573/human-copywrite               skill-en
+jpeggdev/humanize-writing               skill-en
+humanizerai/agent-skills                skill-en
+
+# ---- Localized ----
+devswha/patina                          skill-i18n
+op7418/Humanizer-zh                     skill-i18n
+Raymondhou0917/speak-human-tw           skill-i18n
+LifelongLazyLearner/qu-ai-wei           skill-i18n
+marmbiz/humanizer-de                    skill-i18n
+smixs/humanizer-ru                      skill-i18n
+Vladimir-Human/humanizer-ru             skill-i18n
+gonta223/humanizer-ja                   skill-i18n
+ai-zixun/humanizer-zh                   skill-i18n
+Hyacehila/humanizer-zh-next             skill-i18n
+B1lli/remove-ai-flavor-writing-skill    skill-i18n
+bejek/humanizer-czech                   skill-i18n
+alxbd/boileau                           skill-i18n
+longhang2004/vietnamese-humanizer       skill-i18n
+Hainrixz/humanizalo                     skill-i18n
+alchaincyf/tramstop-skill               skill-i18n
+tahiryildiz/insanca                     skill-i18n
+baldiga/hebrew-writer                   skill-i18n
+ahmeddabak/claude-arabic-writing        skill-i18n
+jurigis/avoid-ai-writing-multilingual   skill-i18n
+
+# ---- Domain-narrowed ----
+AIScientists-Dev/academic-humanizer     skill-domain
+stephenturner/skill-deslop              skill-domain
+Haojae/scipilot-writing-skill           skill-domain
+matsuikentaro1/humanizer_academic       skill-domain
+redbaronyyyyy-eng/humanizer-zh-academic skill-domain
+Smith-2758/Humanizer-zh-academic        skill-domain
+stephenlzc/humanize-mba-text-skill      skill-domain
+ibrahim-kukash/thesis-writer            skill-domain
+LeonardNJU/code-humanizer               skill-domain
+LearnPrompt/humanize-ppt                skill-domain
+
+# ---- Toolkits / apps (NOT installable skills) ----
+lynote-ai/humanize-text                 toolkit
+lynote-ai/humanize-text-skill           toolkit
+anasu1/text-humanizer                   toolkit
+DadaNanjesha/AI-Text-Humanizer-App      toolkit
+ksanyok/TextHumanize                    toolkit
+rudra496/StealthHumanizer               toolkit
+
+# ---- Adjacent: same instinct, different medium. Excluded from prose ranking ----
+Leonxlnx/taste-skill                    adjacent
+Nutlope/hallmark                        adjacent
+peteromallet/desloppify                 adjacent
+yetone/kill-ai-slop                     adjacent
+artemnovitckii/content-skills           adjacent
+funboy322/avoid-ai-design               adjacent
+millionco/deslop-js                     adjacent
+marian-kamenistak/linkedin-post-writing-skill adjacent

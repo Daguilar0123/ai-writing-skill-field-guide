@@ -1,0 +1,91 @@
+{
+  "seat": "sonnet",
+  "ratings": [
+    {
+      "passage_id": "P2ecbaa6a32",
+      "score": 1,
+      "tells": [
+        "Confessional autobiographical close (\"my own life already taught me\") grounding abstract argument in lived experience",
+        "Sustained semicolon-driven subordination that stays controlled rather than mechanical",
+        "Single, precise tricolon (\"fears, their hungers, their hopes\") used once rather than as a repeated rhetorical tic"
+      ]
+    },
+    {
+      "passage_id": "P14e1ce084e",
+      "score": 1,
+      "tells": [
+        "Pinpoint citation format (Weber 2003:101) with scare-quoted source terms embedded in argument",
+        "Ungrammatical comma splice (\"...damnation, was to rest in the knowledge...\") typical of unedited human prose",
+        "Dense, unglamorous quote-and-paraphrase structure without rhetorical flourish, reads like real seminar-paper prose"
+      ]
+    },
+    {
+      "passage_id": "P4e033c1cbf",
+      "score": 3,
+      "tells": [
+        "Footnote apparatus ([12],[13]) consistent with a submitted paper rather than generated chat prose",
+        "Idiosyncratic hyphenated coinages (\"society-itself,\" \"humanity-itself\") not a typical LLM construction",
+        "Dense stacking of synonym doublets (\"re-envision and transform,\" \"fostered or imitated,\" \"virtually and globally\") reads padded",
+        "Dramatic one-word adverb openers (\"Tragically,\" \"Thankfully,\") is an unusual personal tic rather than generic AI cadence"
+      ]
+    },
+    {
+      "passage_id": "P3670a5bfa1",
+      "score": 6,
+      "tells": [
+        "Every sentence runs on the same \"not X but Y\"/\"not merely X but Y\" antithesis template LLMs default to on liberation-theology topics",
+        "Clean three-beat structure (claim, prisoner application, activist application) reads like an expanded/elevated rewrite rather than an organically drafted paragraph",
+        "No citation for a paragraph built entirely around a named scholar's Christology",
+        "Aphoristic capstone phrase (\"conscripted into dismantling the very system that manufactures the prisoner\") has a generic-elevated register"
+      ]
+    },
+    {
+      "passage_id": "Pd09ce0527d",
+      "score": 7,
+      "tells": [
+        "Opens with the stock dueling-scholars abstract template: rhetorical question, then \"X argues the former... Y argues the reverse\"",
+        "Drops the actual article titles present in the paired human passage in favor of paraphrased argument summaries",
+        "Closing abstract-thesis flourish (\"what is theologically at stake in a God who permits or refuses a body\") is a stock AI capstone sentence",
+        "Unusually clean of citation numbers or specific bibliographic detail for this subfield's normal citation density"
+      ]
+    },
+    {
+      "passage_id": "P6d6ec5f52d",
+      "score": 8,
+      "tells": [
+        "Explicit meta-commentary narrating its own structure (\"I want to state plainly before turning it over theologically\")",
+        "Heavy triadic parallelism (\"already laboring, already hungry, already bound to\")",
+        "Chiasmus-style flourish (\"at once biological necessity and the site where a species makes and remakes itself\")",
+        "Awkward translated-sounding close (\"by which, in the last analysis, their transformation is moved\")",
+        "Purely expository throughout, missing the autobiographical anchor present in the paired human passage"
+      ]
+    },
+    {
+      "passage_id": "P35ddc37eb8",
+      "score": 1,
+      "tells": [
+        "Real pinpoint citation \"(Cone 1986, 31)\" with page number",
+        "\"Dr. Cone\" honorific, a genuine student-paper convention",
+        "Redundant run-on clause chain (\"liberate themselves... liberated from... oppressive forces... disproportionately incarcerates\") typical of earnest unpolished student prose"
+      ]
+    },
+    {
+      "passage_id": "P4fd8cce40d",
+      "score": 1,
+      "tells": [
+        "Quotes two specific, real article titles verbatim",
+        "Contains a surviving spelling error (\"aniconsim\")",
+        "Formulaic but genuinely human opening (\"In this essay, I will evaluate two opposing scholarly articles...\")"
+      ]
+    },
+    {
+      "passage_id": "P305cca7bb4",
+      "score": 6,
+      "tells": [
+        "Near-verbatim reuse of phrasing from a fuller paired passage but mechanically chopped into short sentences, stripped of semicolons and subordination",
+        "Terse asyndeton list (\"how they labor, who owns what, what changes hands\") reads like an inserted punchy fragment rather than organic phrasing",
+        "Retains the autobiographical closing line almost word-for-word while flattening the surrounding syntax, consistent with a subtractive-humanizer pass over human source text"
+      ]
+    }
+  ]
+}

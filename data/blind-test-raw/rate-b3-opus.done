@@ -1,0 +1,140 @@
+{
+  "seat": "opus",
+  "ratings": [
+    {
+      "passage_id": "Paf82db8f3d",
+      "score": 2,
+      "tells": [
+        "Human signal: bare page citations to a specific course reader ('(191)', '(emphasis added, 191)') and verse-only references ('19:25', '18:11-12') — the citation apparatus of a real seminar paper, not a generated pastiche",
+        "Human signal: a genuine grammatical slip — 'attributes the God of Israel with allowing' (attribute X to Y, credit X with Y) — the kind of collocation error models rarely make",
+        "Human signal: clunky repetition of its own key phrase ('self-reliant and haughty' → 'self-reliant haughtiness') rather than elegant variation",
+        "Human signal: 'Egypt, Ethiopia, Eltekeh and Timnah' mixes scales sloppily and drops the serial comma inconsistently with the rest of the passage",
+        "Mild AI-ward note: the closing sentence is a tidy contrastive summary ('Unlike the perfunctory praise... the biblical text unequivocally attributes'), but 'perfunctory' and 'unequivocally' read as student vocabulary-reaching, not model smoothness"
+      ]
+    },
+    {
+      "passage_id": "P6510f1c98a",
+      "score": 7,
+      "tells": [
+        "Triadic parallel appositive list doing the work of the paragraph: 'a hierarchy built on... , financial rot running through... , an inner circle that demanded... and gave back...' — three participial phrases of matched length, a signature generated cadence",
+        "Negation-antithesis close: 'That is not apostasy. That is an institution murdering the man who stopped repeating its lie.' The 'Not X. That is Y.' two-beat is one of the most reliable machine rhetorical tics",
+        "The autobiographical clause is suspiciously well-balanced: 'handing an institution your whole self on the promise it will hold that self with care' — the pronoun echo (whole self / that self) is a constructed symmetry, not the way lived detail usually arrives",
+        "'the seam where the official story was sewn shut' — metaphor is apt but immediately abandoned; genuine writers usually pay a metaphor off, models drop them after one use",
+        "'It marked him for DEATH' — arbitrary all-caps emphasis with no other emphasis anywhere in the passage reads like an injected 'add human voice' artifact rather than native emphasis",
+        "'buried his own eyes to keep the peace' is semantically muddled in a way that looks like metaphor-generation rather than intention",
+        "Escalating tricolon of verbs ('He built temples, made converts, buried his own eyes') plus perfectly rising clause lengths — rhythm is too even for first-person testimony"
+      ]
+    },
+    {
+      "passage_id": "P614e52b9b3",
+      "score": 1,
+      "tells": [
+        "Human signal: dense, internally consistent figures with author-date-page citations ('Lichter, Parisi, and Taquino 2012:370', 'Logan, Minca, and Adar 2012:288') including a correct switch to 'Lichter et al. 2012' on second reference",
+        "Human signal: a live footnote marker '[2]' — an artifact of a real document, not a passage composed as prose",
+        "Human signal: quoting a figure from the source ('18 percent of white students') while writing its neighbors as numerals — inconsistent number style that follows the source rather than a style rule",
+        "Human signal: 'Latina/o' dates the writing to a specific mid-2010s academic register",
+        "Human signal: the paired statistics distinguish two different things (share of total population vs. share of poor population in high-poverty places) with the precision of someone reading a table, not paraphrasing a gist",
+        "'In sharp contrast' and 'Additionally' are flat connective boilerplate, but they're standard sociology-paper furniture and not weighted as AI evidence here"
+      ]
+    },
+    {
+      "passage_id": "P0865f678cf",
+      "score": 8,
+      "tells": [
+        "Four separate negation-correction structures stacked in six sentences: 'I'd resist that word', 'He didn't drift... ; Elijah Muhammad's...', 'Mecca didn't soften Malcolm; it specified him', 'the enemy was power, not melanin', 'Not reinvention.' The frame is reused as a template",
+        "'Mecca didn't soften Malcolm; it specified him' — verb-swap epigram on a semicolon; high-polish aphorism density far above what sustained human paragraphs maintain",
+        "Extreme compression: a Marable critique, the JFK remark, household corruption, the devil-theology, the hajj, and the OAAU founding all in one short paragraph — reads as a summarizer collapsing an argument, not a writer making one",
+        "Telegraphic verbless fragments as closers ('Not reinvention. A man outgrowing a cage built for him.') — the fragment-as-mic-drop is a trained stylistic reflex",
+        "'human rights over civil rights' compressed to a bare appositive with no explanation assumes the reader already knows the point — characteristic of gist-restatement",
+        "'history, not biology, made that devil and could unmake him' — the make/unmake antimetabole is another constructed symmetry",
+        "'Black Nationalism survived the break but internationalized' — abstract-noun subject with a compressed verb pair; textbook-summary syntax, not voiced prose"
+      ]
+    },
+    {
+      "passage_id": "P2286588022",
+      "score": 7,
+      "tells": [
+        "Opening epanalepsis 'is not settled, and it should not be treated as settled' — repeating the key term back at itself for emphasis is a strong model tic",
+        "Perfectly symmetrical scholar-versus-scholar staging: 'Niehr reads... and concludes' / 'Mettinger argues the opposite' — the two positions are made exactly commensurate, with matched clause length and no messy detail, citation, or date on either side",
+        "No page numbers, no titles, no publication years for either scholar in an otherwise scholarly register — real theses anchor a named debate to specific works",
+        "'Both readings depend on much of the same textual and archaeological evidence. What differs is how each accounts for silence' — the 'What differs is...' pivot is a generated framing move, and 'accounts for silence' is a suspiciously neat abstraction of the actual methodological dispute",
+        "Closing 'and this paper takes up that disagreement because its resolution determines whether...' — self-describing thesis statement with an adjective-pair payoff ('original or achieved') that mirrors the earlier 'aniconism arriving later... rather than a founding practice'",
+        "Two 'X rather than Y' constructions plus one 'X or Y' final antithesis in five sentences — same contrastive scaffold reused throughout"
+      ]
+    },
+    {
+      "passage_id": "Pe3e3bbb9c3",
+      "score": 2,
+      "tells": [
+        "Human signal: quotes and then literally re-uses the institutional mission language twice ('improve society worldwide') — clumsy repetition that a model would have varied",
+        "Human signal: 'even at Wheaton College' — a specific, locally risky assertion aimed at a particular in-group audience, characteristic of a real campus op-ed or petition",
+        "Human signal: 'we chose to uphold a mission' is grammatically awkward (chose to uphold, past tense, no clear occasion) in the way real committee-drafted statements are",
+        "Human signal: the MLK 'silence is betrayal' quotation is deployed bare, without the usual model move of glossing or contextualizing it",
+        "Human signal: 'address these imperfections' is a euphemistic swerve from 'racist attitudes' — an institutional-politics hedge, not a stylistic optimization",
+        "Mild AI-ward note: the triad 'tacit, overt, or subconscious' is a categorical list and the closing binary rhetorical question is formulaic — but both are stock student-journalism moves and the passage lacks any of the antithesis/aphorism density seen elsewhere here"
+      ]
+    },
+    {
+      "passage_id": "Pe3e3bbb9c3",
+      "score": 2,
+      "tells": [
+        "Duplicate of the preceding passage; identical assessment",
+        "Human signal: verbatim repetition of 'improve society worldwide' from the quoted mission statement",
+        "Human signal: 'even at Wheaton College' — concrete institutional self-indictment for a specific local readership",
+        "Human signal: euphemistic 'these imperfections' standing in for 'racist attitudes' — a real drafting compromise",
+        "Human signal: MLK quotation left unglossed and unexplained",
+        "Mild AI-ward note: 'tacit, overt, or subconscious' triad and the closing binary rhetorical question are formulaic, but standard for campus advocacy prose"
+      ]
+    },
+    {
+      "passage_id": "P9ef3823d9f",
+      "score": 1,
+      "tells": [
+        "Human signal: page-level citation to a specific edition ('Weber 2003:101') with quoted fragments lifted at odd lengths ('eternally damned', 'given up to their own lusts and the temptation of the world') — the quotation boundaries follow the source, not rhetorical convenience",
+        "Human signal: scare quotes around 'successful' and 'elect' doing genuine analytic work, consistent with the Weber-summary register",
+        "Human signal: redundant phrasing left uncorrected — 'the anxiety of eternal hellfire damnation' (eternal + damnation + hellfire) is exactly the pleonasm an editing pass would remove",
+        "Human signal: 'That is, one way Calvinists were able to quell...' — a self-clarifying restatement typical of a student working through a source, with hedged 'one way' rather than a clean claim",
+        "Human signal: the long triple-subject sentence ('The combination of hard work, entrepreneurial skills in a special vocational calling, and asceticism...') is grammatically strained around the interpolated quotation, not smoothed",
+        "Human signal: sequence-of-tense wobble ('were able to quell... if they had... then they were surely') reads as authentic composition drift"
+      ]
+    },
+    {
+      "passage_id": "Pdd63702a31",
+      "score": 8,
+      "tells": [
+        "The 'less X than Y' frame is used three times in one paragraph — 'earns its Pulitzer less for interpreting Malcolm than for the documents', 'run less like a mosque than a fiefdom', 'I read that less as Marable's reinvention than as the oldest trick' — template reuse is the single strongest tell here",
+        "Rule-of-three evidence list with matched two-word items: 'FBI wiretaps, temple ledgers, defector testimony'",
+        "Second matched triad of institutional sins in the same sentence: dues/Cadillacs/compound, Fruit of Islam enforcement wing, 'divine' celibacy — inventory-style parallelism doing the argumentative work",
+        "Escalating verb triplet with a dash reversal: 'loyalty didn't protect him—it isolated him, then killed him'",
+        "Colon-plus-aphorism close: 'the oldest trick institutions run on their most gifted believers: sell total belonging, then let belonging become the leash that keeps them from leaving alive' — imperative-pair maxim with a word-echo (belonging/belonging) and a grim final clause; classic generated payoff",
+        "Every sentence is long, subordinate-clause-heavy, and lands a designed final beat; there is no short sentence, no digression, no unevenness of any kind",
+        "'chickens coming home to roost' is quoted and then immediately abstracted ('gave Chicago its pretext'), a compression move rather than an engagement with the episode"
+      ]
+    },
+    {
+      "passage_id": "Pd52c98d583",
+      "score": 8,
+      "tells": [
+        "Autobiographical hook engineered into an epigram: 'liberation and survival are not the same sermon' — a thesis-shaped aphorism arriving in sentence one, with 'sermon' chosen for register rather than sense",
+        "Two thinkers introduced in exactly parallel frames — 'James Cone taught me...' / 'Delores Williams taught me what Cone left unsaid' — commensurate, symmetrical, and stripped of any citation",
+        "Tricolon of present participles: 'still in it, still surviving, still making a way out of no way' — anaphora plus a borrowed womanist idiom, then capped by the tacked-on 'one commissary day at a time' (an 'one X at a time' formula used to graft concreteness onto abstraction)",
+        "Abstraction as agent: 'This essay refuses to let those truths compete' — the document given volition is a recurring generated move",
+        "Closing appositive stack with chiasmus: 'a third theology, one that indicts the cage and tends the caged at once, without asking either to wait their turn' — indicts/tends + cage/caged is a designed sound-pattern, and 'without asking either to...' is a stock qualifier-tail",
+        "Roadmap sentence 'What follows holds Cone's demand for structural liberation against Williams's insistence on quality of life for the not-yet-free' — perfectly balanced noun-phrase pairing (demand/insistence, structural liberation/quality of life) reads as synthesized abstract, not written argument",
+        "'out of that friction builds' — the friction-to-synthesis metaphor is the default template for 'hold two thinkers in tension' theses"
+      ]
+    },
+    {
+      "passage_id": "P57e9ca0a03",
+      "score": 1,
+      "tells": [
+        "Human signal: 'Let me be clear on this final point' — an oral, in-the-room discourse marker that presupposes preceding points and a live audience (public comment or letter), with no rhetorical payoff",
+        "Human signal: mid-sentence self-interruption 'officers, however few, who have' — a hedge inserted defensively as the sentence is being formed, likely anticipating a specific listener's objection",
+        "Human signal: awkward but sincere correlative construction 'I am as concerned with the negative effects of this conduct on the police department as a whole as I am with its effects on our community' — the doubled 'as' is unwieldy and would have been smoothed by any editing pass",
+        "Human signal: plain, unfigured diction throughout — 'a bad day on the job', 'standing habit of mistreatment and poor judgment' — no metaphor, no aphorism, no antithesis anywhere",
+        "Human signal: 'I am convinced that we can change it, even if it takes years' — a deflating, unclimactic ending; generated advocacy prose closes on an escalation, not a shrug about timelines",
+        "Human signal: possessive 'our good officers' and 'our community' locate the speaker inside a specific municipal relationship"
+      ]
+    }
+  ]
+}
