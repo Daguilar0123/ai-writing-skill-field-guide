@@ -39,18 +39,18 @@ third" (actual: 67%). All three had to be corrected against the data.
 
 ## Provenance: this is the published export, not the working repo
 
-**You are in the published repo. It has one commit, and that is deliberate —
-not a mistake to be repaired casually.** Read this before touching history or
-adding data files.
+**You are in the published repo. Its history does not mirror the working repo's,
+and that is deliberate — not a mistake to be repaired casually.** Read this
+before touching history or adding data files.
 
 | | Path | History |
 |---|---|---|
-| Working repo | `~/ai-writing-skill-field-guide` | 18 commits, the real reasoning, **never pushed** |
-| Published repo (here) | `~/ai-writing-skill-field-guide-public` | squashed export → [Daguilar0123/ai-writing-skill-field-guide](https://github.com/Daguilar0123/ai-writing-skill-field-guide) |
+| Working repo | `~/ai-writing-skill-field-guide` | the full audit trail, **never pushed** |
+| Published repo (here) | `~/ai-writing-skill-field-guide-public` | export → [Daguilar0123/ai-writing-skill-field-guide](https://github.com/Daguilar0123/ai-writing-skill-field-guide) |
 
 This repo was created on 2026-07-30 by `git archive HEAD | tar -x` out of the
-working repo — a content snapshot with no ancestry — then `git init` and one
-commit. It was **not** a rename or a clone. The reason is the whole point: the
+working repo — a content snapshot with no ancestry — then `git init` and a
+single commit. It was **not** a rename or a clone. The reason is the whole point: the
 working repo's history contains the author's unpublished writing (held-out
 paragraphs from unpublished seminary papers, a withdrawn 2013 post, and a named
 third party). Publishing that history would have published the very material the
